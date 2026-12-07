@@ -1,0 +1,71 @@
+# Words beginning with "sl"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sl.md (links below are relative to it).
+A word beginning with "sl" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- slack: 6 pages in 4 documents: [publication-095](../doc/publication-095.md) p. 6; [publication-108](../doc/publication-108.md) p. 1, 5; [publication-121](../doc/publication-121.md) p. 15; [publication-242](../doc/publication-242.md) p. 1, 5
+- slajaunie: 39 pages in 4 documents: [batch-2-080](../doc/batch-2-080.md) p. 1; [publication-003](../doc/publication-003.md) p. 51; [publication-006](../doc/publication-006.md) p. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36; [publication-035](../doc/publication-035.md) p. 1
+- slalani: 15 pages in 4 documents: [batch-2-109](../doc/batch-2-109.md) p. 1; [publication-058](../doc/publication-058.md) p. 2, 3, 5, 7, 9, 11, 12, 13, 14, 15, 16, 17; [publication-117](../doc/publication-117.md) p. 2; [publication-118](../doc/publication-118.md) p. 1
+- slammed: 1 page in 1 document: [publication-228](../doc/publication-228.md) p. 3
+- slander: 1 page in 1 document: [publication-059](../doc/publication-059.md) p. 16
+- slandered: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 87; [publication-049](../doc/publication-049.md) p. 19
+- slandering: 1 page in 1 document: [publication-003](../doc/publication-003.md) p. 39
+- slang: 1 page in 1 document: [publication-088](../doc/publication-088.md) p. 4
+- slant: 2 pages in 2 documents: [batch-2-089](../doc/batch-2-089.md) p. 4; [batch-2-116](../doc/batch-2-116.md) p. 6
+- slapp: 2 pages in 2 documents: [batch-2-017](../doc/batch-2-017.md) p. 2; [batch-2-030](../doc/batch-2-030.md) p. 12
+- slaps: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 49
+- slas: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 37
+- slashed: 1 page in 1 document: [batch-2-063](../doc/batch-2-063.md) p. 2
+- slate: 5 pages in 5 documents: [batch-2-017](../doc/batch-2-017.md) p. 7; [batch-2-030](../doc/batch-2-030.md) p. 17; [publication-003](../doc/publication-003.md) p. 158; [publication-049](../doc/publication-049.md) p. 86; [publication-066](../doc/publication-066.md) p. 5
+- slated: 1 page in 1 document: [publication-066](../doc/publication-066.md) p. 2
+- slater: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 6
+- slaughter: 1 page in 1 document: [publication-001](../doc/publication-001.md) p. 2
+- slaughtering: 1 page in 1 document: [publication-003](../doc/publication-003.md) p. 14
+- slave: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 76
+- slavery: 1 page in 1 document: [publication-015](../doc/publication-015.md) p. 13
+- slaves: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 76
+- slavitt: 1 page in 1 document: [publication-157](../doc/publication-157.md) p. 1
+- sleeping: 1 page in 1 document: [publication-066](../doc/publication-066.md) p. 4
+- slennon: 1 page in 1 document: [publication-174](../doc/publication-174.md) p. 1
+- sleuths: 1 page in 1 document: [batch-2-066](../doc/batch-2-066.md) p. 5
+- slew: 1 page in 1 document: [publication-107](../doc/publication-107.md) p. 9
+- sliced: 1 page in 1 document: [batch-2-157](../doc/batch-2-157.md) p. 3
+- slick: 1 page in 1 document: [publication-003](../doc/publication-003.md) p. 27
+- slid: 1 page in 1 document: [publication-035](../doc/publication-035.md) p. 1
+- slide: 25 pages in 11 documents: [batch-2-019](../doc/batch-2-019.md) p. 3; [batch-2-160](../doc/batch-2-160.md) p. 1; [batch-2-165](../doc/batch-2-165.md) p. 4, 6, 7; [batch-2-172](../doc/batch-2-172.md) p. 3; [batch-2-191](../doc/batch-2-191.md) p. 1, 2, 3; [batch-2-206](../doc/batch-2-206.md) p. 1, 2, 3, 4, 8, 9, 10, 13, 15; [batch-2-210](../doc/batch-2-210.md) p. 4; [publication-001](../doc/publication-001.md) p. 1, 2; [publication-015](../doc/publication-015.md) p. 2; [publication-023](../doc/publication-023.md) p. 1, 2; [publication-066](../doc/publication-066.md) p. 4
+- slidedeck: 2 pages in 2 documents: [batch-2-097](../doc/batch-2-097.md) p. 3; [batch-2-108](../doc/batch-2-108.md) p. 5
+- slides: 31 pages in 17 documents: [batch-2-097](../doc/batch-2-097.md) p. 4; [batch-2-108](../doc/batch-2-108.md) p. 6; [batch-2-141](../doc/batch-2-141.md) p. 1; [batch-2-160](../doc/batch-2-160.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 2; [batch-2-206](../doc/batch-2-206.md) p. 1, 5, 7, 18; [batch-2-211](../doc/batch-2-211.md) p. 4; [publication-001](../doc/publication-001.md) p. 1; [publication-014](../doc/publication-014.md) p. 38; [publication-023](../doc/publication-023.md) p. 1; [publication-027](../doc/publication-027.md) p. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12; [publication-042](../doc/publication-042.md) p. 3; [publication-066](../doc/publication-066.md) p. 3; [publication-075](../doc/publication-075.md) p. 3; [publication-081](../doc/publication-081.md) p. 1; [publication-127](../doc/publication-127.md) p. 1; [publication-130](../doc/publication-130.md) p. 1
+- slideshow: 4 pages in 2 documents: [batch-2-097](../doc/batch-2-097.md) p. 3, 4; [batch-2-108](../doc/batch-2-108.md) p. 5, 6
+- slight: 6 pages in 3 documents: [publication-001](../doc/publication-001.md) p. 4; [publication-054](../doc/publication-054.md) p. 37, 39, 41, 117; [publication-096](../doc/publication-096.md) p. 5
+- slightest: 2 pages in 2 documents: [batch-2-019](../doc/batch-2-019.md) p. 1; [publication-096](../doc/publication-096.md) p. 3
+- slightly: 9 pages in 9 documents: [batch-2-014](../doc/batch-2-014.md) p. 4; [batch-2-033](../doc/batch-2-033.md) p. 7; [batch-2-140](../doc/batch-2-140.md) p. 6; [batch-2-168](../doc/batch-2-168.md) p. 2; [publication-035](../doc/publication-035.md) p. 1; [publication-047](../doc/publication-047.md) p. 2; [publication-063](../doc/publication-063.md) p. 33; [publication-066](../doc/publication-066.md) p. 2; [publication-121](../doc/publication-121.md) p. 5
+- slim: 3 pages in 1 document: [publication-054](../doc/publication-054.md) p. 55, 95, 101
+- slime: 6 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 109, 137, 161; [publication-049](../doc/publication-049.md) p. 41, 69, 88
+- slipowitz: 2 pages in 1 document: [publication-054](../doc/publication-054.md) p. 6, 122
+- slips: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 8
+- sloat: 1 page in 1 document: [publication-120](../doc/publication-120.md) p. 1
+- slog: 1 page in 1 document: [batch-2-090](../doc/batch-2-090.md) p. 1
+- slogan: 19 pages in 7 documents: [batch-2-108](../doc/batch-2-108.md) p. 1; [batch-2-140](../doc/batch-2-140.md) p. 4; [publication-022](../doc/publication-022.md) p. 51; [publication-046](../doc/publication-046.md) p. 1, 2, 3, 4, 8, 11, 16, 23, 31, 39, 46, 54; [publication-054](../doc/publication-054.md) p. 50, 68; [publication-172](../doc/publication-172.md) p. 6; [publication-202](../doc/publication-202.md) p. 4
+- slogans: 2 pages in 2 documents: [batch-2-140](../doc/batch-2-140.md) p. 5; [publication-001](../doc/publication-001.md) p. 1
+- sloniewsky: 1 page in 1 document: [batch-2-132](../doc/batch-2-132.md) p. 1
+- sloppy: 1 page in 1 document: [publication-253](../doc/publication-253.md) p. 7
+- slot: 12 pages in 6 documents: [batch-2-071](../doc/batch-2-071.md) p. 3; [batch-2-157](../doc/batch-2-157.md) p. 2; [publication-011](../doc/publication-011.md) p. 9; [publication-046](../doc/publication-046.md) p. 7, 15, 22, 30, 37, 45, 53; [publication-136](../doc/publication-136.md) p. 1; [publication-202](../doc/publication-202.md) p. 3
+- slots: 6 pages in 5 documents: [batch-2-019](../doc/batch-2-019.md) p. 4; [publication-063](../doc/publication-063.md) p. 7, 9; [publication-186](../doc/publication-186.md) p. 5; [publication-195](../doc/publication-195.md) p. 2; [publication-203](../doc/publication-203.md) p. 1
+- slovak: 3 pages in 2 documents: [publication-140](../doc/publication-140.md) p. 2; [publication-247](../doc/publication-247.md) p. 2, 3
+- slovakia: 21 pages in 13 documents: [batch-2-008](../doc/batch-2-008.md) p. 2; [batch-2-011](../doc/batch-2-011.md) p. 12; [batch-2-069](../doc/batch-2-069.md) p. 27; [batch-2-092](../doc/batch-2-092.md) p. 4; [batch-2-111](../doc/batch-2-111.md) p. 4; [publication-003](../doc/publication-003.md) p. 69, 149; [publication-014](../doc/publication-014.md) p. 4, 15; [publication-049](../doc/publication-049.md) p. 2, 79; [publication-054](../doc/publication-054.md) p. 18, 82; [publication-099](../doc/publication-099.md) p. 1, 2, 3; [publication-140](../doc/publication-140.md) p. 1, 2; [publication-203](../doc/publication-203.md) p. 3; [publication-247](../doc/publication-247.md) p. 2, 3
+- slovenia: 8 pages in 2 documents: [publication-054](../doc/publication-054.md) p. 11, 14, 23, 86, 88, 97, 98; [publication-094](../doc/publication-094.md) p. 2
+- slow: 27 pages in 18 documents: [batch-2-024](../doc/batch-2-024.md) p. 9; [batch-2-068](../doc/batch-2-068.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 11; [batch-2-206](../doc/batch-2-206.md) p. 11; [batch-2-207](../doc/batch-2-207.md) p. 3; [batch-2-208](../doc/batch-2-208.md) p. 3; [publication-003](../doc/publication-003.md) p. 99, 111, 126; [publication-014](../doc/publication-014.md) p. 5, 10; [publication-016](../doc/publication-016.md) p. 1; [publication-018](../doc/publication-018.md) p. 32, 57, 76, 97; [publication-026](../doc/publication-026.md) p. 11; [publication-041](../doc/publication-041.md) p. 41; [publication-049](../doc/publication-049.md) p. 31, 43, 59; [publication-054](../doc/publication-054.md) p. 12, 28; [publication-064](../doc/publication-064.md) p. 2; [publication-107](../doc/publication-107.md) p. 2; [publication-151](../doc/publication-151.md) p. 1; [publication-211](../doc/publication-211.md) p. 4
+- slowdowns: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 111; [publication-049](../doc/publication-049.md) p. 43
+- slowed: 6 pages in 3 documents: [batch-2-024](../doc/batch-2-024.md) p. 6, 9; [publication-052](../doc/publication-052.md) p. 29, 38; [publication-054](../doc/publication-054.md) p. 69, 74
+- slower: 1 page in 1 document: [batch-2-140](../doc/batch-2-140.md) p. 3
+- slowing: 6 pages in 4 documents: [batch-2-024](../doc/batch-2-024.md) p. 3; [batch-2-208](../doc/batch-2-208.md) p. 3; [publication-003](../doc/publication-003.md) p. 113, 134; [publication-049](../doc/publication-049.md) p. 45, 67
+- slowly: 10 pages in 7 documents: [batch-2-066](../doc/batch-2-066.md) p. 5, 6; [publication-003](../doc/publication-003.md) p. 90; [publication-014](../doc/publication-014.md) p. 9; [publication-049](../doc/publication-049.md) p. 22; [publication-054](../doc/publication-054.md) p. 26, 35, 65; [publication-066](../doc/publication-066.md) p. 3; [publication-204](../doc/publication-204.md) p. 2
+- slows: 2 pages in 2 documents: [publication-002](../doc/publication-002.md) p. 20; [publication-003](../doc/publication-003.md) p. 52
+- slpp: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 60
+- sludeman: 4 pages in 4 documents: [publication-022](../doc/publication-022.md) p. 98; [publication-151](../doc/publication-151.md) p. 1; [publication-222](../doc/publication-222.md) p. 1; [publication-223](../doc/publication-223.md) p. 1
+- sludge: 1 page in 1 document: [batch-2-168](../doc/batch-2-168.md) p. 2
+- sluggishness: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 81
+- slump: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 76
+- slums: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 24
+- slurred: 4 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 113, 134; [publication-049](../doc/publication-049.md) p. 45, 67
+- slurs: 1 page in 1 document: [publication-162](../doc/publication-162.md) p. 2

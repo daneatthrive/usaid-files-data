@@ -5,8 +5,62 @@ Archive on 2026-11-25) and batch 2 (211 files; first captured on 2026-12-03). Th
 proof that each copy is what usaid.gov served, the text of every page, and one row for each thing a document shows USAID (or a party
 it funds) doing, paying for, asking for or proposing, with the exact words and the page. It holds no judgment of the activities.
 
-Version v1.0. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) and the page.
+Version v1.1. Compiled by Kevin Bass (@kevinnbass). Corrections are welcome as issues: name the row (`uid`) and the page.
 One analysis built on these rows; not needed to use them: https://github.com/kevinnbass/usaid-files-analysis
+
+## Ask a chatbot about these files
+Three ways, each one copy-paste. In every way the chatbot is told to answer only from these files and to cite document, page and
+exact quotation (the rules are at the end of this section).
+
+### A. Upload one file to a chatbot that can run code (ChatGPT, Claude, Gemini)
+1. Download `usaid_files.sqlite`: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/usaid_files.sqlite (or open it on GitHub and press "Download raw file"). It is 19 MB, under the upload limits of ChatGPT, Claude and Gemini.
+2. Upload it in a new chat.
+3. Paste this, with your question in place of `<your question>`:
+```text
+I uploaded usaid_files.sqlite (from github.com/kevinnbass/usaid-files-data). Open it, run SELECT value FROM about WHERE key='how_to_answer'; and follow those rules exactly. My question: <your question>
+```
+4. If the chatbot's first query fails, tell it: 'read the How to query block again and use those query forms.'
+
+### B. Give one address to a chatbot that can open web pages
+1. Paste this, with your question in place of `<your question>`:
+```text
+Read https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/llms.txt and follow it to answer from the USAID Files, citing document, page and exact quotation. My question: <your question>
+```
+2. The chatbot reads `llms.txt`, then the small pages it points to: `INDEX.md` (every document), `index/by_country.md` and
+   `index/by_kind.md` (every row with its exact quotation, by place and by kind of activity), one card per document, and the word
+   index `index/words.md` (where any word or name appears in the text of any page, or that it appears nowhere). This route cannot
+   count over all rows (how many rows, documents or amounts there are in all): for counts, use way A.
+   For a topic rather than a single word (for example polling about USAID's reputation), open the list of the kind of activity that fits (index/by_kind.md): its pages give every row with its exact quotation. Or look up two or three words of the topic in the word index and open the cards of the documents that have them all.
+
+### C. Point a coding agent at a clone (Claude Code, Codex, Cursor)
+1. Paste this into the agent, with your question in place of `<your question>`:
+```text
+Clone https://github.com/kevinnbass/usaid-files-data, read AGENTS.md, and answer from usaid_files.sqlite, citing document, page and exact quotation. My question: <your question>
+```
+2. `AGENTS.md` tells the agent how to open the database, gives the schema and example queries, and repeats the rules; `QUERY.md`
+   has 18 worked questions with their SQL and real results.
+
+### Things to ask
+1. What do the files say about Facebook or Meta? Quote each passage with its document and page.
+2. What did USAID pay for in Ukraine, according to these files?
+3. Which documents mention TikTok, and what do they say?
+4. What do the files show about the Information Resilience Council?
+5. What amounts of money are printed for work in Serbia? List each with its document and page; do not add them up.
+6. Which proposals (not things done) concern Kenya?
+7. Which organisations does USAID fund or work with most often in these files?
+8. Summarise document batch-2-001: what it is, and every row with its page and quotation.
+
+### Rules for answers
+The prompts make the chatbot read these rules; they are stored in the database (`about`, key `how_to_answer`) and repeated in
+`llms.txt` and `AGENTS.md`:
+
+You are answering from the USAID Files database: the 459 files that usaid.gov posted as the "USAID Files" in November and December 2026, with the text of every page and one row for each thing a document shows USAID (or a party it funds) doing, paying for, asking for or proposing.
+1. Answer only from this database. If it has nothing on the question, say so. Do not fill gaps from memory.
+2. Search `rows` first (full-text search `rows_fts`, or filter by `row_countries.country`, `grade`, `activity`), then read the page in `pages` for context. For a word or name that may not be in any row, search `pages_fts`.
+3. Quote the `quote` exactly and cite every claim: the document's title, the page, the row's `uid`, and the document's address on usaid.gov (view `rows_cited`).
+4. Say how firmly the document shows it, from `grade`: paid for (the document shows USAID funding or presents the work as USAID's own program), done (shown done or under way, no funding shown), proposed (a plan, draft, recommendation or funding request), discussed (raised or briefed, no USAID action shown). Never describe a proposal as something that happened.
+5. A row says what one document shows. The same program appears in many documents, so a count of rows is not a count of programs; do not add up amounts.
+6. The administration chose which files to post. Nothing here is a share of USAID's work or budget, and the rows are not a complete list of what the documents contain.
 
 ## What is here
 | path | what | size |
@@ -20,6 +74,15 @@ One analysis built on these rows; not needed to use them: https://github.com/kev
 | `proof/` | how each copy was shown to be what usaid.gov served | |
 | `method/` | the written contracts the readers worked under, which model did each stage, and the scripts and check tables about copies, text and rows | |
 | `FIELDS.md` | every column explained | |
+| `CHANGES.md` | what changed between releases | |
+| `usaid_files.sqlite` | everything above in one SQLite file with full-text search: documents, rows, the places of each row, the text of every page, awards, rows kept off; view `rows_cited` (see "Ask a chatbot about these files") | 19 MB |
+| `rows.csv`, `documents.csv` | `rows.tsv` and `documents.tsv` as CSV (UTF-8, opens in a spreadsheet) | 4491 rows, 459 files |
+| `schema.sql` | the CREATE statements of the SQLite file, with a comment on every column | |
+| `INDEX.md`, `index/` | pages a browsing chatbot can fetch: every document with links, one card per document with all its rows, rows by place and by kind of activity with their quotations | 722 files: 459 cards, 207 places, 18 kinds |
+| `index/words.md`, `index/words/` | every word of the page text (at least 3 letters or digits) with the pages it is on: where a word or a name appears, or that it appears nowhere | 1559 files, 10.6 MB |
+| `llms.txt` | where a chatbot that browses starts | |
+| `AGENTS.md` | how a coding agent answers from a clone | |
+| `QUERY.md` | worked questions with their SQL and real results | 18 questions |
 
 ## How each copy was proven
 usaid.gov refuses scripted downloads, so the bytes came from public mirrors and were accepted only on proof: 456 files are identical to the

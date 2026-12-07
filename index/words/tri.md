@@ -1,0 +1,47 @@
+# Words beginning with "tri"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/tri.md (links below are relative to it).
+A word beginning with "tri" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- triage: 3 pages in 3 documents: [batch-2-189](../doc/batch-2-189.md) p. 9; [batch-2-195](../doc/batch-2-195.md) p. 4; [publication-211](../doc/publication-211.md) p. 6
+- trial: 6 pages in 5 documents: [publication-014](../doc/publication-014.md) p. 43; [publication-018](../doc/publication-018.md) p. 6, 99; [publication-041](../doc/publication-041.md) p. 6; [publication-064](../doc/publication-064.md) p. 8; [publication-121](../doc/publication-121.md) p. 18
+- trials: 10 pages in 3 documents: [batch-2-184](../doc/batch-2-184.md) p. 2; [publication-018](../doc/publication-018.md) p. 16, 44, 52, 53, 69; [publication-041](../doc/publication-041.md) p. 9, 26, 41, 49
+- triangle: 18 pages in 13 documents: [batch-2-158](../doc/batch-2-158.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 3; [publication-001](../doc/publication-001.md) p. 1; [publication-015](../doc/publication-015.md) p. 1, 2; [publication-047](../doc/publication-047.md) p. 3; [publication-083](../doc/publication-083.md) p. 2, 6; [publication-101](../doc/publication-101.md) p. 1; [publication-111](../doc/publication-111.md) p. 1; [publication-113](../doc/publication-113.md) p. 4; [publication-128](../doc/publication-128.md) p. 1; [publication-156](../doc/publication-156.md) p. 1, 2; [publication-171](../doc/publication-171.md) p. 2, 3; [publication-234](../doc/publication-234.md) p. 1, 2
+- triangulate: 1 page in 1 document: [publication-059](../doc/publication-059.md) p. 29
+- triangulation: 1 page in 1 document: [batch-2-187](../doc/batch-2-187.md) p. 7
+- tribal: 4 pages in 4 documents: [publication-014](../doc/publication-014.md) p. 34; [publication-026](../doc/publication-026.md) p. 5; [publication-066](../doc/publication-066.md) p. 7; [publication-244](../doc/publication-244.md) p. 1
+- tribalism: 2 pages in 1 document: [publication-022](../doc/publication-022.md) p. 41, 50
+- tribes: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 62
+- tribunal: 3 pages in 1 document: [publication-059](../doc/publication-059.md) p. 22, 24, 25
+- tribunals: 3 pages in 1 document: [publication-052](../doc/publication-052.md) p. 31, 47, 48
+- tribune: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 36
+- trickier: 1 page in 1 document: [publication-001](../doc/publication-001.md) p. 4
+- tricking: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 24
+- trickle: 2 pages in 2 documents: [batch-2-076](../doc/batch-2-076.md) p. 1; [batch-2-086](../doc/batch-2-086.md) p. 2
+- trickling: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 82
+- tricks: 2 pages in 2 documents: [batch-2-165](../doc/batch-2-165.md) p. 13; [publication-054](../doc/publication-054.md) p. 92
+- tricky: 4 pages in 4 documents: [batch-2-024](../doc/batch-2-024.md) p. 6; [batch-2-071](../doc/batch-2-071.md) p. 6; [publication-001](../doc/publication-001.md) p. 4; [publication-055](../doc/publication-055.md) p. 1
+- tried: 28 pages in 24 documents: [batch-2-011](../doc/batch-2-011.md) p. 3; [batch-2-020](../doc/batch-2-020.md) p. 3; [batch-2-035](../doc/batch-2-035.md) p. 3; [batch-2-089](../doc/batch-2-089.md) p. 3; [batch-2-092](../doc/batch-2-092.md) p. 25; [batch-2-168](../doc/batch-2-168.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 6; [batch-2-206](../doc/batch-2-206.md) p. 10; [publication-001](../doc/publication-001.md) p. 2, 6; [publication-003](../doc/publication-003.md) p. 109; [publication-014](../doc/publication-014.md) p. 17; [publication-018](../doc/publication-018.md) p. 81; [publication-022](../doc/publication-022.md) p. 37; [publication-025](../doc/publication-025.md) p. 13; [publication-042](../doc/publication-042.md) p. 3; [publication-046](../doc/publication-046.md) p. 2, 3, 5; [publication-049](../doc/publication-049.md) p. 41; [publication-054](../doc/publication-054.md) p. 54; [publication-059](../doc/publication-059.md) p. 15; [publication-066](../doc/publication-066.md) p. 4, 6; [publication-088](../doc/publication-088.md) p. 1; [publication-236](../doc/publication-236.md) p. 2; [publication-247](../doc/publication-247.md) p. 12; [publication-251](../doc/publication-251.md) p. 2
+- tries: 12 pages in 11 documents: [publication-002](../doc/publication-002.md) p. 18, 28; [publication-014](../doc/publication-014.md) p. 58; [publication-018](../doc/publication-018.md) p. 99; [publication-041](../doc/publication-041.md) p. 12; [publication-045](../doc/publication-045.md) p. 5; [publication-052](../doc/publication-052.md) p. 24; [publication-054](../doc/publication-054.md) p. 67; [publication-103](../doc/publication-103.md) p. 1; [publication-108](../doc/publication-108.md) p. 4; [publication-241](../doc/publication-241.md) p. 3; [publication-242](../doc/publication-242.md) p. 4
+- triesman: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 67
+- trigg: 2 pages in 2 documents: [batch-2-100](../doc/batch-2-100.md) p. 1; [batch-2-125](../doc/batch-2-125.md) p. 1
+- trigger: 19 pages in 15 documents: [batch-2-026](../doc/batch-2-026.md) p. 7; [batch-2-071](../doc/batch-2-071.md) p. 2; [batch-2-166](../doc/batch-2-166.md) p. 4; [batch-2-190](../doc/batch-2-190.md) p. 4; [publication-003](../doc/publication-003.md) p. 6, 15, 117; [publication-014](../doc/publication-014.md) p. 11, 67; [publication-018](../doc/publication-018.md) p. 56; [publication-041](../doc/publication-041.md) p. 14; [publication-043](../doc/publication-043.md) p. 2; [publication-049](../doc/publication-049.md) p. 49; [publication-052](../doc/publication-052.md) p. 31, 40; [publication-054](../doc/publication-054.md) p. 28; [publication-096](../doc/publication-096.md) p. 12; [publication-121](../doc/publication-121.md) p. 9; [publication-123](../doc/publication-123.md) p. 1
+- triggered: 6 pages in 6 documents: [batch-2-026](../doc/batch-2-026.md) p. 3; [batch-2-071](../doc/batch-2-071.md) p. 1; [publication-054](../doc/publication-054.md) p. 8; [publication-107](../doc/publication-107.md) p. 19; [publication-121](../doc/publication-121.md) p. 20; [publication-123](../doc/publication-123.md) p. 5
+- triggering: 4 pages in 4 documents: [batch-2-046](../doc/batch-2-046.md) p. 2; [publication-003](../doc/publication-003.md) p. 6; [publication-013](../doc/publication-013.md) p. 1; [publication-047](../doc/publication-047.md) p. 1
+- triggers: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 47
+- trillion: 4 pages in 3 documents: [batch-2-050](../doc/batch-2-050.md) p. 4; [batch-2-131](../doc/batch-2-131.md) p. 4; [publication-014](../doc/publication-014.md) p. 40, 56
+- trimmed: 6 pages in 1 document: [publication-027](../doc/publication-027.md) p. 1, 2, 4, 5, 8, 11
+- trinh: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 12
+- trinidad: 2 pages in 2 documents: [publication-054](../doc/publication-054.md) p. 19; [publication-237](../doc/publication-237.md) p. 2
+- trio: 1 page in 1 document: [batch-2-033](../doc/batch-2-033.md) p. 12
+- trip: 36 pages in 22 documents: [batch-2-004](../doc/batch-2-004.md) p. 2; [batch-2-011](../doc/batch-2-011.md) p. 12; [batch-2-013](../doc/batch-2-013.md) p. 1; [batch-2-025](../doc/batch-2-025.md) p. 4; [batch-2-049](../doc/batch-2-049.md) p. 1; [batch-2-069](../doc/batch-2-069.md) p. 27; [batch-2-092](../doc/batch-2-092.md) p. 4; [batch-2-108](../doc/batch-2-108.md) p. 2; [batch-2-111](../doc/batch-2-111.md) p. 4; [batch-2-113](../doc/batch-2-113.md) p. 1, 2; [batch-2-130](../doc/batch-2-130.md) p. 2; [batch-2-166](../doc/batch-2-166.md) p. 1, 4, 5, 8, 9, 12, 13, 15, 18; [batch-2-190](../doc/batch-2-190.md) p. 1, 4, 5; [batch-2-195](../doc/batch-2-195.md) p. 1, 2; [batch-2-202](../doc/batch-2-202.md) p. 3; [batch-2-203](../doc/batch-2-203.md) p. 1; [publication-055](../doc/publication-055.md) p. 2; [publication-083](../doc/publication-083.md) p. 7, 9; [publication-101](../doc/publication-101.md) p. 1; [publication-119](../doc/publication-119.md) p. 4; [publication-140](../doc/publication-140.md) p. 2; [publication-228](../doc/publication-228.md) p. 2, 3
+- triple: 1 page in 1 document: [batch-2-206](../doc/batch-2-206.md) p. 19
+- tripled: 1 page in 1 document: [batch-2-092](../doc/batch-2-092.md) p. 26
+- tripling: 1 page in 1 document: [batch-2-184](../doc/batch-2-184.md) p. 1
+- tripoli: 2 pages in 2 documents: [publication-018](../doc/publication-018.md) p. 108; [publication-131](../doc/publication-131.md) p. 1
+- tripping: 2 pages in 1 document: [publication-003](../doc/publication-003.md) p. 9, 10
+- trips: 3 pages in 3 documents: [batch-2-013](../doc/batch-2-013.md) p. 1; [batch-2-199](../doc/batch-2-199.md) p. 1; [publication-133](../doc/publication-133.md) p. 1
+- tristan: 1 page in 1 document: [publication-188](../doc/publication-188.md) p. 1
+- tritter: 1 page in 1 document: [publication-143](../doc/publication-143.md) p. 1
+- triumphalism: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 13
+- trivial: 2 pages in 2 documents: [publication-052](../doc/publication-052.md) p. 20; [publication-066](../doc/publication-066.md) p. 3

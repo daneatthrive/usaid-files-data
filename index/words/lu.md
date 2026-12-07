@@ -1,0 +1,54 @@
+# Words beginning with "lu"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/lu.md (links below are relative to it).
+A word beginning with "lu" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- lubricant: 1 page in 1 document: [publication-007](../doc/publication-007.md) p. 31
+- luca: 2 pages in 1 document: [publication-014](../doc/publication-014.md) p. 9, 16
+- lucan: 2 pages in 1 document: [publication-014](../doc/publication-014.md) p. 16, 65
+- lucas: 19 pages in 3 documents: [publication-014](../doc/publication-014.md) p. 39; [publication-046](../doc/publication-046.md) p. 6, 7, 14, 15, 22, 23, 29, 30, 37, 38, 44, 45, 46, 52, 53, 54; [publication-202](../doc/publication-202.md) p. 2, 4
+- luchen: 1 page in 1 document: [publication-185](../doc/publication-185.md) p. 2
+- luci: 8 pages in 1 document: [publication-036](../doc/publication-036.md) p. 1, 2, 3, 5, 6, 7, 8, 9
+- lucia: 2 pages in 2 documents: [publication-014](../doc/publication-014.md) p. 64; [publication-217](../doc/publication-217.md) p. 1
+- lucina: 1 page in 1 document: [publication-018](../doc/publication-018.md) p. 12
+- luck: 9 pages in 6 documents: [batch-2-168](../doc/batch-2-168.md) p. 1; [publication-046](../doc/publication-046.md) p. 3, 5; [publication-058](../doc/publication-058.md) p. 12, 14, 17; [publication-063](../doc/publication-063.md) p. 46; [publication-141](../doc/publication-141.md) p. 2; [publication-228](../doc/publication-228.md) p. 2
+- luckily: 1 page in 1 document: [publication-057](../doc/publication-057.md) p. 5
+- lucky: 1 page in 1 document: [publication-053](../doc/publication-053.md) p. 3
+- lucrative: 2 pages in 1 document: [publication-066](../doc/publication-066.md) p. 3, 6
+- luddite: 1 page in 1 document: [publication-071](../doc/publication-071.md) p. 1
+- ludeman: 5 pages in 4 documents: [publication-022](../doc/publication-022.md) p. 98; [publication-151](../doc/publication-151.md) p. 1; [publication-222](../doc/publication-222.md) p. 1, 2; [publication-223](../doc/publication-223.md) p. 1
+- ludwig: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 15
+- luff: 37 pages in 19 documents: [publication-083](../doc/publication-083.md) p. 1, 2, 7, 9; [publication-113](../doc/publication-113.md) p. 3; [publication-125](../doc/publication-125.md) p. 1; [publication-128](../doc/publication-128.md) p. 1; [publication-160](../doc/publication-160.md) p. 1, 2, 5, 6; [publication-168](../doc/publication-168.md) p. 1; [publication-169](../doc/publication-169.md) p. 1, 3, 4, 5; [publication-170](../doc/publication-170.md) p. 1, 2; [publication-171](../doc/publication-171.md) p. 1, 2; [publication-172](../doc/publication-172.md) p. 3; [publication-190](../doc/publication-190.md) p. 1, 2; [publication-201](../doc/publication-201.md) p. 1, 2; [publication-203](../doc/publication-203.md) p. 1, 2; [publication-205](../doc/publication-205.md) p. 2; [publication-208](../doc/publication-208.md) p. 1; [publication-211](../doc/publication-211.md) p. 1, 3, 4, 5; [publication-214](../doc/publication-214.md) p. 1; [publication-221](../doc/publication-221.md) p. 1; [publication-236](../doc/publication-236.md) p. 1, 2
+- luhansk: 4 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 29, 34; [publication-018](../doc/publication-018.md) p. 74, 75
+- luhrman: 2 pages in 1 document: [publication-014](../doc/publication-014.md) p. 4, 17
+- luhrmann: 5 pages in 1 document: [publication-014](../doc/publication-014.md) p. 4, 14, 17, 66, 68
+- lui: 2 pages in 2 documents: [batch-2-074](../doc/batch-2-074.md) p. 2; [batch-2-095](../doc/batch-2-095.md) p. 3
+- luis: 49 pages in 19 documents: [batch-2-027](../doc/batch-2-027.md) p. 1; [batch-2-069](../doc/batch-2-069.md) p. 1; [batch-2-081](../doc/batch-2-081.md) p. 1; [batch-2-120](../doc/batch-2-120.md) p. 1, 2, 3, 4; [batch-2-154](../doc/batch-2-154.md) p. 1, 2; [publication-003](../doc/publication-003.md) p. 69; [publication-015](../doc/publication-015.md) p. 1; [publication-022](../doc/publication-022.md) p. 1, 68; [publication-042](../doc/publication-042.md) p. 1; [publication-046](../doc/publication-046.md) p. 1, 2, 3, 4, 8, 11, 16, 24, 31, 39, 46, 54; [publication-049](../doc/publication-049.md) p. 2; [publication-054](../doc/publication-054.md) p. 36; [publication-114](../doc/publication-114.md) p. 1, 2, 3; [publication-160](../doc/publication-160.md) p. 1, 2, 4, 5, 6, 7; [publication-169](../doc/publication-169.md) p. 1, 2, 3, 4, 7; [publication-182](../doc/publication-182.md) p. 1, 2; [publication-201](../doc/publication-201.md) p. 1, 2, 3; [publication-202](../doc/publication-202.md) p. 5; [publication-226](../doc/publication-226.md) p. 2
+- luisa: 1 page in 1 document: [publication-160](../doc/publication-160.md) p. 3
+- luiz: 2 pages in 1 document: [publication-054](../doc/publication-054.md) p. 12, 25
+- lukas: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 60
+- lukashenka: 4 pages in 3 documents: [publication-002](../doc/publication-002.md) p. 28; [publication-094](../doc/publication-094.md) p. 1, 2; [publication-251](../doc/publication-251.md) p. 1
+- lukashenko: 1 page in 1 document: [publication-022](../doc/publication-022.md) p. 13
+- luke: 2 pages in 1 document: [publication-014](../doc/publication-014.md) p. 9, 18
+- lula: 2 pages in 1 document: [publication-054](../doc/publication-054.md) p. 12, 25
+- luljeta: 2 pages in 2 documents: [batch-2-100](../doc/batch-2-100.md) p. 1; [batch-2-125](../doc/batch-2-125.md) p. 1
+- lulz: 1 page in 1 document: [publication-064](../doc/publication-064.md) p. 9
+- lumen: 2 pages in 2 documents: [publication-208](../doc/publication-208.md) p. 5; [publication-241](../doc/publication-241.md) p. 7
+- luminate: 6 pages in 4 documents: [batch-2-069](../doc/batch-2-069.md) p. 27; [publication-026](../doc/publication-026.md) p. 13; [publication-031](../doc/publication-031.md) p. 2, 4, 6; [publication-064](../doc/publication-064.md) p. 12
+- lump: 1 page in 1 document: [publication-107](../doc/publication-107.md) p. 3
+- lumped: 1 page in 1 document: [publication-090](../doc/publication-090.md) p. 4
+- luna: 3 pages in 1 document: [batch-2-078](../doc/batch-2-078.md) p. 2, 3, 4
+- lunch: 7 pages in 5 documents: [batch-2-057](../doc/batch-2-057.md) p. 2, 4, 6; [batch-2-084](../doc/batch-2-084.md) p. 1; [batch-2-190](../doc/batch-2-190.md) p. 2; [publication-034](../doc/publication-034.md) p. 3; [publication-175](../doc/publication-175.md) p. 1
+- lunsford: 1 page in 1 document: [batch-2-036](../doc/batch-2-036.md) p. 1
+- luping: 6 pages in 3 documents: [batch-2-143](../doc/batch-2-143.md) p. 1; [publication-193](../doc/publication-193.md) p. 1, 2, 3; [publication-220](../doc/publication-220.md) p. 1, 2
+- lupowsky: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 31
+- lurched: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 13
+- lure: 2 pages in 2 documents: [publication-014](../doc/publication-014.md) p. 8; [publication-087](../doc/publication-087.md) p. 1
+- lures: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 94; [publication-049](../doc/publication-049.md) p. 26
+- lust: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 66
+- luther: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 162; [publication-049](../doc/publication-049.md) p. 89
+- luton: 1 page in 1 document: [batch-2-178](../doc/batch-2-178.md) p. 1
+- lutte: 3 pages in 3 documents: [batch-2-050](../doc/batch-2-050.md) p. 3; [batch-2-074](../doc/batch-2-074.md) p. 2; [batch-2-131](../doc/batch-2-131.md) p. 3
+- lutz: 3 pages in 3 documents: [batch-2-069](../doc/batch-2-069.md) p. 1; [batch-2-166](../doc/batch-2-166.md) p. 20; [batch-2-179](../doc/batch-2-179.md) p. 1
+- luxembourg: 2 pages in 2 documents: [publication-054](../doc/publication-054.md) p. 20; [publication-237](../doc/publication-237.md) p. 1
+- luxury: 2 pages in 2 documents: [batch-2-163](../doc/batch-2-163.md) p. 1; [publication-018](../doc/publication-018.md) p. 22

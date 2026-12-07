@@ -1,0 +1,319 @@
+# Where each word of the page text appears
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words.md (links below are relative to it).
+To find where a word or a name appears in the text of any page, open `index/words/<first two letters>.md` (for "Internews": index/words/in.md) and look the word up. If it is not listed there (or in the files that page points to), it does not appear in the text of any page. Back to [INDEX.md](../INDEX.md).
+
+Words are the runs of letters and digits of the page text, in lower case and without accents (é is e); hyphens, apostrophes and every other sign separate words (fact-checking is listed as fact and checking, USAID's as usaid); words of at least 3 letters or digits are listed. A word on more than 400 pages is named with its count, not listed. Each listed word gives the number of pages and documents it is on, then every page it is on, grouped by document in document order: `doc_id p. 28, 30, 31`, the doc_id linked to the document's card (which has the rows) and the page numbers as plain text. A page read both from its text layer and by OCR counts once.
+
+24685 words in all: 24516 listed in 1044 files by their first two characters, 169 too common to list.
+
+## Files
+- 0: [00](words/00.md) [01](words/01.md) [02](words/02.md) [03](words/03.md) [04](words/04.md) [05](words/05.md) [06](words/06.md) [07](words/07.md) [08](words/08.md) [09](words/09.md) [0f](words/0f.md) [0l](words/0l.md)
+- 1: [10](words/10.md) [11](words/11.md) [12](words/12.md) [13](words/13.md) [14](words/14.md) [15](words/15.md) [16](words/16.md) [17](words/17.md) [18](words/18.md) [19](words/19.md) [1c](words/1c.md) [1d](words/1d.md) [1j](words/1j.md) [1m](words/1m.md) [1p](words/1p.md) [1s](words/1s.md)
+- 2: [20](words/20.md) [21](words/21.md) [22](words/22.md) [23](words/23.md) [24](words/24.md) [25](words/25.md) [26](words/26.md) [27](words/27.md) [28](words/28.md) [29](words/29.md) [2a](words/2a.md) [2b](words/2b.md) [2f](words/2f.md) [2n](words/2n.md) [2p](words/2p.md) [2r](words/2r.md) [2s](words/2s.md)
+- 3: [30](words/30.md) [31](words/31.md) [32](words/32.md) [33](words/33.md) [34](words/34.md) [35](words/35.md) [36](words/36.md) [37](words/37.md) [38](words/38.md) [39](words/39.md) [3a](words/3a.md) [3d](words/3d.md) [3p](words/3p.md) [3r](words/3r.md) [3s](words/3s.md)
+- 4: [40](words/40.md) [41](words/41.md) [42](words/42.md) [43](words/43.md) [44](words/44.md) [45](words/45.md) [46](words/46.md) [47](words/47.md) [48](words/48.md) [49](words/49.md) [4b](words/4b.md) [4c](words/4c.md) [4p](words/4p.md) [4r](words/4r.md) [4t](words/4t.md)
+- 5: [50](words/50.md) [51](words/51.md) [52](words/52.md) [53](words/53.md) [54](words/54.md) [55](words/55.md) [56](words/56.md) [57](words/57.md) [58](words/58.md) [59](words/59.md) [5p](words/5p.md) [5r](words/5r.md) [5t](words/5t.md)
+- 6: [60](words/60.md) [61](words/61.md) [62](words/62.md) [63](words/63.md) [64](words/64.md) [65](words/65.md) [66](words/66.md) [67](words/67.md) [68](words/68.md) [69](words/69.md) [6b](words/6b.md) [6p](words/6p.md) [6r](words/6r.md) [6t](words/6t.md)
+- 7: [70](words/70.md) [71](words/71.md) [72](words/72.md) [73](words/73.md) [74](words/74.md) [75](words/75.md) [76](words/76.md) [77](words/77.md) [78](words/78.md) [79](words/79.md) [7o](words/7o.md) [7p](words/7p.md) [7r](words/7r.md) [7t](words/7t.md) [7x](words/7x.md)
+- 8: [80](words/80.md) [81](words/81.md) [82](words/82.md) [83](words/83.md) [84](words/84.md) [85](words/85.md) [86](words/86.md) [87](words/87.md) [88](words/88.md) [89](words/89.md) [8a](words/8a.md) [8c](words/8c.md) [8e](words/8e.md) [8p](words/8p.md) [8t](words/8t.md)
+- 9: [90](words/90.md) [91](words/91.md) [92](words/92.md) [93](words/93.md) [94](words/94.md) [95](words/95.md) [96](words/96.md) [97](words/97.md) [98](words/98.md) [99](words/99.md) [9a](words/9a.md) [9c](words/9c.md) [9e](words/9e.md) [9t](words/9t.md)
+- a: [a1](words/a1.md) [a2](words/a2.md) [a3](words/a3.md) [a4](words/a4.md) [a5](words/a5.md) [aa](words/aa.md) [ab](words/ab.md) [ac](words/ac.md) [ad](words/ad.md) [ae](words/ae.md) [af](words/af.md) [ag](words/ag.md) [ah](words/ah.md) [ai](words/ai.md) [aj](words/aj.md) [ak](words/ak.md) [al](words/al.md) [am](words/am.md) [an](words/an.md) [ao](words/ao.md) [ap](words/ap.md) [aq](words/aq.md) [ar](words/ar.md) [as](words/as.md) [at](words/at.md) [au](words/au.md) [av](words/av.md) [aw](words/aw.md) [ax](words/ax.md) [ay](words/ay.md) [az](words/az.md)
+- b: [b1](words/b1.md) [b3](words/b3.md) [b6](words/b6.md) [b9](words/b9.md) [ba](words/ba.md) [bb](words/bb.md) [bc](words/bc.md) [bd](words/bd.md) [be](words/be.md) [bf](words/bf.md) [bh](words/bh.md) [bi](words/bi.md) [bj](words/bj.md) [bk](words/bk.md) [bl](words/bl.md) [bm](words/bm.md) [bo](words/bo.md) [bp](words/bp.md) [bq](words/bq.md) [br](words/br.md) [bs](words/bs.md) [bt](words/bt.md) [bu](words/bu.md) [bv](words/bv.md) [bw](words/bw.md) [by](words/by.md) [b取](words/b%E5%8F%96.md)
+- c: [c1](words/c1.md) [c2](words/c2.md) [c4](words/c4.md) [ca](words/ca.md) [cb](words/cb.md) [cc](words/cc.md) [cd](words/cd.md) [ce](words/ce.md) [cf](words/cf.md) [cg](words/cg.md) [ch](words/ch.md) [ci](words/ci.md) [cj](words/cj.md) [ck](words/ck.md) [cl](words/cl.md) [cm](words/cm.md) [cn](words/cn.md) [co](words/co.md) [cp](words/cp.md) [cq](words/cq.md) [cr](words/cr.md) [cs](words/cs.md) [ct](words/ct.md) [cu](words/cu.md) [cv](words/cv.md) [cw](words/cw.md) [cy](words/cy.md) [cz](words/cz.md)
+- d: [d1](words/d1.md) [d3](words/d3.md) [d4](words/d4.md) [da](words/da.md) [db](words/db.md) [dc](words/dc.md) [dd](words/dd.md) [de](words/de.md) [df](words/df.md) [dg](words/dg.md) [dh](words/dh.md) [di](words/di.md) [dj](words/dj.md) [dk](words/dk.md) [dl](words/dl.md) [dm](words/dm.md) [dn](words/dn.md) [do](words/do.md) [dp](words/dp.md) [dr](words/dr.md) [ds](words/ds.md) [dt](words/dt.md) [du](words/du.md) [dv](words/dv.md) [dw](words/dw.md) [dy](words/dy.md) [dz](words/dz.md)
+- e: [e1](words/e1.md) [e3](words/e3.md) [e4](words/e4.md) [e8](words/e8.md) [ea](words/ea.md) [eb](words/eb.md) [ec](words/ec.md) [ed](words/ed.md) [ee](words/ee.md) [ef](words/ef.md) [eg](words/eg.md) [eh](words/eh.md) [ei](words/ei.md) [ej](words/ej.md) [ek](words/ek.md) [el](words/el.md) [em](words/em.md) [en](words/en.md) [eo](words/eo.md) [ep](words/ep.md) [eq](words/eq.md) [er](words/er.md) [es](words/es.md) [et](words/et.md) [eu](words/eu.md) [ev](words/ev.md) [ew](words/ew.md) [ex](words/ex.md) [ey](words/ey.md)
+- f: [fa](words/fa.md) [fb](words/fb.md) [fc](words/fc.md) [fd](words/fd.md) [fe](words/fe.md) [ff](words/ff.md) [fh](words/fh.md) [fi](words/fi.md) [fj](words/fj.md) [fl](words/fl.md) [fm](words/fm.md) [fo](words/fo.md) [fp](words/fp.md) [fq](words/fq.md) [fr](words/fr.md) [fs](words/fs.md) [ft](words/ft.md) [fu](words/fu.md) [fw](words/fw.md) [fy](words/fy.md)
+- g: [g0](words/g0.md) [g2](words/g2.md) [ga](words/ga.md) [gb](words/gb.md) [gc](words/gc.md) [gd](words/gd.md) [ge](words/ge.md) [gf](words/gf.md) [gg](words/gg.md) [gh](words/gh.md) [gi](words/gi.md) [gj](words/gj.md) [gk](words/gk.md) [gl](words/gl.md) [gm](words/gm.md) [gn](words/gn.md) [go](words/go.md) [gp](words/gp.md) [gr](words/gr.md) [gs](words/gs.md) [gt](words/gt.md) [gu](words/gu.md) [gv](words/gv.md) [gw](words/gw.md) [gy](words/gy.md)
+- h: [h1](words/h1.md) [h2](words/h2.md) [ha](words/ha.md) [hb](words/hb.md) [hc](words/hc.md) [he](words/he.md) [hf](words/hf.md) [hh](words/hh.md) [hi](words/hi.md) [hm](words/hm.md) [hn](words/hn.md) [ho](words/ho.md) [hr](words/hr.md) [hs](words/hs.md) [ht](words/ht.md) [hu](words/hu.md) [hw](words/hw.md) [hy](words/hy.md) [hz](words/hz.md)
+- i: [i4](words/i4.md) [ia](words/ia.md) [ib](words/ib.md) [ic](words/ic.md) [id](words/id.md) [ie](words/ie.md) [if](words/if.md) [ig](words/ig.md) [ih](words/ih.md) [ii](words/ii.md) [ij](words/ij.md) [ik](words/ik.md) [il](words/il.md) [im](words/im.md) [in](words/in.md) [io](words/io.md) [ip](words/ip.md) [iq](words/iq.md) [ir](words/ir.md) [is](words/is.md) [it](words/it.md) [iu](words/iu.md) [iv](words/iv.md) [iw](words/iw.md) [iy](words/iy.md) [iz](words/iz.md)
+- j: [ja](words/ja.md) [jb](words/jb.md) [jc](words/jc.md) [jd](words/jd.md) [je](words/je.md) [jg](words/jg.md) [jh](words/jh.md) [ji](words/ji.md) [jj](words/jj.md) [jk](words/jk.md) [jl](words/jl.md) [jm](words/jm.md) [jn](words/jn.md) [jo](words/jo.md) [jp](words/jp.md) [jr](words/jr.md) [js](words/js.md) [jt](words/jt.md) [ju](words/ju.md) [jv](words/jv.md) [jw](words/jw.md) [jz](words/jz.md)
+- k: [k5](words/k5.md) [ka](words/ka.md) [kb](words/kb.md) [kc](words/kc.md) [kd](words/kd.md) [ke](words/ke.md) [kf](words/kf.md) [kg](words/kg.md) [kh](words/kh.md) [ki](words/ki.md) [kl](words/kl.md) [km](words/km.md) [kn](words/kn.md) [ko](words/ko.md) [kp](words/kp.md) [kr](words/kr.md) [ks](words/ks.md) [kt](words/kt.md) [ku](words/ku.md) [kv](words/kv.md) [kw](words/kw.md) [ky](words/ky.md) [kz](words/kz.md)
+- l: [l0](words/l0.md) [l2](words/l2.md) [la](words/la.md) [lb](words/lb.md) [lc](words/lc.md) [ld](words/ld.md) [le](words/le.md) [lf](words/lf.md) [lg](words/lg.md) [li](words/li.md) [lk](words/lk.md) [ll](words/ll.md) [lm](words/lm.md) [ln](words/ln.md) [lo](words/lo.md) [lp](words/lp.md) [lr](words/lr.md) [ls](words/ls.md) [lt](words/lt.md) [lu](words/lu.md) [lv](words/lv.md) [lw](words/lw.md) [ly](words/ly.md)
+- m: [ma](words/ma.md) [mb](words/mb.md) [mc](words/mc.md) [md](words/md.md) [me](words/me.md) [mf](words/mf.md) [mg](words/mg.md) [mh](words/mh.md) [mi](words/mi.md) [mj](words/mj.md) [mk](words/mk.md) [ml](words/ml.md) [mm](words/mm.md) [mn](words/mn.md) [mo](words/mo.md) [mp](words/mp.md) [mq](words/mq.md) [mr](words/mr.md) [ms](words/ms.md) [mt](words/mt.md) [mu](words/mu.md) [mv](words/mv.md) [mw](words/mw.md) [mx](words/mx.md) [my](words/my.md)
+- n: [n0](words/n0.md) [n1](words/n1.md) [na](words/na.md) [nb](words/nb.md) [nc](words/nc.md) [nd](words/nd.md) [ne](words/ne.md) [nf](words/nf.md) [ng](words/ng.md) [ni](words/ni.md) [nl](words/nl.md) [nm](words/nm.md) [nn](words/nn.md) [no](words/no.md) [np](words/np.md) [nr](words/nr.md) [ns](words/ns.md) [nt](words/nt.md) [nu](words/nu.md) [nv](words/nv.md) [nw](words/nw.md) [ny](words/ny.md) [nz](words/nz.md)
+- o: [o5](words/o5.md) [oa](words/oa.md) [ob](words/ob.md) [oc](words/oc.md) [od](words/od.md) [oe](words/oe.md) [of](words/of.md) [og](words/og.md) [oh](words/oh.md) [oi](words/oi.md) [oj](words/oj.md) [ok](words/ok.md) [ol](words/ol.md) [om](words/om.md) [on](words/on.md) [oo](words/oo.md) [op](words/op.md) [or](words/or.md) [os](words/os.md) [ot](words/ot.md) [ou](words/ou.md) [ov](words/ov.md) [ow](words/ow.md) [ox](words/ox.md) [oy](words/oy.md) [oz](words/oz.md)
+- p: [p3](words/p3.md) [p4](words/p4.md) [p5](words/p5.md) [pa](words/pa.md) [pb](words/pb.md) [pc](words/pc.md) [pd](words/pd.md) [pe](words/pe.md) [pg](words/pg.md) [ph](words/ph.md) [pi](words/pi.md) [pj](words/pj.md) [pl](words/pl.md) [pm](words/pm.md) [pn](words/pn.md) [po](words/po.md) [pp](words/pp.md) [pr](words/pr.md) [ps](words/ps.md) [pt](words/pt.md) [pu](words/pu.md) [pv](words/pv.md) [pw](words/pw.md) [py](words/py.md) [pz](words/pz.md)
+- q: [q4](words/q4.md) [qa](words/qa.md) [qc](words/qc.md) [qf](words/qf.md) [qh](words/qh.md) [qi](words/qi.md) [qp](words/qp.md) [qt](words/qt.md) [qu](words/qu.md)
+- r: [r2](words/r2.md) [ra](words/ra.md) [rb](words/rb.md) [rc](words/rc.md) [rd](words/rd.md) [re](words/re.md) [rf](words/rf.md) [rg](words/rg.md) [rh](words/rh.md) [ri](words/ri.md) [rj](words/rj.md) [rk](words/rk.md) [rl](words/rl.md) [rm](words/rm.md) [rn](words/rn.md) [ro](words/ro.md) [rp](words/rp.md) [rq](words/rq.md) [rr](words/rr.md) [rs](words/rs.md) [rt](words/rt.md) [ru](words/ru.md) [rw](words/rw.md) [ry](words/ry.md) [rø](words/r%C3%B8.md)
+- s: [s0](words/s0.md) [s1](words/s1.md) [s3](words/s3.md) [s4](words/s4.md) [sa](words/sa.md) [sb](words/sb.md) [sc](words/sc.md) [sd](words/sd.md) [se](words/se.md) [sf](words/sf.md) [sg](words/sg.md) [sh](words/sh.md) [si](words/si.md) [sk](words/sk.md) [sl](words/sl.md) [sm](words/sm.md) [sn](words/sn.md) [so](words/so.md) [sp](words/sp.md) [sq](words/sq.md) [sr](words/sr.md) [ss](words/ss.md) [st](words/st.md) [su](words/su.md) [sv](words/sv.md) [sw](words/sw.md) [sy](words/sy.md) [sz](words/sz.md)
+- t: [ta](words/ta.md) [tb](words/tb.md) [tc](words/tc.md) [td](words/td.md) [te](words/te.md) [tf](words/tf.md) [tg](words/tg.md) [th](words/th.md) [ti](words/ti.md) [tj](words/tj.md) [tk](words/tk.md) [tl](words/tl.md) [tm](words/tm.md) [tn](words/tn.md) [to](words/to.md) [tp](words/tp.md) [tr](words/tr.md) [ts](words/ts.md) [tt](words/tt.md) [tu](words/tu.md) [tw](words/tw.md) [tx](words/tx.md) [ty](words/ty.md) [tz](words/tz.md)
+- u: [ua](words/ua.md) [ub](words/ub.md) [uc](words/uc.md) [ud](words/ud.md) [ue](words/ue.md) [uf](words/uf.md) [ug](words/ug.md) [uh](words/uh.md) [ui](words/ui.md) [uj](words/uj.md) [uk](words/uk.md) [ul](words/ul.md) [um](words/um.md) [un](words/un.md) [up](words/up.md) [ur](words/ur.md) [us](words/us.md) [ut](words/ut.md) [uv](words/uv.md) [uy](words/uy.md) [uz](words/uz.md)
+- v: [v0](words/v0.md) [v2](words/v2.md) [va](words/va.md) [vc](words/vc.md) [vd](words/vd.md) [ve](words/ve.md) [vf](words/vf.md) [vi](words/vi.md) [vl](words/vl.md) [vm](words/vm.md) [vo](words/vo.md) [vp](words/vp.md) [vr](words/vr.md) [vt](words/vt.md) [vu](words/vu.md) [vv](words/vv.md) [vz](words/vz.md)
+- w: [w2](words/w2.md) [w6](words/w6.md) [wa](words/wa.md) [wd](words/wd.md) [we](words/we.md) [wg](words/wg.md) [wh](words/wh.md) [wi](words/wi.md) [wn](words/wn.md) [wo](words/wo.md) [wp](words/wp.md) [wr](words/wr.md) [wt](words/wt.md) [wu](words/wu.md) [ww](words/ww.md) [wy](words/wy.md)
+- x: [x1](words/x1.md) [x2](words/x2.md) [xe](words/xe.md) [xi](words/xi.md) [xl](words/xl.md) [xm](words/xm.md) [xx](words/xx.md)
+- y: [ya](words/ya.md) [ye](words/ye.md) [yi](words/yi.md) [yl](words/yl.md) [yo](words/yo.md) [yp](words/yp.md) [yr](words/yr.md) [yt](words/yt.md) [yu](words/yu.md) [yv](words/yv.md)
+- z: [z1](words/z1.md) [z4](words/z4.md) [za](words/za.md) [zc](words/zc.md) [ze](words/ze.md) [zh](words/zh.md) [zi](words/zi.md) [zj](words/zj.md) [zk](words/zk.md) [zl](words/zl.md) [zm](words/zm.md) [zo](words/zo.md) [zs](words/zs.md) [zu](words/zu.md) [zv](words/zv.md) [zy](words/zy.md)
+- а: [ав](words/%D0%B0%D0%B2.md) [ад](words/%D0%B0%D0%B4.md) [аи](words/%D0%B0%D0%B8.md) [ал](words/%D0%B0%D0%BB.md) [ам](words/%D0%B0%D0%BC.md) [ан](words/%D0%B0%D0%BD.md) [ап](words/%D0%B0%D0%BF.md) [ас](words/%D0%B0%D1%81.md) [ат](words/%D0%B0%D1%82.md) [ач](words/%D0%B0%D1%87.md)
+- б: [ба](words/%D0%B1%D0%B0.md) [бе](words/%D0%B1%D0%B5.md) [би](words/%D0%B1%D0%B8.md) [бо](words/%D0%B1%D0%BE.md) [бр](words/%D0%B1%D1%80.md) [бу](words/%D0%B1%D1%83.md) [бы](words/%D0%B1%D1%8B.md)
+- в: [ва](words/%D0%B2%D0%B0.md) [ве](words/%D0%B2%D0%B5.md) [ви](words/%D0%B2%D0%B8.md) [вл](words/%D0%B2%D0%BB.md) [во](words/%D0%B2%D0%BE.md) [вр](words/%D0%B2%D1%80.md) [вс](words/%D0%B2%D1%81.md) [вт](words/%D0%B2%D1%82.md) [вы](words/%D0%B2%D1%8B.md) [ві](words/%D0%B2%D1%96.md)
+- г: [ге](words/%D0%B3%D0%B5.md) [ги](words/%D0%B3%D0%B8.md) [гл](words/%D0%B3%D0%BB.md) [го](words/%D0%B3%D0%BE.md) [гр](words/%D0%B3%D1%80.md) [гэ](words/%D0%B3%D1%8D.md)
+- д: [да](words/%D0%B4%D0%B0.md) [де](words/%D0%B4%D0%B5.md) [дж](words/%D0%B4%D0%B6.md) [ди](words/%D0%B4%D0%B8.md) [дл](words/%D0%B4%D0%BB.md) [дн](words/%D0%B4%D0%BD.md) [до](words/%D0%B4%D0%BE.md) [др](words/%D0%B4%D1%80.md) [дэ](words/%D0%B4%D1%8D.md)
+- е: [еж](words/%D0%B5%D0%B6.md) [ек](words/%D0%B5%D0%BA.md) [ес](words/%D0%B5%D1%81.md) [ещ](words/%D0%B5%D1%89.md)
+- ж: [жа](words/%D0%B6%D0%B0.md) [жд](words/%D0%B6%D0%B4.md) [жо](words/%D0%B6%D0%BE.md) [жу](words/%D0%B6%D1%83.md)
+- з: [за](words/%D0%B7%D0%B0.md) [зв](words/%D0%B7%D0%B2.md) [зе](words/%D0%B7%D0%B5.md) [зн](words/%D0%B7%D0%BD.md)
+- и: [ид](words/%D0%B8%D0%B4.md) [из](words/%D0%B8%D0%B7.md) [ил](words/%D0%B8%D0%BB.md) [ин](words/%D0%B8%D0%BD.md) [ис](words/%D0%B8%D1%81.md) [ию](words/%D0%B8%D1%8E.md)
+- к: [ка](words/%D0%BA%D0%B0.md) [ке](words/%D0%BA%D0%B5.md) [ки](words/%D0%BA%D0%B8.md) [кн](words/%D0%BA%D0%BD.md) [ко](words/%D0%BA%D0%BE.md) [кр](words/%D0%BA%D1%80.md) [ку](words/%D0%BA%D1%83.md) [кы](words/%D0%BA%D1%8B.md)
+- л: [ле](words/%D0%BB%D0%B5.md) [ли](words/%D0%BB%D0%B8.md) [лу](words/%D0%BB%D1%83.md) [ль](words/%D0%BB%D1%8C.md)
+- м: [ма](words/%D0%BC%D0%B0.md) [ме](words/%D0%BC%D0%B5.md) [ми](words/%D0%BC%D0%B8.md) [мо](words/%D0%BC%D0%BE.md) [му](words/%D0%BC%D1%83.md) [мэ](words/%D0%BC%D1%8D.md)
+- н: [на](words/%D0%BD%D0%B0.md) [не](words/%D0%BD%D0%B5.md) [ни](words/%D0%BD%D0%B8.md) [но](words/%D0%BD%D0%BE.md) [ну](words/%D0%BD%D1%83.md)
+- о: [об](words/%D0%BE%D0%B1.md) [ог](words/%D0%BE%D0%B3.md) [ор](words/%D0%BE%D1%80.md) [ос](words/%D0%BE%D1%81.md) [от](words/%D0%BE%D1%82.md) [оу](words/%D0%BE%D1%83.md) [оф](words/%D0%BE%D1%84.md)
+- п: [па](words/%D0%BF%D0%B0.md) [пе](words/%D0%BF%D0%B5.md) [пл](words/%D0%BF%D0%BB.md) [пн](words/%D0%BF%D0%BD.md) [по](words/%D0%BF%D0%BE.md) [пр](words/%D0%BF%D1%80.md) [пя](words/%D0%BF%D1%8F.md)
+- р: [ра](words/%D1%80%D0%B0.md) [ре](words/%D1%80%D0%B5.md) [ри](words/%D1%80%D0%B8.md) [ро](words/%D1%80%D0%BE.md) [рп](words/%D1%80%D0%BF.md)
+- с: [сб](words/%D1%81%D0%B1.md) [св](words/%D1%81%D0%B2.md) [се](words/%D1%81%D0%B5.md) [си](words/%D1%81%D0%B8.md) [ск](words/%D1%81%D0%BA.md) [сл](words/%D1%81%D0%BB.md) [см](words/%D1%81%D0%BC.md) [со](words/%D1%81%D0%BE.md) [сп](words/%D1%81%D0%BF.md) [ср](words/%D1%81%D1%80.md) [ст](words/%D1%81%D1%82.md) [су](words/%D1%81%D1%83.md) [сш](words/%D1%81%D1%88.md) [сэ](words/%D1%81%D1%8D.md)
+- т: [те](words/%D1%82%D0%B5.md) [ти](words/%D1%82%D0%B8.md) [то](words/%D1%82%D0%BE.md) [тр](words/%D1%82%D1%80.md)
+- у: [ув](words/%D1%83%D0%B2.md) [уж](words/%D1%83%D0%B6.md) [уз](words/%D1%83%D0%B7.md) [ук](words/%D1%83%D0%BA.md) [ум](words/%D1%83%D0%BC.md) [уп](words/%D1%83%D0%BF.md) [ур](words/%D1%83%D1%80.md)
+- ф: [фи](words/%D1%84%D0%B8.md) [фо](words/%D1%84%D0%BE.md) [фр](words/%D1%84%D1%80.md)
+- х: [ха](words/%D1%85%D0%B0.md) [хо](words/%D1%85%D0%BE.md)
+- ц: [цр](words/%D1%86%D1%80.md)
+- ч: [ча](words/%D1%87%D0%B0.md) [че](words/%D1%87%D0%B5.md) [чи](words/%D1%87%D0%B8.md) [чт](words/%D1%87%D1%82.md) [чы](words/%D1%87%D1%8B.md)
+- ш: [ше](words/%D1%88%D0%B5.md)
+- э: [эв](words/%D1%8D%D0%B2.md) [эд](words/%D1%8D%D0%B4.md) [эи](words/%D1%8D%D0%B8.md) [эк](words/%D1%8D%D0%BA.md) [эл](words/%D1%8D%D0%BB.md) [эн](words/%D1%8D%D0%BD.md) [эп](words/%D1%8D%D0%BF.md) [эт](words/%D1%8D%D1%82.md)
+- ю: [юс](words/%D1%8E%D1%81.md)
+- я: [яв](words/%D1%8F%D0%B2.md)
+- ا: [اح](words/%D8%A7%D8%AD.md) [اخ](words/%D8%A7%D8%AE.md) [اد](words/%D8%A7%D8%AF.md) [اش](words/%D8%A7%D8%B4.md) [اض](words/%D8%A7%D8%B6.md) [اع](words/%D8%A7%D8%B9.md) [ال](words/%D8%A7%D9%84.md) [ام](words/%D8%A7%D9%85.md)
+- ب: [با](words/%D8%A8%D8%A7.md) [بت](words/%D8%A8%D8%AA.md) [بح](words/%D8%A8%D8%AD.md) [بر](words/%D8%A8%D8%B1.md) [بل](words/%D8%A8%D9%84.md) [به](words/%D8%A8%D9%87.md) [بو](words/%D8%A8%D9%88.md)
+- ت: [تا](words/%D8%AA%D8%A7.md) [تح](words/%D8%AA%D8%AD.md) [تخ](words/%D8%AA%D8%AE.md) [تن](words/%D8%AA%D9%86.md) [تو](words/%D8%AA%D9%88.md)
+- ح: [حد](words/%D8%AD%D8%AF.md) [حق](words/%D8%AD%D9%82.md) [حو](words/%D8%AD%D9%88.md)
+- خ: [خب](words/%D8%AE%D8%A8.md) [خل](words/%D8%AE%D9%84.md)
+- د: [دخ](words/%D8%AF%D8%AE.md)
+- ذ: [ذل](words/%D8%B0%D9%84.md)
+- ر: [را](words/%D8%B1%D8%A7.md)
+- ز: [زا](words/%D8%B2%D8%A7.md)
+- س: [سر](words/%D8%B3%D8%B1.md)
+- ش: [شب](words/%D8%B4%D8%A8.md) [شو](words/%D8%B4%D9%88.md)
+- ص: [صح](words/%D8%B5%D8%AD.md) [صف](words/%D8%B5%D9%81.md) [صو](words/%D8%B5%D9%88.md) [صي](words/%D8%B5%D9%8A.md)
+- ط: [طا](words/%D8%B7%D8%A7.md) [طر](words/%D8%B7%D8%B1.md)
+- ع: [عا](words/%D8%B9%D8%A7.md) [عد](words/%D8%B9%D8%AF.md) [عش](words/%D8%B9%D8%B4.md) [عل](words/%D8%B9%D9%84.md)
+- ف: [فا](words/%D9%81%D8%A7.md) [فر](words/%D9%81%D8%B1.md) [فق](words/%D9%81%D9%82.md) [فن](words/%D9%81%D9%86.md) [في](words/%D9%81%D9%8A.md)
+- ق: [قس](words/%D9%82%D8%B3.md) [قص](words/%D9%82%D8%B5.md)
+- ك: [كب](words/%D9%83%D8%A8.md) [كل](words/%D9%83%D9%84.md) [كي](words/%D9%83%D9%8A.md)
+- ل: [لا](words/%D9%84%D8%A7.md) [لب](words/%D9%84%D8%A8.md) [لد](words/%D9%84%D8%AF.md) [لك](words/%D9%84%D9%83.md) [لي](words/%D9%84%D9%8A.md)
+- م: [مح](words/%D9%85%D8%AD.md) [مد](words/%D9%85%D8%AF.md) [مس](words/%D9%85%D8%B3.md) [مم](words/%D9%85%D9%85.md) [من](words/%D9%85%D9%86.md) [مو](words/%D9%85%D9%88.md)
+- ن: [نس](words/%D9%86%D8%B3.md) [نش](words/%D9%86%D8%B4.md) [نف](words/%D9%86%D9%81.md) [نو](words/%D9%86%D9%88.md)
+- ه: [هذ](words/%D9%87%D8%B0.md)
+- و: [وا](words/%D9%88%D8%A7.md) [وت](words/%D9%88%D8%AA.md) [وج](words/%D9%88%D8%AC.md) [وض](words/%D9%88%D8%B6.md) [وق](words/%D9%88%D9%82.md) [وك](words/%D9%88%D9%83.md) [وم](words/%D9%88%D9%85.md) [وي](words/%D9%88%D9%8A.md)
+- ي: [يس](words/%D9%8A%D8%B3.md)
+- अ: [अग](words/%E0%A4%85%E0%A4%97.md) [अत](words/%E0%A4%85%E0%A4%A4.md) [अन](words/%E0%A4%85%E0%A4%A8.md) [अम](words/%E0%A4%85%E0%A4%AE.md) [अव](words/%E0%A4%85%E0%A4%B5.md)
+- उ: [उत](words/%E0%A4%89%E0%A4%A4.md)
+- क: [कक](words/%E0%A4%95%E0%A4%95.md) [कर](words/%E0%A4%95%E0%A4%B0.md) [कष](words/%E0%A4%95%E0%A4%B7.md)
+- ख: [खर](words/%E0%A4%96%E0%A4%B0.md)
+- ग: [गर](words/%E0%A4%97%E0%A4%B0.md)
+- ङ: [ङग](words/%E0%A4%99%E0%A4%97.md)
+- च: [चक](words/%E0%A4%9A%E0%A4%95.md)
+- ज: [जन](words/%E0%A4%9C%E0%A4%A8.md) [जब](words/%E0%A4%9C%E0%A4%AC.md) [जल](words/%E0%A4%9C%E0%A4%B2.md) [जष](words/%E0%A4%9C%E0%A4%B7.md) [जस](words/%E0%A4%9C%E0%A4%B8.md)
+- ड: [डर](words/%E0%A4%A1%E0%A4%B0.md) [डल](words/%E0%A4%A1%E0%A4%B2.md)
+- न: [नव](words/%E0%A4%A8%E0%A4%B5.md)
+- प: [पर](words/%E0%A4%AA%E0%A4%B0.md) [पह](words/%E0%A4%AA%E0%A4%B9.md)
+- फ: [फट](words/%E0%A4%AB%E0%A4%9F.md)
+- ब: [बन](words/%E0%A4%AC%E0%A4%A8.md)
+- भ: [भए](words/%E0%A4%AD%E0%A4%8F.md) [भन](words/%E0%A4%AD%E0%A4%A8.md)
+- म: [मक](words/%E0%A4%AE%E0%A4%95.md) [मत](words/%E0%A4%AE%E0%A4%A4.md) [मह](words/%E0%A4%AE%E0%A4%B9.md)
+- य: [यए](words/%E0%A4%AF%E0%A4%8F.md)
+- र: [रम](words/%E0%A4%B0%E0%A4%AE.md)
+- व: [वय](words/%E0%A4%B5%E0%A4%AF.md) [वस](words/%E0%A4%B5%E0%A4%B8.md)
+- स: [सर](words/%E0%A4%B8%E0%A4%B0.md)
+- ह: [हन](words/%E0%A4%B9%E0%A4%A8.md) [हर](words/%E0%A4%B9%E0%A4%B0.md)
+- ළ: [ළද](words/%E0%B7%85%E0%B6%AF.md)
+- ช: [ชว](words/%E0%B8%8A%E0%B8%A7.md)
+- ธ: [ธน](words/%E0%B8%98%E0%B8%99.md)
+- พ: [พบ](words/%E0%B8%9E%E0%B8%9A.md) [พร](words/%E0%B8%9E%E0%B8%A3.md)
+- ม: [มา](words/%E0%B8%A1%E0%B8%B2.md)
+- ห: [หร](words/%E0%B8%AB%E0%B8%A3.md)
+- โ: [โป](words/%E0%B9%82%E0%B8%9B.md)
+- ა: [აბ](words/%E1%83%90%E1%83%91.md) [აგ](words/%E1%83%90%E1%83%92.md) [ალ](words/%E1%83%90%E1%83%9A.md) [ამ](words/%E1%83%90%E1%83%9B.md) [არ](words/%E1%83%90%E1%83%A0.md) [აქ](words/%E1%83%90%E1%83%A5.md) [აღ](words/%E1%83%90%E1%83%A6.md) [ახ](words/%E1%83%90%E1%83%AE.md)
+- ბ: [ბა](words/%E1%83%91%E1%83%90.md)
+- გ: [გა](words/%E1%83%92%E1%83%90.md) [გმ](words/%E1%83%92%E1%83%9B.md)
+- დ: [და](words/%E1%83%93%E1%83%90.md) [დე](words/%E1%83%93%E1%83%94.md) [დი](words/%E1%83%93%E1%83%98.md) [დღ](words/%E1%83%93%E1%83%A6.md)
+- ე: [ექ](words/%E1%83%94%E1%83%A5.md)
+- ვ: [ვი](words/%E1%83%95%E1%83%98.md) [ვუ](words/%E1%83%95%E1%83%A3.md)
+- თ: [თა](words/%E1%83%97%E1%83%90.md) [თო](words/%E1%83%97%E1%83%9D.md)
+- ი: [ინ](words/%E1%83%98%E1%83%9C.md) [იო](words/%E1%83%98%E1%83%9D.md) [ის](words/%E1%83%98%E1%83%A1.md)
+- კ: [კა](words/%E1%83%99%E1%83%90.md) [კე](words/%E1%83%99%E1%83%94.md) [კო](words/%E1%83%99%E1%83%9D.md) [კუ](words/%E1%83%99%E1%83%A3.md)
+- მ: [მა](words/%E1%83%9B%E1%83%90.md) [მე](words/%E1%83%9B%E1%83%94.md) [მი](words/%E1%83%9B%E1%83%98.md) [მო](words/%E1%83%9B%E1%83%9D.md) [მხ](words/%E1%83%9B%E1%83%AE.md)
+- ო: [ოთ](words/%E1%83%9D%E1%83%97.md) [ომ](words/%E1%83%9D%E1%83%9B.md)
+- პ: [პა](words/%E1%83%9E%E1%83%90.md) [პი](words/%E1%83%9E%E1%83%98.md)
+- ჟ: [ჟო](words/%E1%83%9F%E1%83%9D.md)
+- რ: [რო](words/%E1%83%A0%E1%83%9D.md) [რუ](words/%E1%83%A0%E1%83%A3.md)
+- ს: [სა](words/%E1%83%A1%E1%83%90.md) [სი](words/%E1%83%A1%E1%83%98.md) [სწ](words/%E1%83%A1%E1%83%AC.md)
+- უ: [უნ](words/%E1%83%A3%E1%83%9C.md)
+- ფ: [ფე](words/%E1%83%A4%E1%83%94.md)
+- ღ: [ღო](words/%E1%83%A6%E1%83%9D.md)
+- შ: [შე](words/%E1%83%A8%E1%83%94.md)
+- ჩ: [ჩე](words/%E1%83%A9%E1%83%94.md)
+- ც: [ცო](words/%E1%83%AA%E1%83%9D.md)
+- წ: [წა](words/%E1%83%AC%E1%83%90.md) [წლ](words/%E1%83%AC%E1%83%9A.md)
+- ხ: [ხა](words/%E1%83%AE%E1%83%90.md) [ხე](words/%E1%83%AE%E1%83%94.md) [ხს](words/%E1%83%AE%E1%83%A1.md)
+- ჯ: [ჯი](words/%E1%83%AF%E1%83%98.md)
+- ჰ: [ჰო](words/%E1%83%B0%E1%83%9D.md)
+
+## Too common to list (on more than 400 pages)
+- 2021: 417 pages
+- 2022: 803 pages
+- about: 1050 pages
+- across: 554 pages
+- activities: 530 pages
+- actors: 439 pages
+- address: 541 pages
+- agency: 796 pages
+- all: 1015 pages
+- also: 1190 pages
+- and: 2967 pages
+- any: 706 pages
+- approach: 410 pages
+- are: 1849 pages
+- around: 459 pages
+- based: 614 pages
+- been: 616 pages
+- best: 630 pages
+- between: 418 pages
+- both: 496 pages
+- bureau: 485 pages
+- but: 1197 pages
+- campaigns: 441 pages
+- can: 1371 pages
+- center: 453 pages
+- change: 420 pages
+- civil: 621 pages
+- communications: 505 pages
+- content: 717 pages
+- could: 550 pages
+- countries: 625 pages
+- country: 590 pages
+- data: 510 pages
+- democracy: 1052 pages
+- democratic: 596 pages
+- development: 1066 pages
+- digital: 836 pages
+- disinformation: 1159 pages
+- drg: 549 pages
+- eastern: 486 pages
+- efforts: 604 pages
+- engagement: 540 pages
+- example: 412 pages
+- for: 2636 pages
+- from: 1939 pages
+- get: 404 pages
+- global: 587 pages
+- good: 443 pages
+- google: 539 pages
+- gov: 1470 pages
+- governance: 615 pages
+- government: 682 pages
+- group: 473 pages
+- groups: 403 pages
+- has: 1084 pages
+- have: 1527 pages
+- help: 558 pages
+- how: 1064 pages
+- human: 642 pages
+- impact: 492 pages
+- important: 409 pages
+- include: 420 pages
+- including: 699 pages
+- information: 1648 pages
+- integrity: 642 pages
+- international: 807 pages
+- into: 542 pages
+- issues: 560 pages
+- its: 733 pages
+- just: 486 pages
+- key: 651 pages
+- know: 480 pages
+- level: 431 pages
+- like: 689 pages
+- local: 588 pages
+- make: 484 pages
+- many: 555 pages
+- may: 686 pages
+- mdm: 416 pages
+- media: 1406 pages
+- meeting: 437 pages
+- mission: 444 pages
+- missions: 436 pages
+- more: 1195 pages
+- most: 554 pages
+- national: 463 pages
+- need: 580 pages
+- new: 665 pages
+- news: 423 pages
+- next: 442 pages
+- not: 1189 pages
+- office: 508 pages
+- one: 711 pages
+- online: 516 pages
+- only: 497 pages
+- organizations: 438 pages
+- other: 1046 pages
+- our: 960 pages
+- out: 738 pages
+- over: 503 pages
+- part: 512 pages
+- partners: 646 pages
+- people: 711 pages
+- platforms: 449 pages
+- please: 456 pages
+- policy: 580 pages
+- political: 538 pages
+- program: 671 pages
+- programming: 487 pages
+- programs: 548 pages
+- provide: 463 pages
+- public: 822 pages
+- related: 538 pages
+- report: 437 pages
+- research: 622 pages
+- resilience: 897 pages
+- response: 474 pages
+- review: 412 pages
+- rights: 714 pages
+- security: 614 pages
+- see: 571 pages
+- share: 472 pages
+- should: 618 pages
+- social: 894 pages
+- society: 668 pages
+- some: 871 pages
+- state: 625 pages
+- strategic: 419 pages
+- such: 579 pages
+- support: 873 pages
+- team: 593 pages
+- technology: 508 pages
+- than: 474 pages
+- thanks: 520 pages
+- that: 2100 pages
+- the: 2846 pages
+- their: 1062 pages
+- them: 528 pages
+- there: 893 pages
+- these: 977 pages
+- they: 1006 pages
+- think: 435 pages
+- this: 1980 pages
+- those: 451 pages
+- through: 809 pages
+- time: 961 pages
+- two: 460 pages
+- usaid: 2404 pages
+- use: 664 pages
+- used: 407 pages
+- vera: 598 pages
+- was: 762 pages
+- well: 710 pages
+- were: 437 pages
+- what: 910 pages
+- when: 527 pages
+- where: 648 pages
+- which: 949 pages
+- while: 488 pages
+- who: 686 pages
+- will: 1204 pages
+- with: 2188 pages
+- work: 1015 pages
+- working: 617 pages
+- would: 791 pages
+- wrote: 497 pages
+- you: 1043 pages
+- your: 597 pages
+- zakem: 509 pages

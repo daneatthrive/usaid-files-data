@@ -1,0 +1,7 @@
+# Words beginning with "proy"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/proy.md (links below are relative to it).
+A word beginning with "proy" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- proyecto: 2 pages in 2 documents: [publication-018](../doc/publication-018.md) p. 139; [publication-041](../doc/publication-041.md) p. 70
+- proyekt: 1 page in 1 document: [publication-120](../doc/publication-120.md) p. 3

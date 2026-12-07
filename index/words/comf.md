@@ -1,0 +1,7 @@
+# Words beginning with "comf"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/comf.md (links below are relative to it).
+A word beginning with "comf" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- comfort: 4 pages in 4 documents: [batch-2-050](../doc/batch-2-050.md) p. 9; [batch-2-089](../doc/batch-2-089.md) p. 8; [batch-2-116](../doc/batch-2-116.md) p. 9; [batch-2-131](../doc/batch-2-131.md) p. 9
+- comfortable: 30 pages in 16 documents: [batch-2-066](../doc/batch-2-066.md) p. 7; [batch-2-152](../doc/batch-2-152.md) p. 14; [batch-2-157](../doc/batch-2-157.md) p. 2; [batch-2-174](../doc/batch-2-174.md) p. 8; [publication-001](../doc/publication-001.md) p. 4; [publication-006](../doc/publication-006.md) p. 3, 4, 6, 8, 9, 12, 14, 16, 19, 22, 24, 27, 30, 32, 36; [publication-018](../doc/publication-018.md) p. 58; [publication-034](../doc/publication-034.md) p. 3; [publication-041](../doc/publication-041.md) p. 42; [publication-103](../doc/publication-103.md) p. 1; [publication-113](../doc/publication-113.md) p. 1; [publication-121](../doc/publication-121.md) p. 7; [publication-131](../doc/publication-131.md) p. 1; [publication-172](../doc/publication-172.md) p. 1; [publication-193](../doc/publication-193.md) p. 2; [publication-205](../doc/publication-205.md) p. 1

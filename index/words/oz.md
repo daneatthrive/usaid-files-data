@@ -1,0 +1,8 @@
+# Words beginning with "oz"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/oz.md (links below are relative to it).
+A word beginning with "oz" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- ozabs: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 50
+- ozalp: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 156; [publication-049](../doc/publication-049.md) p. 85
+- ozturk: 1 page in 1 document: [publication-014](../doc/publication-014.md) p. 19

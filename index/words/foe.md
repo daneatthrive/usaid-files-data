@@ -1,0 +1,7 @@
+# Words beginning with "foe"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/foe.md (links below are relative to it).
+A word beginning with "foe" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- foe: 6 pages in 5 documents: [batch-2-006](../doc/batch-2-006.md) p. 1; [batch-2-066](../doc/batch-2-066.md) p. 24; [publication-018](../doc/publication-018.md) p. 136; [publication-029](../doc/publication-029.md) p. 1, 2; [publication-041](../doc/publication-041.md) p. 67
+- foes: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 131; [publication-049](../doc/publication-049.md) p. 64

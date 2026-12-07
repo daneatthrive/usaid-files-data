@@ -1,0 +1,10 @@
+# Words beginning with "sex"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sex.md (links below are relative to it).
+A word beginning with "sex" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- sex: 5 pages in 5 documents: [publication-003](../doc/publication-003.md) p. 136; [publication-049](../doc/publication-049.md) p. 68; [publication-064](../doc/publication-064.md) p. 6; [publication-121](../doc/publication-121.md) p. 4; [publication-130](../doc/publication-130.md) p. 2
+- sexism: 1 page in 1 document: [publication-121](../doc/publication-121.md) p. 8
+- sexual: 26 pages in 15 documents: [batch-2-068](../doc/batch-2-068.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 11; [publication-003](../doc/publication-003.md) p. 87, 136, 146; [publication-004](../doc/publication-004.md) p. 9; [publication-012](../doc/publication-012.md) p. 3; [publication-015](../doc/publication-015.md) p. 1; [publication-018](../doc/publication-018.md) p. 111, 112; [publication-041](../doc/publication-041.md) p. 53; [publication-045](../doc/publication-045.md) p. 7; [publication-049](../doc/publication-049.md) p. 19, 68, 76; [publication-054](../doc/publication-054.md) p. 38; [publication-059](../doc/publication-059.md) p. 13, 17; [publication-096](../doc/publication-096.md) p. 5, 9, 13, 15; [publication-121](../doc/publication-121.md) p. 4, 5; [publication-130](../doc/publication-130.md) p. 2, 3
+- sexuality: 2 pages in 2 documents: [publication-018](../doc/publication-018.md) p. 80; [publication-208](../doc/publication-208.md) p. 4
+- sexually: 7 pages in 6 documents: [publication-003](../doc/publication-003.md) p. 86; [publication-049](../doc/publication-049.md) p. 19; [publication-059](../doc/publication-059.md) p. 7, 17; [publication-096](../doc/publication-096.md) p. 12; [publication-106](../doc/publication-106.md) p. 1; [publication-121](../doc/publication-121.md) p. 5

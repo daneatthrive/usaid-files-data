@@ -1,0 +1,22 @@
+# Words beginning with "pros"
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pros.md (links below are relative to it).
+A word beginning with "pros" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+
+- pros: 7 pages in 7 documents: [batch-2-046](../doc/batch-2-046.md) p. 5; [batch-2-109](../doc/batch-2-109.md) p. 1; [batch-2-157](../doc/batch-2-157.md) p. 3; [batch-2-185](../doc/batch-2-185.md) p. 2; [batch-2-191](../doc/batch-2-191.md) p. 4; [publication-196](../doc/publication-196.md) p. 5; [publication-197](../doc/publication-197.md) p. 4
+- prosafe: 10 pages in 6 documents: [batch-2-128](../doc/batch-2-128.md) p. 4; [batch-2-153](../doc/batch-2-153.md) p. 1; [publication-018](../doc/publication-018.md) p. 1, 8, 139, 140; [publication-022](../doc/publication-022.md) p. 66; [publication-041](../doc/publication-041.md) p. 63, 70; [publication-230](../doc/publication-230.md) p. 2
+- prosecute: 5 pages in 4 documents: [publication-026](../doc/publication-026.md) p. 11; [publication-052](../doc/publication-052.md) p. 6, 49; [publication-059](../doc/publication-059.md) p. 21; [publication-094](../doc/publication-094.md) p. 5
+- prosecuted: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 66
+- prosecuting: 6 pages in 3 documents: [publication-026](../doc/publication-026.md) p. 21; [publication-052](../doc/publication-052.md) p. 3, 6, 48, 49; [publication-054](../doc/publication-054.md) p. 81
+- prosecution: 8 pages in 6 documents: [publication-003](../doc/publication-003.md) p. 17, 21, 124; [publication-017](../doc/publication-017.md) p. 14; [publication-049](../doc/publication-049.md) p. 57; [publication-052](../doc/publication-052.md) p. 49; [publication-059](../doc/publication-059.md) p. 16; [publication-094](../doc/publication-094.md) p. 1
+- prosecutions: 4 pages in 4 documents: [publication-003](../doc/publication-003.md) p. 80; [publication-049](../doc/publication-049.md) p. 12; [publication-052](../doc/publication-052.md) p. 48; [publication-201](../doc/publication-201.md) p. 2
+- prosecutor: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 81
+- prosecutorial: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 58
+- prosecutors: 4 pages in 3 documents: [publication-015](../doc/publication-015.md) p. 2, 9; [publication-114](../doc/publication-114.md) p. 2; [publication-201](../doc/publication-201.md) p. 2
+- prospect: 4 pages in 3 documents: [publication-003](../doc/publication-003.md) p. 4, 21; [publication-052](../doc/publication-052.md) p. 21; [publication-054](../doc/publication-054.md) p. 32
+- prospective: 7 pages in 7 documents: [batch-2-002](../doc/batch-2-002.md) p. 1; [batch-2-112](../doc/batch-2-112.md) p. 1; [batch-2-184](../doc/batch-2-184.md) p. 3; [publication-059](../doc/publication-059.md) p. 25; [publication-082](../doc/publication-082.md) p. 1; [publication-250](../doc/publication-250.md) p. 2; [publication-256](../doc/publication-256.md) p. 1
+- prospects: 27 pages in 7 documents: [publication-003](../doc/publication-003.md) p. 75, 76; [publication-014](../doc/publication-014.md) p. 33, 37; [publication-018](../doc/publication-018.md) p. 89, 137; [publication-021](../doc/publication-021.md) p. 1; [publication-041](../doc/publication-041.md) p. 68; [publication-049](../doc/publication-049.md) p. 8, 9; [publication-054](../doc/publication-054.md) p. 8, 46, 60, 67, 72, 79, 95, 100, 102, 105, 108, 109, 110, 111, 112, 116, 117
+- prosperity: 14 pages in 10 documents: [batch-2-018](../doc/batch-2-018.md) p. 3; [batch-2-025](../doc/batch-2-025.md) p. 3; [batch-2-026](../doc/batch-2-026.md) p. 4; [batch-2-126](../doc/batch-2-126.md) p. 3, 4; [publication-002](../doc/publication-002.md) p. 30; [publication-003](../doc/publication-003.md) p. 4, 64; [publication-012](../doc/publication-012.md) p. 2; [publication-015](../doc/publication-015.md) p. 2; [publication-054](../doc/publication-054.md) p. 107, 114, 122; [publication-238](../doc/publication-238.md) p. 1
+- prosperous: 4 pages in 3 documents: [publication-003](../doc/publication-003.md) p. 31; [publication-054](../doc/publication-054.md) p. 53, 107; [publication-215](../doc/publication-215.md) p. 1
+- prostitutes: 1 page in 1 document: [publication-001](../doc/publication-001.md) p. 2
+- prostitution: 1 page in 1 document: [batch-2-163](../doc/batch-2-163.md) p. 1

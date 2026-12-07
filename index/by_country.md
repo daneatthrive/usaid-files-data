@@ -1,0 +1,212 @@
+# Rows by place
+
+Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/by_country.md (links below are relative to it).
+Every place named in a row (207 pages; spellings that differ only in case, accents, apostrophes or hyphens share a page), with the number of rows. 2345 of the 4491 rows name no place. Back to [INDEX.md](../INDEX.md).
+
+- [22 countries](country/22-countries.md): 1 row
+- [38 countries](country/38-countries.md): 1 row
+- [88 countries and regions](country/88-countries-and-regions.md): 1 row
+- [Afghanistan](country/afghanistan.md): 13 rows
+- [Africa](country/africa.md): 18 rows
+- [Albania](country/albania.md): 3 rows
+- [Americas](country/americas.md): 1 row
+- [Argentina](country/argentina.md): 2 rows
+- [Armenia](country/armenia.md): 28 rows
+- [Asia](country/asia.md): 10 rows
+- [Asia and the Pacific](country/asia-and-the-pacific.md): 10 rows
+- [Asia EE LAC](country/asia-ee-lac.md): 1 row
+- [Asia Pacific](country/asia-pacific.md): 2 rows
+- [Asia region](country/asia-region.md): 4 rows
+- [Association of Southeast Asian Nations (ASEAN)](country/association-of-southeast-asian-nations-asean.md): 1 row
+- [Azerbaijan](country/azerbaijan.md): 14 rows
+- [Balkans](country/balkans.md): 1 row
+- [Bangladesh](country/bangladesh.md): 39 rows
+- [BARMM](country/barmm.md): 3 rows
+- [Belarus](country/belarus.md): 53 rows
+- [Belgium](country/belgium.md): 2 rows
+- [Benghazi, Libya](country/benghazi-libya.md): 2 rows
+- [Benin](country/benin.md): 3 rows
+- [BiH](country/bih.md): 2 rows
+- [Bolivia](country/bolivia.md): 3 rows
+- [Bosnia](country/bosnia.md): 2 rows
+- [Bosnia and Herzegovina](country/bosnia-and-herzegovina.md): 3 rows
+- [Bosnia-Herzegovina](country/bosnia-herzegovina.md): 5 rows
+- [Brazil](country/brazil.md): 11 rows
+- [Bulgaria](country/bulgaria.md): 1 row
+- [Burkina Faso](country/burkina-faso.md): 11 rows
+- [Burma](country/burma.md): 23 rows
+- [BY](country/by.md): 2 rows
+- [Cambodia](country/cambodia.md): 9 rows
+- [Caribbean](country/caribbean.md): 4 rows
+- [Central African Republic](country/central-african-republic.md): 2 rows
+- [Central America](country/central-america.md): 18 rows
+- [Central and Eastern Europe](country/central-and-eastern-europe.md): 2 rows
+- [Central Asia](country/central-asia.md): 24 rows
+- [Central Asia Republics](country/central-asia-republics.md): 4 rows
+- [Central Asian Republics](country/central-asian-republics.md): 2 rows
+- [Central Europe](country/central-europe.md): 2 rows
+- [Chad](country/chad.md): 3 rows
+- [Chile](country/chile.md): 2 rows
+- [China](country/china.md): 2 rows
+- [close to 50 countries](country/close-to-50-countries.md): 2 rows
+- [Coastal West Africa](country/coastal-west-africa.md): 3 rows
+- [Colombia](country/colombia.md): 17 rows
+- [Costa Rica](country/costa-rica.md): 7 rows
+- [Cote d'Ivoire](country/cote-d-ivoire.md): 9 rows
+- [Crimea](country/crimea.md): 2 rows
+- [Czech Republic](country/czech-republic.md): 1 row
+- [Darien gap](country/darien-gap.md): 1 row
+- [Democratic Republic of Congo](country/democratic-republic-of-congo.md): 2 rows
+- [Democratic Republic of the Congo](country/democratic-republic-of-the-congo.md): 5 rows
+- [developing countries around the world](country/developing-countries-around-the-world.md): 1 row
+- [Dominican Republic](country/dominican-republic.md): 17 rows
+- [Donbas](country/donbas.md): 2 rows
+- [DR](country/dr.md): 1 row
+- [DRC](country/drc.md): 4 rows
+- [E&E](country/e-e.md): 7 rows
+- [E&E (UMB, Caucasus)](country/e-e-umb-caucasus.md): 1 row
+- [E&E (UMB, Caucasus, Western Balkans, CEE)](country/e-e-umb-caucasus-western-balkans-cee.md): 1 row
+- [E&E (UMB, Caucasus, Western Balkans, Central Asia)](country/e-e-umb-caucasus-western-balkans-central-asia.md): 1 row
+- [E&E (UMB, Caucasus, Western Balkans, Central Europe)](country/e-e-umb-caucasus-western-balkans-central-europe.md): 1 row
+- [East Africa](country/east-africa.md): 5 rows
+- [Eastern and Southern Caribbean](country/eastern-and-southern-caribbean.md): 1 row
+- [Eastern Europe](country/eastern-europe.md): 5 rows
+- [Eastern Partnership](country/eastern-partnership.md): 2 rows
+- [Ecuador](country/ecuador.md): 16 rows
+- [EE](country/ee.md): 1 row
+- [Egypt](country/egypt.md): 2 rows
+- [El Salvador](country/el-salvador.md): 29 rows
+- [Ethiopia](country/ethiopia.md): 36 rows
+- [Eurasia](country/eurasia.md): 2 rows
+- [Eurasia Non Presence (ENP)](country/eurasia-non-presence-enp.md): 1 row
+- [Europe](country/europe.md): 4 rows
+- [Europe and Eurasia](country/europe-and-eurasia.md): 2 rows
+- [Europe/Eurasia](country/europe-eurasia.md): 3 rows
+- [France](country/france.md): 1 row
+- [Gambia](country/gambia.md): 4 rows
+- [Georgia](country/georgia.md): 150 rows
+- [Germany](country/germany.md): 1 row
+- [Ghana](country/ghana.md): 4 rows
+- [global](country/global.md): 131 rows
+- [Global South](country/global-south.md): 5 rows
+- [Guatemala](country/guatemala.md): 64 rows
+- [Guinea](country/guinea.md): 1 row
+- [Haiti](country/haiti.md): 5 rows
+- [Honduras](country/honduras.md): 28 rows
+- [Hong Kong](country/hong-kong.md): 2 rows
+- [Hungary](country/hungary.md): 1 row
+- [India](country/india.md): 34 rows
+- [Indo-Pacific region](country/indo-pacific-region.md): 1 row
+- [Indonesia](country/indonesia.md): 101 rows
+- [Iraq](country/iraq.md): 22 rows
+- [Jamaica](country/jamaica.md): 2 rows
+- [Japan](country/japan.md): 2 rows
+- [Jordan](country/jordan.md): 20 rows
+- [Kazakhstan](country/kazakhstan.md): 16 rows
+- [Kenya](country/kenya.md): 136 rows
+- [Kenya/East Africa](country/kenya-east-africa.md): 1 row
+- [Korea](country/korea.md): 1 row
+- [Kosovo](country/kosovo.md): 24 rows
+- [Kyrgyz Republic](country/kyrgyz-republic.md): 43 rows
+- [Kyrgyzstan](country/kyrgyzstan.md): 10 rows
+- [LAC](country/lac.md): 15 rows
+- [LAC Region](country/lac-region.md): 6 rows
+- [LAC Regional](country/lac-regional.md): 1 row
+- [Latin America](country/latin-america.md): 6 rows
+- [Latin America and the Caribbean](country/latin-america-and-the-caribbean.md): 3 rows
+- [Lebanon](country/lebanon.md): 3 rows
+- [Liberia](country/liberia.md): 2 rows
+- [Libya](country/libya.md): 99 rows
+- [Lithuania](country/lithuania.md): 1 row
+- [low-and-middle income countries](country/low-and-middle-income-countries.md): 1 row
+- [low-and-middle-income countries (LMICs)](country/low-and-middle-income-countries-lmics.md): 1 row
+- [Macedonia](country/macedonia.md): 4 rows
+- [Madagascar](country/madagascar.md): 1 row
+- [Malawi](country/malawi.md): 5 rows
+- [Malaysia](country/malaysia.md): 5 rows
+- [Maldives](country/maldives.md): 1 row
+- [Mali](country/mali.md): 49 rows
+- [ME](country/me.md): 1 row
+- [MENA](country/mena.md): 6 rows
+- [Mexico](country/mexico.md): 28 rows
+- [Middle East](country/middle-east.md): 4 rows
+- [Middle East and North Africa](country/middle-east-and-north-africa.md): 2 rows
+- [Middle East and North Africa (MENA)](country/middle-east-and-north-africa-mena.md): 1 row
+- [Middle East Mission](country/middle-east-mission.md): 1 row
+- [Misrata, Libya](country/misrata-libya.md): 1 row
+- [Moldova](country/moldova.md): 108 rows
+- [Montenegro](country/montenegro.md): 2 rows
+- [Morocco](country/morocco.md): 2 rows
+- [Mozambique](country/mozambique.md): 2 rows
+- [Myanmar](country/myanmar.md): 6 rows
+- [Nagorno-Karabakh](country/nagorno-karabakh.md): 1 row
+- [NATO countries](country/nato-countries.md): 1 row
+- [Nepal](country/nepal.md): 90 rows
+- [NGCAs](country/ngcas.md): 1 row
+- [Nicaragua](country/nicaragua.md): 57 rows
+- [Nicaragua/El Salvador](country/nicaragua-el-salvador.md): 1 row
+- [Niger](country/niger.md): 3 rows
+- [Nigeria](country/nigeria.md): 5 rows
+- [North Macedonia](country/north-macedonia.md): 18 rows
+- [Northern Macedonia](country/northern-macedonia.md): 1 row
+- [Northern Triangle](country/northern-triangle.md): 3 rows
+- [OTI presence countries](country/oti-presence-countries.md): 2 rows
+- [over 40 countries worldwide](country/over-40-countries-worldwide.md): 1 row
+- [Pakistan](country/pakistan.md): 5 rows
+- [Papua New Guinea](country/papua-new-guinea.md): 13 rows
+- [Paraguay](country/paraguay.md): 5 rows
+- [partner countries](country/partner-countries.md): 3 rows
+- [People’s Republic of China (PRC)](country/people-s-republic-of-china-prc.md): 1 row
+- [Peru](country/peru.md): 34 rows
+- [Philippines](country/philippines.md): 71 rows
+- [Poland](country/poland.md): 2 rows
+- [Regional Asia](country/regional-asia.md): 1 row
+- [Regional Development Mission for Asia](country/regional-development-mission-for-asia.md): 3 rows
+- [ROK](country/rok.md): 1 row
+- [Russia](country/russia.md): 49 rows
+- [Rwanda](country/rwanda.md): 4 rows
+- [Sabha, Libya](country/sabha-libya.md): 1 row
+- [Sahel](country/sahel.md): 24 rows
+- [Saudi Arabia](country/saudi-arabia.md): 1 row
+- [SE Asia](country/se-asia.md): 2 rows
+- [SEA](country/sea.md): 7 rows
+- [Senegal](country/senegal.md): 3 rows
+- [Serbia](country/serbia.md): 186 rows
+- [Sirte, Libya](country/sirte-libya.md): 1 row
+- [Slovakia](country/slovakia.md): 14 rows
+- [Solomon Islands](country/solomon-islands.md): 55 rows
+- [South Africa](country/south-africa.md): 3 rows
+- [South America](country/south-america.md): 1 row
+- [Southeast Asia](country/southeast-asia.md): 15 rows
+- [SPCPS/GFA countries and regions](country/spcps-gfa-countries-and-regions.md): 2 rows
+- [Sri Lanka](country/sri-lanka.md): 15 rows
+- [Sub-Saharan Africa](country/sub-saharan-africa.md): 2 rows
+- [Sudan](country/sudan.md): 22 rows
+- [Switzerland](country/switzerland.md): 1 row
+- [Syria](country/syria.md): 10 rows
+- [Tajikistan](country/tajikistan.md): 15 rows
+- [Tanzania](country/tanzania.md): 29 rows
+- [Thailand](country/thailand.md): 9 rows
+- [The Gambia](country/the-gambia.md): 2 rows
+- [the Philippines](country/the-philippines.md): 2 rows
+- [Togo](country/togo.md): 2 rows
+- [Tripoli, Libya](country/tripoli-libya.md): 1 row
+- [Tunisia](country/tunisia.md): 20 rows
+- [Uganda](country/uganda.md): 9 rows
+- [UK](country/uk.md): 1 row
+- [UKR](country/ukr.md): 1 row
+- [Ukr/ Moldova](country/ukr-moldova.md): 1 row
+- [Ukraine](country/ukraine.md): 231 rows
+- [United States](country/united-states.md): 40 rows
+- [USAID partner countries](country/usaid-partner-countries.md): 4 rows
+- [Uzbekistan](country/uzbekistan.md): 21 rows
+- [Vanuatu](country/vanuatu.md): 1 row
+- [Venezuela](country/venezuela.md): 13 rows
+- [West Africa](country/west-africa.md): 11 rows
+- [West Balkans](country/west-balkans.md): 1 row
+- [West Bank & Gaza](country/west-bank-gaza.md): 2 rows
+- [West Bank and Gaza](country/west-bank-and-gaza.md): 1 row
+- [Western Balkans](country/western-balkans.md): 4 rows
+- [Yemen](country/yemen.md): 3 rows
+- [Zambia](country/zambia.md): 38 rows
+- [Zimbabwe](country/zimbabwe.md): 6 rows
