@@ -1,0 +1,460 @@
+doc_id	format	pages	text_layer_pages	ocr_pages	transcript_pages	sheets	strikeout_annotations	balloon_labels	struck_text_layer	struck_ocr	struck_xlsx	svg_failed	rows_touched	how
+batch-2-001	pdf	4	4	0	0	0	7	0	24	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-002	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-003	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-004	pdf	2	2	0	0	0	1	0	1	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-005	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-006	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-007	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-008	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-009	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-010	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-011	pdf	14	14	2	0	0	9	0	6	0	0	0	0	text layer: strokes over word boxes on 14 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-012	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-013	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-014	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-015	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-016	pdf	3	3	1	0	0	15	0	28	0	0	0	2	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-017	pdf	8	8	0	0	0	18	0	26	0	0	0	0	text layer: strokes over word boxes on 8 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-018	pdf	4	4	1	0	0	4	0	12	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-019	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-020	pdf	4	4	1	0	0	8	0	18	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-021	pdf	3	3	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-022	pdf	9	9	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 9 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-023	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-024	pdf	11	11	0	0	0	2	0	5	0	0	0	0	text layer: strokes over word boxes on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-025	pdf	5	5	2	0	0	4	0	1	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-026	pdf	10	10	10	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 10 pages; OCR: ~~ marks on 10 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-027	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-028	pdf	11	11	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 11 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-029	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-030	pdf	19	19	2	0	0	13	0	16	0	0	0	0	text layer: strokes over word boxes on 19 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-031	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-032	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-033	pdf	15	15	0	0	0	30	0	30	0	0	0	0	text layer: strokes over word boxes on 15 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-034	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-035	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-036	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-037	pdf	3	3	0	0	0	1	0	12	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-038	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-039	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-040	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-041	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-042	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-043	pdf	5	5	4	0	0	0	0	2	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-044	pdf	1	1	0	0	0	1	0	1	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-045	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-046	pdf	8	8	1	0	0	8	0	24	0	0	0	0	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-047	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-048	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-049	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-050	pdf	12	12	10	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 10 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-051	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-052	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-053	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-054	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-055	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-056	pdf	6	6	0	0	0	3	0	4	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-057	pdf	6	5	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-058	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-059	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-060	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-061	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-062	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-063	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-064	pdf	1	1	0	0	0	3	0	4	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-065	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-066	pdf	28	28	5	0	0	35	0	123	0	0	0	0	text layer: strokes over word boxes on 28 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-067	pdf	28	28	18	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 28 pages; OCR: ~~ marks on 18 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-068	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-069	pdf	29	26	11	0	0	8	0	22	0	0	0	0	text layer: strokes over word boxes on 26 pages; OCR: ~~ marks on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-070	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-071	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-072	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-073	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-074	pdf	3	3	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-075	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-076	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-077	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-078	pdf	7	7	0	0	0	231	0	237	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-079	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-080	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-081	pdf	2	2	1	0	0	1	0	1	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-082	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-083	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-084	pdf	2	2	0	0	0	204	0	204	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-085	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-086	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-087	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-088	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-089	pdf	19	19	3	0	0	25	0	83	28	0	0	1	text layer: strokes over word boxes on 19 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-090	pdf	1	1	1	0	0	3	0	3	0	0	0	1	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-091	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-092	pdf	34	31	11	0	0	17	0	61	0	0	0	0	text layer: strokes over word boxes on 31 pages; OCR: ~~ marks on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-093	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-094	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-095	pdf	8	8	5	0	0	15	0	79	0	0	0	1	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-096	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-097	pdf	6	6	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-098	pdf	18	18	11	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 18 pages; OCR: ~~ marks on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-099	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-100	pdf	2	2	1	0	0	2	0	2	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-101	pdf	18	15	9	0	0	2	0	3	0	0	0	0	text layer: strokes over word boxes on 15 pages; OCR: ~~ marks on 9 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-102	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-103	pdf	8	8	1	0	0	23	0	39	0	0	0	2	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-104	pdf	5	5	0	0	0	5	0	35	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-105	pdf	21	21	17	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 21 pages; OCR: ~~ marks on 17 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-106	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-107	pdf	7	7	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-108	pdf	8	8	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-109	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-110	pdf	2	2	0	0	0	10	0	22	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-111	pdf	6	6	2	0	0	6	0	19	0	0	0	0	text layer: strokes over word boxes on 6 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-112	pdf	2	2	0	0	0	0	0	62	0	0	0	2	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-113	pdf	2	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-114	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-115	pdf	18	15	9	0	0	2	0	3	0	0	0	0	text layer: strokes over word boxes on 15 pages; OCR: ~~ marks on 9 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-116	pdf	21	21	5	0	0	26	0	91	0	0	0	0	text layer: strokes over word boxes on 21 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-117	pdf	15	15	7	0	0	14	0	28	0	0	0	0	text layer: strokes over word boxes on 15 pages; OCR: ~~ marks on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-118	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-119	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-120	pdf	4	4	0	0	0	97	0	109	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-121	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-122	pdf	28	28	18	0	0	26	0	78	0	0	0	0	text layer: strokes over word boxes on 28 pages; OCR: ~~ marks on 18 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-123	pdf	1	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-124	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-125	pdf	2	2	2	0	0	2	0	2	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-126	pdf	12	12	1	0	0	32	0	58	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-127	pdf	5	5	5	0	0	2	0	6	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-128	pdf	45	45	10	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 45 pages; OCR: ~~ marks on 10 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-129	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-130	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-131	pdf	12	12	10	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 10 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-132	pdf	2	2	1	0	0	4	0	24	0	0	0	1	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-133	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-134	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-135	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-136	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-137	pdf	2	2	2	0	0	2	0	4	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-138	pdf	12	12	8	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 8 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-139	pdf	9	9	8	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 9 pages; OCR: ~~ marks on 8 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-140	pdf	9	9	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 9 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-141	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-142	pdf	1	1	0	0	0	6	0	13	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-143	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-144	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-145	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-146	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-147	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-148	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-149	pdf	2	2	0	0	0	2	0	2	0	0	0	1	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-150	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-151	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-152	pdf	16	16	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 16 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-153	pdf	12	12	5	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-154	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-155	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-156	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-157	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-158	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-159	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-160	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-161	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-162	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-163	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-164	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-165	pdf	15	15	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 15 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-166	pdf	21	21	3	0	0	1	0	1	0	0	0	0	text layer: strokes over word boxes on 21 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-167	pdf	3	3	0	0	0	83	0	87	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-168	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-169	pdf	2	2	0	0	0	3	0	7	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-170	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-171	pdf	6	6	0	0	0	6	0	18	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-172	pdf	4	4	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-173	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-174	pdf	10	10	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 10 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-175	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-176	pdf	1	1	0	0	0	1	0	1	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-177	pdf	4	4	0	0	0	8	0	8	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-178	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-179	pdf	2	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-180	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-181	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-182	pdf	4	4	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-183	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-184	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-185	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-186	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-187	pdf	13	13	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 13 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-188	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-189	pdf	17	17	1	0	0	0	0	2	0	0	0	1	text layer: strokes over word boxes on 17 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-190	pdf	7	7	5	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-191	pdf	5	5	0	0	0	3	0	9	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-192	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-193	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-194	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-195	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-196	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-197	pdf	2	2	0	0	0	2	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-198	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-199	pdf	5	5	0	0	0	4	0	12	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-200	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-201	pdf	3	3	0	0	0	0	0	26	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-202	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-203	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-204	pdf	5	5	0	0	0	5	0	35	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-205	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-206	pdf	21	21	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 21 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-207	pdf	5	5	2	0	0	7	0	22	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-208	pdf	4	4	0	0	0	1	0	1	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-209	pdf	12	12	2	0	0	20	0	40	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-210	pdf	4	4	0	0	0	15	0	15	0	0	0	2	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+batch-2-211	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-066	mp4	7	0	0	7	0	0	0	0	0	0	0	0	transcript: nothing to see (7 parts); balloon labels searched
+publication-001	mp4	6	0	0	6	0	0	0	0	0	0	0	0	transcript: nothing to see (6 parts); balloon labels searched
+publication-047	mp4	4	0	0	4	0	0	0	0	0	0	0	0	transcript: nothing to see (4 parts); balloon labels searched
+publication-065	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-077	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-073	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-031	pdf	8	8	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-002	pdf	33	16	18	0	0	0	0	35	0	0	0	0	text layer: strokes over word boxes on 16 pages; OCR: ~~ marks on 18 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-049	pdf	92	92	24	0	0	15	0	60	0	0	0	0	text layer: strokes over word boxes on 92 pages; OCR: ~~ marks on 24 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-102	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-200	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-117	pdf	3	0	3	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-115	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-147	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-110	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-123	pdf	19	12	7	0	0	0	10	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-105	pdf	9	9	0	0	0	9	0	108	0	0	0	0	text layer: strokes over word boxes on 9 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-040	pdf	11	11	1	0	0	11	0	55	0	0	0	0	text layer: strokes over word boxes on 11 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-058	pdf	19	6	13	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; OCR: ~~ marks on 13 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-247	pdf	15	15	1	0	0	15	10	30	0	0	0	0	text layer: strokes over word boxes on 15 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-054	pdf	123	123	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 123 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-018	pdf	147	147	21	0	0	0	0	1	0	0	0	0	text layer: strokes over word boxes on 147 pages; OCR: ~~ marks on 21 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-041	pdf	73	73	9	0	0	0	0	5	0	0	0	0	text layer: strokes over word boxes on 73 pages; OCR: ~~ marks on 9 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-034	pdf	4	0	4	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-011	pdf	18	18	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 18 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-050	pdf	3	0	3	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-053	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-051	pdf	8	8	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 8 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-046	pdf	59	14	45	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 14 pages; OCR: ~~ marks on 45 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-014	pdf	68	68	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 68 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-056	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-035	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-009	pdf	22	3	19	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 19 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-024	pdf	5	5	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-025	pdf	18	0	18	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 18 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-042	pdf	8	8	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 8 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-027	pdf	12	1	11	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-038	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-006	pdf	37	37	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 37 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-037	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-060	pdf	15	12	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-043	pdf	5	5	0	0	0	5	0	5	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-008	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-004	pdf	10	10	4	0	0	0	0	11	0	0	0	0	text layer: strokes over word boxes on 10 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-010	pdf	5	5	1	0	0	1	0	11	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-044	pdf	10	6	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-057	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-005	pdf	6	6	0	0	0	1	0	30	0	0	0	1	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-030	pdf	13	8	5	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-039	pdf	2	2	1	0	0	2	0	9	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-003	pdf	167	167	59	0	0	84	0	226	0	0	0	0	text layer: strokes over word boxes on 167 pages; OCR: ~~ marks on 59 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-055	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-012	pdf	5	5	0	0	0	6	0	40	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-019	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-033	pdf	17	17	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 17 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-007	pdf	36	0	36	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 36 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-048	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-016	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-052	pdf	56	56	56	0	0	0	0	18	0	0	0	0	text layer: strokes over word boxes on 56 pages; OCR: ~~ marks on 56 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-036	pdf	22	14	8	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 14 pages; OCR: ~~ marks on 8 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-028	pdf	4	3	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-022	pdf	110	109	1	0	0	30	0	30	0	0	0	5	text layer: strokes over word boxes on 109 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-023	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-032	pdf	3	3	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-017	pdf	17	0	17	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 17 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-045	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-026	pdf	38	32	38	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 32 pages; OCR: ~~ marks on 38 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-059	pdf	39	39	5	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 39 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-013	pdf	2	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-015	pdf	14	0	14	0	0	0	70	0	364	0	0	1	OCR: ~~ marks on 14 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-020	pdf	17	0	17	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 17 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-021	pdf	4	2	2	0	0	0	10	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-029	pdf	2	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-069	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-082	pdf	4	4	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-067	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-071	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-063	pdf	50	12	38	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 12 pages; OCR: ~~ marks on 38 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-076	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-079	pdf	6	6	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-080	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-061	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-081	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-064	pdf	17	2	17	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 17 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-068	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-070	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-074	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-072	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-075	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-078	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-062	pdf	1	0	1	0	0	0	1	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-107	pdf	25	25	4	0	0	2	0	2	0	0	0	1	text layer: strokes over word boxes on 25 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-129	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-205	pdf	3	3	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-172	pdf	7	5	2	0	0	2	0	6	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-083	pdf	13	13	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 13 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-236	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-194	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-134	pdf	7	6	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 6 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-150	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-133	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-183	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-094	pdf	8	8	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 8 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-137	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-175	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-127	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-088	pdf	11	11	0	0	0	11	0	33	0	0	0	0	text layer: strokes over word boxes on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-168	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-119	pdf	4	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-090	pdf	5	5	0	0	0	1	0	8	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-169	pdf	8	4	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-130	pdf	8	5	4	0	0	2	0	2	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-103	pdf	6	6	0	0	0	6	18	18	0	0	0	0	text layer: strokes over word boxes on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-180	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-239	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-159	pdf	3	0	3	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-185	pdf	7	4	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-202	pdf	9	4	5	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-142	pdf	4	3	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-120	pdf	6	4	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-178	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-182	pdf	4	1	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-099	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-116	pdf	2	2	0	0	0	2	0	4	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-114	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-085	pdf	5	5	1	0	0	21	0	31	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-144	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-201	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-138	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-190	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-160	pdf	7	1	6	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-243	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-199	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-198	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-100	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-131	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-223	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-186	pdf	7	2	5	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-113	pdf	4	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-196	pdf	6	5	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-189	pdf	2	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-197	pdf	5	4	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-228	pdf	4	4	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-234	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-151	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-181	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-141	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-240	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-255	pdf	5	4	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-229	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-191	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-087	pdf	2	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-222	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-167	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-227	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-156	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-233	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-171	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-170	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-204	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-225	pdf	4	0	4	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-226	pdf	4	3	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-153	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-166	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-230	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-254	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-252	pdf	5	5	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-193	pdf	5	2	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-250	pdf	2	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-213	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-203	pdf	5	2	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-214	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-245	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-246	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-221	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-217	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-212	pdf	4	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-215	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-184	pdf	10	4	6	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 6 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-140	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-163	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-118	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-176	pdf	4	2	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-125	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-211	pdf	7	4	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-237	pdf	5	5	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 5 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-152	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-218	pdf	4	0	4	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-220	pdf	9	7	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-207	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-096	pdf	18	18	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 18 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-187	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-101	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-235	pdf	2	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-173	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-192	pdf	1	0	1	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-177	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-165	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-154	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-155	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-097	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-143	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-111	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-216	pdf	5	0	5	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-086	pdf	3	3	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-162	pdf	6	2	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-161	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-257	pdf	4	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-248	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-135	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-232	pdf	3	2	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-149	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-148	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-164	pdf	4	1	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-206	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-136	pdf	5	3	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-210	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-209	pdf	3	1	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-109	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-195	pdf	4	2	2	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-157	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-219	pdf	2	0	2	0	0	0	0	0	0	0	0	0	OCR: ~~ marks on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-179	pdf	5	2	3	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; OCR: ~~ marks on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-188	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-132	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-253	pdf	11	11	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 11 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-158	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-174	pdf	2	1	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-106	xlsx	3	0	0	0	3	0	0	0	0	0	0	0	xlsx: struck fonts and runs (3 sheets); balloon labels searched
+publication-256	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-112	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-092	pdf	1	1	0	0	0	1	0	1	0	0	0	1	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-093	pdf	1	1	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-095	pdf	7	7	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 7 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-098	pdf	3	3	1	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-104	pdf	5	5	0	0	0	1	6	18	0	0	0	0	text layer: strokes over word boxes on 5 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-108	xlsx	5	0	0	0	5	0	0	0	0	0	0	0	xlsx: struck fonts and runs (5 sheets); balloon labels searched
+publication-121	pdf	26	26	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 26 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-122	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-126	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-128	pdf	4	4	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-208	pdf	5	1	4	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 4 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-238	pdf	3	3	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 3 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-241	pdf	9	9	0	0	0	0	4	0	0	0	0	0	text layer: strokes over word boxes on 9 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-242	xlsx	5	0	0	0	5	0	0	0	0	0	0	0	xlsx: struck fonts and runs (5 sheets); balloon labels searched
+publication-244	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-249	pdf	2	2	0	0	0	0	0	0	0	0	0	0	text layer: strokes over word boxes on 2 pages; annotations: /StrikeOut searched; balloon labels searched
+publication-251	pdf	2	1	1	0	0	0	3	0	0	0	0	0	text layer: strokes over word boxes on 1 pages; OCR: ~~ marks on 1 pages; annotations: /StrikeOut searched; balloon labels searched

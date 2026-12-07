@@ -1,0 +1,148 @@
+===== page 1 [text layer] =====
+                                 PRE-DECISIONAL DRAFT
+ I.   Introduction (½ page)
+          A. The problem: Information manipulation impacts USAID across all technical
+             sectors — from democracy to critical infrastructure, economic growth and
+             innovation, education, food security, global health, and climate
+                 1. Foreign Malign actors and actors within USAID countries are using
+                     emerging and existing technologies to spread information with the intent
+                     to mislead people or spread false information in ways that undermine
+                     democracy and development and target USAID, and the countries that we
+                     work in overseas.
+          B. Definitions (to be included as a text box and throughout text)
+                 1. Information manipulation: A set of tactics that alter, modify, or
+                     mischaracterize data to shape public opinion, undermine trust in the
+                     authenticity of information, or disrupt democratic decision making.
+                     (Interagency/ODNI definition)
+                 2. Foreign malign influence (FMI): Subversive, undeclared (including
+                     covert and clandestine), coercive or criminal activities by foreign
+                     governments, non-state actors, or their proxies to affect another nation’s
+                     popular or political attitudes, perceptions, or behaviors to advance their
+                     interests. FMI can include efforts to sow division, undermine democratic
+                     processes and institutions, or steer policy and regulatory decisions in
+                     favor of the foreign actor’s strategic objectives. (FBI/ODNI definition)
+                 3. Information integrity refers to the accuracy, consistency and reliability of
+                     information. (UN definition)
+                 4. Information resilience: An individual or community’s ability to operate
+                     effectively in the context of potentially questionable information; to
+                     progress toward and maintain appropriate levels of information integrity
+                     within open information ecosystems, even in the presence of uncertainty
+                     or active manipulation. (Based on White House paper)
+          C. USAID’s response to information manipulation is by strengthening the resilience
+             and integrity of the information environment.
+                 1. Our goal is to build resilient societies.
+                 2. USAID’s approach to the information manipulation problem broadly
+                     reflects two interrelated but distinct challenges: 1) the need to strengthen
+                     the information and media space in the countries in which we operate,
+                     and 2) the need to ensure the safety and security of our staff, partners,
+                     and programs.
+II.   How USAID strengthens information integrity and resilience in partner countries
+      overseas (½ to 1 page max)
+          A. Investing in programming across different international development sectors
+             (e.g. education, governance, health) to strengthen information integrity and
+             resilience and mitigate the harm to our work from this problem.
+                 1. Example: USAID supported the creation of an information manipulation
+                     reporting platform under its Initiative for Media Freedom activity that has
+                     exposed more than 17,000 online articles or posts containing false
+
+===== page 2 [text layer] =====
+                                   PRE-DECISIONAL DRAFT
+                      information that aimed to impact public opinion, and helped double the
+                      number of internationally accredited fact-checking organizations in the
+                      Philippines.
+           B. Building external partnerships to strengthen USAID’s capabilities to address
+              information manipulation.
+                  1. Example: In Indonesia, USAID, together with Meta and a creative agency
+                      (Love Frankie), launched an initiative (Saring Daring University
+                      Challenge) that will engage hundreds of university students from 10
+                      universities in Indonesia to promote digital literacy, critical thinking, and
+                      positive online communications.
+           C. Reducing the physical and digital security risks to USAID missions, programs,
+              and partners.
+                  1. Example: In May 2022, Guatemalan President Giammattei
+                      misrepresented our work, and propagated false claims that USAID was
+                      part of a USG effort to support indigenous groups in “overthrowing” his
+                      government, and indicated he would tell USAID to leave Guatemala. In
+                      response, USAID successfully mounted a coordinated 10-day strategic
+                      communication campaign highlighting USAID’s contributions to improving
+                      lives and rallied broad Guatemalan public support for USAID’s continued
+                      presence.
+           D. Communicating clearly and proactively, so the communities we serve
+              understand the impact of our work.
+                  1. Example: In Kenya, we responded to Kremlin information manipulation by
+                      highlighting the impact of our foreign assistance on crop production, the
+                      benefits to rural communities. As part of this communications effort, we
+                      boosted our messaging online and through other channels. One week’s
+                      worth of digital promotion of USAID’s work reached 773% more people in
+                      Kenya than the previous year of outreach efforts for the USAID/Kenya
+                      Mission.
+III.   How USAID engages with the private sector (1 page)
+           A. GC guidance
+                  1. White House guidance
+                  2. FAQ on Communications with Social Media Companies
+           B. Examples of permissible social media engagement:
+                  1. Working with YouTube in Moldova to train content creators
+                  2. Providing partners with a point of contact
+           C. Examples of non-permissible social media engagement:
+                  1. Content moderation requests not related to USAID staff or activities
+IV.    How missions should respond if they, staff, programs, or partners are affected by
+       information manipulation (¼ page)
+           A. Reach out to your RSO and SEC if the threat poses risks to people, missions,
+              and programs (offer SEC email)
+
+===== page 3 [text layer] =====
+                                     PRE-DECISIONAL DRAFT
+           B. Coordinate with DOC / PAS at Embassy / LPA / Regional Bureau on any
+              potential impact to USAID’s reputation. Communicate with GC/RLO about
+              potential steps
+
+
+
+
+GC note on White House guidance on engaging with tech companies
+
+The White House guidance emphasizes that while Federal agencies can and should
+engage with social media companies, they must continue to exercise caution and work
+with GC to ensure communications are consistent with law, White House guidance, and
+any applicable agency guidance.
+
+
+The guidance states communications should serve a permissible purpose, be consistent
+with Agency authorities and always make clear that the Agency is not ‘telling the social
+media company what to do.’
+
+
+The White House guidance is consistent with past State Department guidance and USAID GC’s
+FAQs, but goes further in highlighting how engagements with social media companies may help
+address national security threats.
+
+Toplines from the Guidance most relevant to USAID:
+      ●   The USG must never coerce social media companies to remove First Amendment
+          protected content.
+      ●   Addressing national security threats, such as election Interference and violent
+          extremism, necessitates appropriate engagement with social media companies. The
+          focus of these engagements is not specific online content (e.g., posts or videos) or
+          content moderation.
+      ●   All engagements need to (1) serve a permissible purpose, (2) be consistent with the
+          Agency’s authorities, and (3) make it clear that “companies are free to make their own
+          choices about what, if anything, those companies will do in response to the
+          information they have received, and that no adverse consequences will result from
+          whatever action the companies may or may not take.” (Guidance, pg. 2).
+              ○ Permissible purposes include:
+
+===== page 4 [text layer] =====
+                                 PRE-DECISIONAL DRAFT
+                    ■    Educating and informing social media companies about evolving online
+                        threats or sharing threat information
+                    ■   Informing the USG’s understanding of how social media companies
+                        address tactics employed by malign actors
+                    ■   Notifying social media companies of specific content that raises
+                        national security concerns (e.g., hostage videos)
+
+
+
+
+Dissemination: Follow lead of PRC approach. Start with call/webinar geared toward mission
+leadership. Then regional webinars.
+
+Draft by March 7

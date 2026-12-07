@@ -1,0 +1,61 @@
+===== page 1 [text layer] =====
+IRC Program Committee re-cap of 4 January meeting
+suabbott@usaid.gov Susan Abbott                       Thursday, January 5, 2023 at 10:34:48 AM Eastern Standard Time
+To: irprograms@usaid.gov IR Sub Programs
+Cc: aschneider@usaid.gov Anton Schneider, kgarrison@usaid.gov Kama Garrison, toheir@usaid.gov Tracy O'Heir
+
+ Dear IRC Programs Committee Members,
+
+ Thank you for joining the bi-weekly call yesterday.
+
+ Welcome to Anton, Kama and Tracey to our sub-group. We are really happy that you are able to help us with our work on
+ this committee.
+
+ To recap, you can find the history of our brainstorms and past meetings here: IRC Program Committee brainstorms.
+
+ Over the past weeks, we have come together to review the MDM programs at USAID and assess the stocktaking exercise
+ and to move that forward. Towards that end, the DRI team is working with NORC, University of Chicago on a new Tasker
+ that will do a deep dive around MDM programs, their theories of change, indicators and any evidence/ research that helps
+ us to improve our understanding around what's working, what's not and why.
+
+ The DRI team is also putting together a series of MDM Learning Retreats that will lead up to an MDM Evidence Summit or
+ Conference, which we will hold in Summer or early Fall 2023 -- more info on this to follow.
+
+ In the meantime, all the Sub-groups in the Information Resilience Council need to put together a workplan. Yesterday we
+ started to crowdsource ideas for this here -- see IRC Workplan.
+
+ Please take a moment to add your ideas to the Workplan in the section for the Program Sub-group. Some of the ideas
+ that we talked about yesterday included:
+
+         Work on developing MDM training modules -- this would need some $$$ -- may need to ask for funds.
+         Launch an internal to USAID CoP around MDM
+         Follow up/ re-vamp of the Disinformation Primer -- make it a living document
+         Develop best practice guides on programming, social media analysis and research/ assessments around MDM
+
+ Before our next meeting, everyone should update workplan tracker with their ideas – if the idea needs money, please
+ indicate that. If you want to take the lead on an activity or join/ work together w someone on it, please indicate that. We
+ will finalize the workplan at our next meeting.
+
+ Also at our next meeting we will discuss renaming ourselves Programming + Learning Sub-Group. As a group, it would be
+ great to come up w a set of parameters of what we do, how we define ourselves, so that it’s clear to us and others on the
+ IRC and @ USAID about our remit and what we work on.
+
+ Thanks everyone,
+
+ Susan
+
+ --
+ Susan Abbott
+ Information Resilience &Tech Advisor
+ Democratic Resilience and Innovation Team
+ Center for Democracy, Human Rights, and Governance
+ US Agency for International Development
+ Contractor with WWC Global, a Pequot Company
+ Mobile:
+ Email: suabbott@usaid.gov
+
+
+ --
+ You received this message because you are subscribed to the Google Groups "IR Sub Programs" group.
+ To unsubscribe from this group and stop receiving emails from it, send an email to
+ To view this discussion on the web visit

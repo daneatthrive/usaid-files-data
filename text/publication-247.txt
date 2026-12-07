@@ -1,0 +1,546 @@
+===== page 1 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+All:
+
+We will have a meeting with Meta (aiming the last week of September) to reset on ways that Meta and Whatsapp can support USAID
+missions and partners. We plan to discuss support and engagement that loosely ties to these three categories:
+
+Categories:
+   1. Resilience Building
+          a. Trainings on digital literacy and access to information
+          b. Trainings on mis/disinfo related to political processes and elections,                                                Commented [1]: And possibly support for media
+          c. Connecting partners with digital platforms and independent fact checking organizations                                development, including support to social media content
+                                                                                                                                   providers, fact-checking and work on disinformation,
+          d. Engagement around preventing, mitigating, and responding to technology-facilitated gender-based violence (TFGBV),     discussing the restrictive landscape for social media in
+              experienced by women in politics and public life on Meta's and other widely-used platforms.                          countries like Jordan and possible requests by
+                                                                                                                                   government to social media platforms, such as Meta.
+          e. Prevention and Response to Irregular Migration, Trafficking in Persons (TIP) and Human Smuggling
+                 i.  Engagement around preventing, mitigating, and responding to migrant smuggling (coyotes) and human
+                     trafficking experienced by Guatemalans on Meta's and other widely-used platforms as a means for recruitment
+                     and communication.
+                ii.  Engagement around preventing, mitigating, and responding to fraud and misinformation campaigns regarding
+                     temporary work visa programs.
+               iii.  Engagement around mitigating the use of Meta products in the formation of mass migrant movements
+                     (Caravans) and cross-national migrant movements.
+   2. Support to our missions and partners (expedited review)
+          a. Strengthening relationships and fostering collaboration between mission partners/civil society and Meta; external
+              engagement
+          b. Improving the response time and overall responsiveness to partner organizations’ (civil society, media et al) cases
+              with Meta that involve hacking, blackmailing, hate speech etc. especially in the countries of Global South.
+   3. Awareness and information sharing (local partners and missions ability to share on-the-ground information and experiences)
+      during steady state and key events.
+
+
+
+
+Sincerely, Vera
+
+===== page 2 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+Categories
+   1. Resilience Building
+   2. Support to our missions and partners (expedited review)
+   3. Awareness and information sharing (providing local partners and missions w/ the ability to share on-the-ground information
+      and experiences)
+
+
+
+ Bureau        Countries of Impact               Requests                                                 POC
+
+ E&E           Belarus                           Resilience building:                                     Shannon Maguire
+               Eurasia Non Presence (ENP)       ● Trainings on cross Check, Meta Pro, Fact-               <smaguire@usaid.gov>
+               Moldova                             checking program
+                                                ● Meta would provide tips on audience
+                                                   engagement/reach with the algorithm changes
+                                                ● Information on the ad library and navigating it both
+                                                   for safety/security (if partners are purchasing) and
+                                                   targeting ads
+                                                ● Training that focuses on monetization
+
+
+ E&E           Slovakia                          Open engagement/dedicated discussion of fact-         Shannon Maguire             Commented [2]: No immediate needs from civil
+                                                 checking organizations, representatives of the Slovak <smaguire@usaid.gov>        society and media. Let's to make any specific requests
+                                                                                                       Olesia Gardner,             to Meta on support to civil society after the elections
+                                                 Media Council, and Meta on the following areas:                                   (September 30).
+                                                                                                       ogardner@usaid.gov
+                                                 Awareness & info sharing:
+
+                                                       ●   Providing data access to vetted
+                                                           researchers so that the researchers can
+                                                           validate or check platforms’ decisions to
+                                                           take down or moderate content, as well as
+                                                           recommendation systems.
+
+===== page 3 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                            Support:                                                                             Commented [3]: Yes, during the GLOBSEC Forum,
+                                                                                                                 Globsec facilitated a closed meeting between Meta, the
+                               ●       Confirming points of contact for Slovakia, who                            European Commission and state representatives of
+                                                                                                                 Slovakia. Meta shared that they are investing in media
+                                       will have a fast-track channel to large                                   literacy campaigns on Facebook, in cooperation with a
+                                       platforms (this seems to have started already                             Slovak NGO, however, it is not clear who exactly they
+                                                                                                                 have partnered with. The Council for Media Services of
+                                       following the meeting with Meta, facilitated by                           Slovakia, a body that is expected to be a Slovak Digital
+                                       Globsec in May, but good to confirm and                                   Service Coordinator under DSA, who was present at
+                                       check on how it's going)                                                  the meeting, confirmed that there is now an open so-
+                                                                                                                 called “escalation channel” between the Council and
+                                                                                                                 Meta, and they have regular meetings. We need to
+                            Resilience building:                                                                 encourage Meta to continue close cooperation with the
+                                                                                                                 Council for faster take-downs of reported illegal
+                                                                                                                 content. It takes 5 days to 2 weeks right now for a
+                                   ●     Discussing measures of demonetization of                                response from Meta that an action was taken (without
+                                         disinformation and recommendation                                       details).
+                                         systems to stop recommending harmful                                    Commented [4]: Before asking Meta for specific skill-
+                                         content to users.                                                       building workshops, I would like to reach out to them to
+                                                                                                                 crosscheck what their needs are. For example,
+                                   ●     As several Slovakia partners are very                                   Demagog Slovakia just got their IFCN certification.
+                                         skilled in identifying and tracking                                     They will apply to Meta to become Meta's Third-Party
+                                         disinformation (Globsec, Demagog,                                       Fact-Checking Program in September. We should
+                                                                                                                 encourage Meta to get them into the program ASAP.
+                                         Infosecurity, Gerulata), it would be useful to
+                                                                                                                 Commented [5]: @ogardner@usaid.gov We're
+                                         hold a workshop on a new foundational                                   planning to meet with Meta next week (I'll email you
+                                         large language model, known as Large                                    with more soon), so if there are specific asks beyond
+                                         Language Model Meta AI or LLaMA, which                                  this, it would be good to know now!
+                                         is supposed to be free to the research                                  Commented [6]: @Kayla, I will email you today with
+                                                                                                                 questions/ asks for the upcoming call.
+                                         community.
+                                                                                                                 Commented [7]: These two have access to data and
+                                                                                                                 are able to scrape data from various social media
+E&E        Central Europe   Resilience building:                                          Shannon Maguire        platforms and analyze it pretty well. I would need to
+                                                                                                                 check with them first what their current needs are
+                                                                                          <smaguire@usaid.gov>   before making any asks from Meta.
+                            Regional training program for Central Europe more             Olesia Gardner
+                                                                                          ogardner@usaid.gov     Commented [8]: I don't think a training program is
+                            broadly to help build engaged and loyal audiences for                                needed, but more open conversations between Meta
+                            fact-checking organizations (maybe members of the                                    and independent media organizations on
+                                                                                                                 transparency. The EU’s Digital Service Act came into
+                            third-party fact-checking program in CE).                                            force in August 2023, in July Meta did a stress test on
+                                                                                                                 complying                                               ...
+
+===== page 4 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+
+
+                                          A workshop could bring together fact-checking                                  Commented [9]: Can we please ask Meta to have this
+                                          organizations to innovate, learn from experts and one                          workshop during the CE Media Trends conference in
+                                                                                                                         December? It will really be appreciated.
+                                          another, and collaborate on new strategies to
+                                          improve their business both on and off Meta.
+
+                                          We can connect Meta with Zinc, which is already
+                                          working in the region, and they could help organize
+                                          such a training/workshop.
+
+CPS        Libya, Mozambique, Papua       Resilience building
+           New Guinea, and the Coastal       - Digital literacy and resilience training for       Amy Malessa
+           West Africa region including           partners in SPCPS/GFA countries and             (amalessa@usaid.gov)
+           Benin, Côte d’Ivoire, Ghana,
+                                                  regions (see list to the left)
+           Guinea, Togo, and Burkina
+           Faso                              - Training for CPS programs and partners on          Kevin Melton
+                                                  Meta policies, procedures, and features to      (kmelton@usaid.gov)
+           Plus OTI presence countries            better understand how to create, promote,
+           and Belarus                            target, and monitor content
+                                             - Online/digital safety training for women
+                                                  leaders and activists, especially in
+                                                  SPCPS/GFA countries and regions
+                                             - Ad credits, trainings, and mentoring to amplify
+                                                  the voices of USAID partners implementing
+                                                  WPS and gender equality activities, including
+                                                  women and youth-led communication
+                                                  campaigns
+                                             - Collaboration and potential partnership with
+                                                  Meta on the prevention and response to
+                                                  Technology Facilitated Gender-Based
+                                                  Violence (TFGBV) for women, girls, and other
+                                                  vulnerable populations
+
+===== page 5 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+
+
+                      Information sharing
+                          - Information sharing to better understand how
+                             Meta is preparing for and responding to
+                             content that might lead to violence and/or
+                             mass atrocities, including emerging trends
+                             and concerns from USAID’s perspective on-
+                             the-ground
+                          - With appropriate privacy safeguards,
+                             providing data access for independent
+                             researchers who are studying trends related
+                             to disinformation, hate speech, and
+                             technology-facilitated violence
+
+                      Support
+                         - Process to streamline the referrals into Meta’s
+                            Trusted Partner Network and Cross Check
+                            Program - and ask for a venue to discuss
+                            feedback and actions to improve the
+                            responsiveness of network
+
+
+DRG/Electio           For the Support to Missions and Partners Category,       Michael McNulty
+ns and                key questions our partners would likely be interested    (mmcnulty@usaid.gov)
+Political             in are:
+Processes              ● How does one get verified? Is there any
+(EPP) team                prioritization for reviewing such groups' requests
+                          by Meta ahead of elections?
+                       ● How does Meta work to identify and combat
+                          foreign influence operations and other types of
+                          coordinated inauthentic activity on its platforms?
+                          When identified, what are Meta's plans for
+                          sharing information on such activity to EMBs and
+
+===== page 6 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                           other key election stakeholders?
+                         ● How does one report suspected disinfo or
+                           otherwise flag content that may be illegal or
+                           conflict with the terms of service? What does
+                           Meta do with flagged content?
+                         ● What is Meta doing to enhance account security
+                           for higher profile election stakeholders (e.g., EMB
+                           leaders, presidential candidates, party leaders,
+                           heads of observer groups, etc.)?
+
+
+LAC-CAM    El Salvador   Resilience building:                                    Claudia Martinez
+                         -                                                       (clamartinez@usaid.gov)
+                         Support:
+                         - Establish a permanent discussion table with CSOs
+                         and media to discuss algorithm implications for their
+                         work countering misinformation.
+
+           Guatemala     Information on how to take advantage of FB groups       Spencer Milian
+                         for creating safe networking spaces.                    smilian@usaid.gov
+
+                         Perception studies on specific topics, because.FB
+                         launches some surveys. We can try to take
+                         advantage of them.
+
+                         Engage the migrant diaspora with the local
+                         governments for public accountability.                                            Commented [10]: @smilian@usaid.gov hi! Can you
+                                                                                                           please expand on this? I'm not sure what the ask is for
+                         Information protection on personal data especially                                Meta
+                                                                                                           _Assigned to smilian@usaid.gov_
+                         vulnerable groups.
+
+                         Improve filters at the moment to review and approve
+                         posts.
+
+                         The above comments also apply for Instagram.
+
+===== page 7 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                      Digital Infrastructure: Meta could invest in building
+                      digital infrastructure to improve internet access and
+                      connectivity in underserved or remote areas within
+                      municipalities. This would help bridge the digital
+                      divide and enable more residents to access online
+                      services and information.
+
+                      Community Engagement: Meta could create tools
+                      and resources to help municipal governments better
+                      engage with their communities through social media
+                      and other online platforms. This might include
+                      training programs for local officials on effective online
+                      communication and engagement strategies.
+
+                      Data Analytics: Meta has access to vast amounts of
+                      user data. With appropriate privacy safeguards, this
+                      data could be leveraged to provide municipalities with
+                      insights into local trends, public sentiment, and
+                      emerging issues. This information could be valuable
+                      for informed decision-making.
+
+                      Public Safety and Emergency Response: Meta could
+                      collaborate with municipalities to develop tools that
+                      enhance public safety and emergency response. This
+                      might include real-time communication platforms for
+                      first responders, community alert systems, and crisis
+                      response coordination.
+
+                      Smart Cities Initiatives: Meta could partner with
+                      municipalities to support smart city initiatives. This
+                      might involve providing technology solutions for traffic
+                      management, waste management, energy efficiency,
+                      and other urban challenges.
+
+                      Privacy and Data Security: Given its expertise in data
+                      privacy and security, Meta could assist municipalities
+
+===== page 8 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                      in developing robust data protection policies and
+                      cybersecurity measures to safeguard sensitive citizen
+                      information.
+
+                      Guatemala Entrepreneurship Development
+                      Initiative (GEDI) and Meta that can make a
+                      partnership beneficial for both parties:
+
+                         ●   Digital Access and Training: Meta can
+                             contribute by providing digital access and
+                             training resources to entrepreneurs in
+                             Guatemala. This includes helping
+                             entrepreneurs harness the power of digital
+                             marketing, e-commerce, and online platforms
+                             to expand their businesses and reach new
+                             markets.
+                         ●   Access to Finance: GEDI focuses on
+                             improving access to finance for small and
+                             growing businesses. Meta could potentially
+                             support or facilitate connections with financial
+                             institutions or investors that align with GEDI's
+                             objectives, helping these businesses secure
+                             the funding they need to grow.
+                         ●   Technology and Tools: Meta can provide
+                             access to its suite of business tools and
+                             resources, including advertising platforms,
+                             data analytics, and marketing insights. These
+                             tools can empower entrepreneurs to better
+                             understand and reach their target audiences.
+                         ●   Youth Education and Digital Skills: GEDI aims
+                             to support youth education, particularly in
+                             regions with high levels of irregular migration.
+                             Meta can contribute to this by offering digital
+                             skills training programs for young people,
+                             helping them build valuable skills for the
+                             future job market.
+
+===== page 9 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                           ●   Networking and Collaboration: Meta can
+                               facilitate networking opportunities for GEDI by
+                               connecting it with other organizations,
+                               entrepreneurs, and stakeholders in the
+                               region. This can help GEDI expand its
+                               network and access new resources.
+
+
+                                                                                 —---------------------------
+                       Engagement around preventing, mitigating, and             Jose Lopez
+                       responding to migrant smuggling (coyotes) and
+                       human trafficking experienced by Guatemalans on
+                       Meta's and other widely-used platforms as a means
+                       for recruitment and communication.
+                       Engagement around preventing, mitigating, and
+                       responding to fraud and misinformation campaigns
+                       regarding temporary work visa programs,
+                       Engagement around mitigating the use of Meta
+                       products in the formation of mass migrant
+                       movements (Caravans) and cross-national migrant
+                       movements
+
+           Honduras
+
+
+           Nicaragua    Support (priority):                                      Amanda Fagerblom
+                       ● Coordination tracking troll networks targeting our      (afagerblom@usaid.gov)
+                          partners (and doxing removal)
+                       ● Rapid response/clear channels to tech assistance
+                          for account recovery
+                       ● Mitigation/preventative support to update accounts
+                          (2FA setup, correction for admin, etc.)
+
+===== page 10 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                       Capacity (from exile - out of Costa Rica):
+                      ● Trainings on cross Check, Meta Pro, Fact-
+                         checking program; monetization
+                      ● Consultation for audience engagement/reach with
+                         the algorithm changes
+                      ● Information on the ad library and navigating it both
+                         for safety/security (if partners are purchasing) and
+                         targeting ads
+                      ● Effective disinformation awareness-raising
+                         campaign development
+
+           Mexico
+
+LAC-SA     Peru       Meta is part of Internet para Todos (IpT), or Internet Carla Queirolo
+                      for All, The company formed out of a collaboration     (cqueirolo@usaid.gov)
+                      between IDB Invest, the private-sector arm of the IDB
+                      Group, Telefónica, Meta and the Development Bank
+                      of Latin America (CAF). IpT plans to provide 4G
+                      mobile internet access to 6 million people in more
+                      than 30,000 rural areas in Peru.
+
+                      Specifically, Meta could invest in building digital
+                      infrastructure to improve internet access and
+                      connectivity in underserved or remote areas of the
+                      Peruvian Amazon where illegalities take place. This
+                      would help bridge the digital divide and enable more
+                      population to access online services and information.
+                      USAID/Peru envisions building Connections by
+                      promoting investments in secure, diverse, and
+                      resilient Information and Communication’s
+                      Technology areas.
+
+                      Additionally:
+                      Trainings on digital literacy and access to information
+
+===== page 11 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+
+                      Trainings on mis/disinfo related to political processes
+                      and elections, and connecting partners with digital
+                      platforms and independent fact-checking
+                      organizations
+
+                      Engagement around preventing, mitigating, and
+                      responding to technology-facilitated gender-based
+                      violence (TFGBV), experienced by women in politics
+                      and public life on Meta's and other widely-used
+                      platforms.
+
+                      Strengthening relationships and fostering
+                      collaboration between mission partners/civil society
+                      and Meta; external engagement
+
+                      C-TIP campaigns
+
+LAC-CAR    Haiti         1) Fact checking and control of misinformation,        Erik Pacific
+                            particularly around elections and planned           (epacific@usaid.gov)
+                            foreign (Kenyan) security forces. 2)
+                            Collaboration with USAID’s misinformation
+                            reduction program; and 3) helping to bolster/
+                            enhance effectiveness of/ Meta’s Trusted
+                            Partner program in Haiti to reduce
+                            disinformation and ensure factual content.
+
+           Jamaica       1) Trainings on digital literacy and access to
+                            information
+                         2)
+
+AFR
+
+DRG /
+ACTF
+
+===== page 12 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+ME         Libya                                                               Sterling Roop
+                      Support:                                                 (sroop@usaid.gov)
+                      Our implementing partner BBC media action
+                      (BBCMA) is blocked by Meta from boosting their
+                      postings to share public interest stories, election
+                      related information and countering mis/disinformation
+                      with their El Kul platform on Facebook. USAID and
+                      BBCMA have failed to unlock this issue and now it is
+                      impacting critical life saving information to the
+                      humanitarian disaster in eastern Libya. How can we
+                      solve this issue to boost the reach of El Kul’s posts?
+
+                      El Kul is a Libyan social media platform with over 1.2
+                      million followers. A team of Libya-based freelance
+                      reporters and Tunis-based BBC Media Action content
+                      producers make daily El Kul content that promotes
+                      the inclusion and participation of women in society
+                      and tolerance of diversity amid the conflict.
+
+                      BBCMA has been struggling with boosting and
+                      promoting posts related to elections related issues
+                      and has tried to address this issue with Meta
+                      regionally throughout 2023 to their MENA teams.
+                      They have also raised this issue with Vera when she
+                      was in Tunis in May 2023. However, the issue
+                      remains unresolved.
+
+                      Following the recent massive flooding in eastern
+                      Libya from Storm Daniel, Meta was blocking the
+                      boosting of potential life saving information from
+                      BBCMA. El Kul is the only Libyan communication
+                      platform providing emergency communication on
+                      lifesaving issues such as cleaning drinking water,
+                      avoiding the most dangerous locations, and
+                      effectively coordinating and accessing assistance at
+                      scale. El Kul was able to effectively appeal the
+
+===== page 13 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+                                                  blocking of 3 posts. It is yet to be seen if future
+                                                  boosts will also be blocked and necessitate appeals.
+
+
+
+
+Notes from 9/7/23 group meeting:
+
+What about regulation? E.g. EU is starting to regulate US tech companies. State working on language about regulation. How does
+that affect what we do?
+
+   -   Use agendas and clear talking points with GC: that way we have a paper trail of all the conversations we have in case
+       needed for a legal reason
+   -   We can provide input into general principles, but let’s work closely with GC on anything that touches near content moderation
+   -   Exercise additional caution if talking to social companies about their content moderation
+          - See point about agenda and talking points
+   -   Encourage direct collaboration between platforms and partners, so we are not part of the conversation
+
+Independent reporting
+   - We use reports about disinfo/etc. to inform platforms, but we’re not involved in what they do with those. Is that clear with GC?
+
+===== page 14 [text layer] =====
+DRAFT PREDECISIONAL
+
+
+   -   Kayla/Chioma/Vera to discuss categories of outreach (regarding independent reporting, etc.) and how those categories are
+       prioritized across B/IOs.
+
+Doxxing/impacts on local staff. How can we address this? Is it covered by the injunction?
+   - Not covered by the injunction, but in case it is, there is a carve out in the injunction for this
+
+Concern: If partner discovers content that violates platform policy (e.g. illegal act, call for violence), by raising that to the platform,
+there’s an implicit suggestion of content moderation.
+    - Content moderation referrals are different than content moderation direction
+    - Make it clear that it’s a referral and not something else; we don’t want to cross the line into a directive
+
+
+Request to have a session with GC on this with missions
+
+Challenges/ Difficulties with previous Meta engagement?
+   - LAC: Trainings for mission partners have not always been great. Feedback:
+          - Trainings were too basic for what we had requested (esp. Mis disinfo in elections)
+          - Others have been better
+          - One is being planned for mission doxx in LAC
+   - In general relationship has been positive and Meta has been responsive
+   - LAC has engaged Meta in some interagency discussions around civic space during public events
+
+
+When working with Meta, have to work through existing tools they have available. They’re not going to spin up a new training/invest
+in a new country if it doesn’t suit their bottom line. What are the things that they already offer and how can we help direct some of
+those resources more strategically?
+
+===== page 15 [text layer] =====
+DRAFT PREDECISIONAL
+
+===== page 15 [OCR of page image] =====
+DRAFT PREDECISIONAL

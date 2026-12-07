@@ -1,0 +1,163 @@
+===== page 1 [text layer] =====
+Bolstering Information Integrity and Integrity: A Technical Update For USAID Missions and
+Programs
+
+  I.      Introduction (1 page)
+       a) Definition and importance of of information integrity and resilience
+       b) The threat of disinformation in 2024 and in the foreseeable future
+       c) Purpose and scope of this update
+
+II. Understanding Information Integrity and Resilience (2 pages)
+     a) What is information integrity and resilience – where does disinformation come in?
+     b) Types and sources of disinformation. What are the different types of disinformation –
+        foreign malign influence, state sponsored disinformation, everyday acts of disinformation
+     c) The impact of disinformation on individuals and society.
+           i)   The “industry” and economics of disinformation
+          ii)   The cognitive, social,-political dimensions of disinformation
+
+Need to insert here the need for research and diagnostic –
+
+III. Building Information Resilience and Integrity (1 page)
+     a) Critical thinking and media literacy
+     b) Developing a skeptical mindset
+     c) Fact-checking and source evaluation
+     d) Understanding cognitive and social reactions to content
+
+V. Spotting Disinformation (2 pages)
+    a) Recognizing common disinformation tactics
+    b) Identifying fake news and manipulated content
+    c) Detecting deepfakes and misinformation
+    d) Key things to know about messaging apps
+    e) Key things to know about AI, machine learning, and emerging technologies
+
+VI. Technology and Information Integrity and Resilience (2 pages)
+    a) The role of social media in spreading disinformation
+    b) Strategies for responsible social media use
+    c) Reporting disinformation on social platforms
+    d) Messaging Apps
+
+VII. Strategies to Support Information Integrity and Resilience (2 pages)
+    a) Strategies for civil society, government and media
+    b) Digital hygiene and online security
+    c) Fact-checking organizations and tools
+    d) Citizen journalism and grassroots initiatives
+    e) Strat comms?
+    f) Media monitoring/polling?
+    g) Key things to know about the role of social cohesion
+
+===== page 2 [text layer] =====
+VII. Legal and Ethical Aspects (1 page)
+     a) Laws and regulations related to disinformation (see Appendix)
+     b) Ethical considerations in countering disinformation
+     c) Free speech v. harmful content
+
+VIII. Programming to Strengthen Information Resilience and Integrity (3 pages)
+     a) Local responses to advocacy and policy reform related to changing norms and
+        practices in the advertising industry – algorithmic targeting, clickbait and
+        sensationalism, monetization incentives, addressing the problem of paid
+        promotion of misinformation, data targeting, and the lack of transparency →
+        addressing economic models that incentivize disinfo, addressing the
+        amplification of false claims → transparency, accountability and responsible
+        advertising practices
+     b) Gender, identity and marginalized groups– disinformation can impact gender in
+        various ways, often exacerbating existing inequalities and stereotypes. Local
+        approaches that can address the following could be considered: reinforcement of
+        stereotypes, false health information, online harassment and cyberbullying, election and
+        disinformation (smear tactics used to prevent women from entering politics),
+        manipulation and coercion, reproductive rights and gender-based violence, use of disinfo
+        to delegitimize feminist movements and social movements that are pro-women,
+        exploiting cultural and religious misinformation to repress women and marginalized
+        groups
+     c) Media Viability
+     d) Elections
+     e) Working with tech companies – working with tech platforms – tech design
+     f) Digital rights and cybersecurity approaches – working w civil society, media, and
+        government
+     g) Media Literacy and Civic Education
+     h) Journalism and Journalistic Responses
+     i) SBC approaches to supporting information resilience
+     j) Strategic Communication and Narratives – the role of communication and outreach
+        strategies
+     k) Legal and Regulatory – Enabling Environment activities
+     l) Fact checking
+     m) Education, games and online learning
+     n) Social Media Monitoring / Media Monitoring and Listening – Feedback loops
+     o) Creative expression of content
+     p) Hubs, Networks and Collaboration in the Information Resilience & Integrity Space
+     q) Open-Source Intelligence (OSINT) – intelligence produced by collecting, evaluating and
+        analyzing publicly available information with the purpose of answering a specific
+        intelligence question and overlap with data-driven media
+
+IX. Conclusion (1 page)
+
+===== page 3 [text layer] =====
+X. Appendices
+    1) Glossary of Terminology
+    2) Case studies – Real work examples from USAID-funded programs – Success stories on
+       how individuals and organizations countered disinformation
+    3) Monitoring and Evaluation for Information Resilience and Integrity Programming
+           a) Theories of Change
+           b) Indicators
+           c) Research Methods to Use
+4) Legal and Regulatory Overview
+5) Other guides, tools and resources – a bibliography of useful resources
+6) Case studies
+7) Lessons from the NORC study
+
+===== page 4 [text layer] =====
+Tab 1 – Mission Meetings
+
+
+ Date (all times in ET)         Mission                         Attendees
+
+ 12/07/23 8:00 am               Central Asia                    Ainura Zhamiyeva
+                                                                Madina Kusmoldanova
+
+ 12/07/23 11:00 am              Sahel                           Johanna Wilkie
+                                                                Mark Goldenbaum
+                                                                Amadou Ba
+
+ 12/11/23 8:00 am               West Africa                     Anna Goodman
+
+ 12/12/23 8:00 am               Ukraine                         Victoria Marchenko
+
+ 12/13/23 9:00 am               Zimbabwe                        Bellinda Chinowawa
+                                                                Josephine Siziba
+
+ 12/13/23 4:00 pm               Nicaragua/El Salvador           Andrew Greer
+                                                                Claudia Martinez
+                                                                Daniella Burgi-Palomino
+                                                                Emma GarciaPrieto
+                                                                Jeremy Williammee
+                                                                Cara Thanassi
+                                                                Amanda Fagerblom
+                                                                Cael Savage
+                                                                Milena Garcia
+
+ 12/13/23 8:00 pm               Philippines                     Gerardo Porta
+
+ 12/18/23 8:00 pm               Indonesia                       Dondy Sentya
+                                                                Dewi Suciati
+
+ 12/21/23 9:00 am (TBC)         Moldova                         Erin Doss
+                                                                Roman Purici
+
+
+
+Discussion questions:
+
+Key primary questions:
+
+   ●   How has the Disinformation Primer been used?
+   ●   What gaps might need updating in the Disinformation Primer?
+   ●   What would you like to see in an update?
+
+Key secondary questions:
+
+   ●   Does programming for information integrity and resilience differ from programming to
+       counter disinformation? If so, how?
+   ●   What new programs, frameworks for research on information integrity and resilience
+       have been introduced since 2020 and are most relevant and salient to this update?
+
+===== page 5 [text layer] =====
+[no text on this page]

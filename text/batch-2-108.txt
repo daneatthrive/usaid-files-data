@@ -1,0 +1,557 @@
+===== page 1 [text layer] =====
+Comments requested: DRG LER II N088 IIR Program review: FINAL DRAFT
+suabbott@usaid.gov Susan Abbott                               Friday, October 6, 2023 at 5:40:00 PM Eastern Daylight Time
+To: jmachleder@usaid.gov Joshua Machleder, breaud@usaid.gov Beatrice Reaud, amalessa@usaid.gov Amy Malessa,
+akaplan@usaid.gov Adam Kaplan, uismayil@usaid.gov Ulvi Ismayil, dmenaker@usaid.gov Drusilla Menaker,
+djayamaha@usaid.gov Dilshika Jayamaha, miabraham@usaid.gov Milad Abraham, chubbard@usaid.gov Caroline Hubbard,
+camitchell@usaid.gov Carrie Mitchell, crunyan@usaid.gov Christopher Runyan, slogan@usaid.gov Sarah Logan
+Cc: smaguire@usaid.gov Shannon Maguire, ksvingen@usaid.gov Kristoffer Svingen, asawka@usaid.gov Andrea Sawka
+Fiegl, mabaker@usaid.gov Matthew Baker
+
+  Dear all,
+
+  Just wanted to first thank all of you for helping the GTT Team with selecting the programs and approaches we used in the
+  recent NORC tasker. As you know the NORC research team completed this study in August. We took a short time out to
+  catch up with some other work and also had a few TDYs between us, but we didn't want to lose the momentum that we
+  had with the collaborative discussion and learning that the NORC tasker provided.
+
+  We would like to meet with you to discuss the NORC report -- particularly your view and opinions on the findings and
+  recommendations as well as case studies. What did you like/ not like about the report? You can put your comments in
+  an email and share them back to the group or you can put them directly in this Info Resilience/ Integrity Program Review
+  Report Comments Doc. If you scroll down below, you can see Shannon M.'s comments on the report as a starting point.
+
+  If you could also take a look at the Executive Summary and the infographics in the report that would be great, too. In
+  particular, your thoughts on the infographic about the typology of info resilience programs on page 25 would be greatly
+  appreciated as would your views on the case studies and how we can either improve them or work with what we have and
+  pull out the most salient bits for sharing with a broader USAID audience. We also wanted to review all the indicators
+  being used by different programs as well as theories of change and to get a sense from you how we might build upon this
+  review found in the report and develop some tips or guidance for USAID Missions and programs going forward to improve
+  their MERL practices related to info resilience and integrity programs.
+
+  Finally, we would like to get your views of the best way to disseminate the findings and recs of the report. We do not plan
+  to release this report publically, but we do want to share it with staff within USAID. Towards that end, we plan to share
+  with the Tuesday Group (On November 28th) and would also be happy to put together a presentation to share with
+  Regional Offices and teams. We would also like to have a short version to share with the small group of IPs that helped
+  contribute to the report.
+
+  Just a reminder that the purpose of the report was more for internal stocktaking and to give us a sensibility and starting
+  point to assess what's working and why, to look at theories of change and indicators being used in the different programs
+  that we looked at (reminder that we pulled from programming that was already part of the Disinfo Activity Tracker as well
+  as with the Programming Committee of the IRC + Josh. This is not meant to be an exhaustive review of all programs nor
+  is it meant to be an independent evaluation.
+
+  I've scheduled a meeting for the purpose of facilitating a group discussion on Tuesday, October 17th at 3 pm ET. Please
+  see my invite on this under separate cover.
+
+  Here are some key links for your reference:
+
+  Word Version of the Final Report (attached) -- also in this folder
+  Google Doc Version that you can feel free to embed comments or reflections
+  Google Folder w all the materials used by the NORC team.
+
+  Thanks to you all. Note, I will be on PTO next week. Please reply to all if you have any questions or reach out to Bea,
+  who I am working closely with on the Tuesday Group presentation and on the development of the versions of the report
+  that we will disseminate.
+
+  Susan
+
+
+  ---------- Forwarded message ---------
+  From: Shannon Maguire <smaguire@usaid.gov>
+  Date: Mon, Oct 2, 2023 at 3:06 PM
+  Subject: Re: DRG LER II N088 IIR Program review: FINAL DRAFT
+  To: Susan Abbott <suabbott@usaid.gov>
+
+===== page 2 [text layer] =====
+Dear Susan,
+
+Thanks for letting me know about being able to share with Missions--I will do that! And, would love to go to the Tuesday
+Group Discussion in Nov--when is that? Is that part of the IRC? I know the Monday and Wednesday ones, so wasn't sure
+if I missed that invite...will there be a readout for Missions, too? My guess is they would be very interested!
+
+In terms of my thoughts:
+
+      I agree with Finding #4 on different views about the goals and objectives of IIR activities...I think this was
+      reflected in the diversity of our responses on the goal of media development programming and for some the
+      tension or discomfort with media development being grouped into IIR programming. I really think this is a
+      conversation worth having with the Media Advisors and the Office of Global Trends and Technology. Would
+      definitely welcome that!
+      Was glad to see Finding #7 that few activities incorporate cross-cutting issues like focusing on gender and
+      marginalized groups in meaningful ways. I do think this is a gap in Agency programming on IIR, so glad to see that
+      raised.
+      I disagree with Finding #8 on whether IIR activities should be targeted to address harms related to specific
+      population segments...the comment that "others viewed activities as taking a whole-of-society approach that
+      benefited all social segments, making targeting unnecessary"...I think that comment was more about the need to
+      take a whole-of-society approach to addressing IIR issues, like what GIIP is doing in Georgia, but I don't think it
+      was meant to suggest that IIR activities shouldn't address group-specific harms experienced by women and
+      marginalized communities...rather, that we should address those issues, and we can do it through an approach
+      that involves be whole-of-society. I think the issue-specific focus was conflated with the broader approach, but
+      definitely the concept of allyship implies the approach should be broad, even if the focus might be targeted. Does
+      that make sense, or am I mis-reading that finding?
+      I like the recommendation to make TOCs more narrow, achievable, and measurable (and the leap they saw across
+      many activities between the IF and THEN statements), but that is definitely a much longer-term and broader
+      Agency issue, not just for IIR activities. But, point taken! That has traditionally been a weak spot, at least in DRG...I
+      would have loved to have seen them provide illustrative examples of where this has been done well, whether
+      USAID programming or not...
+      Have some thoughts on the chart on page 24 on the five quadrants, but would love to get others' take (not easy for
+      an email like this...easier to talk!)
+      Minor point, but pages 31 on evidence of meanintful GESI incorporation didn't include YouThink in North
+      Macedonia in the text box, which I found odd...perhaps an oversight?
+      Overall, I found this version to be FAR more nuanced on the media dev issue and its place in the IIR/MDM
+      programming list, which I very much welcome! I found it far more reflective of what I feel I shared in my KII and
+      suspect others did, too, so was glad to see those updates
+
+Best,
+Shannon
+
+On Mon, Oct 2, 2023 at 9:33 AM Susan Abbott <suabbott@usaid.gov> wrote:
+ Thank you, Shannon,
+
+  Would be great to hear your thoughts on what you liked / didn't find useful... Would be very happy to do a short
+  presentation for your Missions and offer some Q&A.
+
+  I will also be making a presentation based on some of the information from the report in a Tuesday Group Discussion in
+  November -- together w Bea.
+
+  We want to share a version of the report with folks from a wider swathe of DRG.
+
+  I think it's fine if you show the final version of the NORC report w your Missions -- if they have feedback that's also
+  useful to know.
+
+  Susan
+
+  On Sun, Oct 1, 2023 at 2:03 PM Shannon Maguire <smaguire@usaid.gov> wrote:
+   Dear Susan,
+
+    HUGE apologies for the insane delay...I know you moved forward already! I have been traveling and out of the
+    office...just got in from another trip last night. But, I DID read this, and I think it's a million times better! Is it okay to
+
+===== page 3 [text layer] =====
+forward on to Missions? Is the August 8 version the final one? I know it's internal use only, and I will flag that for them,
+but I know they would be very interested to see this final version.
+
+Best,
+Shannon
+
+
+On Fri, Aug 11, 2023 at 6:58 AM Susan Abbott <suabbott@usaid.gov> wrote:
+ Hi all,
+
+  Please see the final NORC report re the MDM/ Info Resilience Program Review/ Stocktaking attached. This will be
+  uploaded to the DEC for internal USAID audiences only. It will not be made public.
+
+  At issue is the typology and how we present what USAID does and can do -- one issue is how to capture platform
+  accountability. Vera has some concerns here.
+
+  Can you please comment on the two issues below re platform accountability and strategic communications. In
+  particular, I think we need to have some mention of acceptable language that addresses the issue of platform
+  accountability -- even here in Chad this has emerged as a top issue -- Facebook even has provided training to
+  local groups re content moderation and issues of content removal and takedown procedures. This comes up in
+  every country. To leave it out all together seems odd. I wanted to get your take on this and what we can do to
+  resolve this in light of the injunction. Is there any suitable language we can use?
+
+  Also wanted your read on strategic communication/ strategic narratives. Is what we have in the report OK?
+
+  We need to finalize the report by Aug 14, so any inputs you offer have to come asap. Sorry for this urgency.
+
+
+  Platform accountability: Based on the feedback from the presentation last Wednesday, we have removed
+  platform accountability from the typology and the associated text.
+
+
+
+  Strategic communications: In response to Vera’s comments, we updated the typology and text to reflect the point
+  that strat comms involves more than just alternative narratives. You’ll see that the typology now contains two
+  activity types under strat comms: narrative debunking and alternative narratives. Dean shared this terminology on
+  the check-in call recently w the NORC team and it was well received by Bea and Kris.
+
+
+
+  Please do send any advice or feedback you can offer.
+
+
+
+  If you are fine with the way it is -- please also indicate that. Lorri -- added you because you may have some good
+  guidance in light of ADD.
+
+
+
+  Best,
+
+
+
+  Susan
+
+
+  ---------- Forwarded message ---------
+  From: Jeremy Horowitz <                   @norc.org>
+  Date: Tue, Aug 8, 2023 at 7:36 PM
+  Subject: DRG LER II N088 IIR Program review: FINAL DRAFT
+  To: Susan Abbott <suabbott@usaid.gov>
+  Cc: Dean Jackson <                 @norc.org>, Rachael Jackson <                       @norc.org>, Beatrice Reaud
+  <breaud@usaid.gov>, Kristoffer Svingen <ksvingen@usaid.gov>, Ali Protik <                @norc.org>, Matthew Baker
+  <mabaker@usaid.gov>, Dean Jackson <                   @gmail.com>
+
+===== page 4 [text layer] =====
+Dear Susan,
+
+
+
+Please find attached the final draft of the IIR Program Review. As usual, I’m attaching a _tracked version that
+shows the edits we have made relative to the version we shared with you on Friday and responses to comments,
+along with a clean version.
+
+
+
+A few things to note:
+
+
+
+Platform accountability: Based on the feedback from the presentation last Wednesday, we have removed
+platform accountability from the typology and the associated text.
+
+
+
+Strategic communications: In response to Vera’s comments, we updated the typology and text to reflect the point
+that strat comms involves more than just alternative narratives. You’ll see that the typology now contains two
+activity types under strat comms: narrative debunking and alternative narratives. Dean shared this terminology on
+the check-in call today and it was well received by Bea and Kris.
+
+
+
+Josh’s comments: We addressed all the factual errors that Josh pointed out in his comments, and we were also
+able to address most of the other comments he shared. Please thank Josh for taking the time to read the draft with
+such care and attention.
+
+
+
+Caroline’s comment: We added a few lines of text and a citation to address the comment Caroline shared via
+email this morning.
+
+
+
+Copyedits: We sent last’s week’s version out to an external copyeditor and have now integrated her corrections
+into this version.
+
+
+
+Short version: We don’t have the ability to create a separate short version of the report at this point, but that could
+easily be done based on the final, formatted version that we will share in the coming days.
+
+
+
+Regarding next steps, I will now send this off for 508-compliant formatting. We will share the fully formatted version
+in PDF format with you by August 14. If you’re happy with the attached version, we would request COR sign-off so
+we can move toward closing this task.
+
+
+
+Last, I want to acknowledge the members of my team – Dean and Rachel – who went above and beyond the call
+of duty to pull this report together over the last five weeks!
+
+
+
+Best wishes and safe travels,
+
+
+
+Jeremy
+
+===== page 5 [text layer] =====
+From: Susan Abbott <suabbott@usaid.gov>
+Sent: Tuesday, August 8, 2023 5:03 PM
+To: Jeremy Horowitz <               @norc.org>; Dean Jackson <              @norc.org>; Rachael Jackson
+<               @norc.org>; Beatrice Reaud <breaud@usaid.gov>; Kristoffer Svingen <ksvingen@usaid.gov>
+Subject: Fwd: Slideshow from NORC tasker
+
+
+
+NOTE: This email originated outside NORC.
+
+Please see Vera's note below. Need to soften the language on platform accountability -- not sure about how we do
+that. Also see point about alternative narratives
+
+
+
+CC'ing @Beatrice Reaud as she may have advice here.
+
+---------- Forwarded message ---------
+From: Vera Zakem <vzakem@usaid.gov>
+Date: Thu, Aug 3, 2023 at 6:18 PM
+Subject: Re: Slideshow from NORC tasker
+To: Susan Abbott <suabbott@usaid.gov>
+
+
+
+Hi! So my main points are:
+
+
+
+on platform accountability - our work is more about flagging stuff and working with partners to expedite / improve
+response / building resilience. On strat com - I think they should reframe and not call it "alternative narratives" but
+simply messaging and strategic communications campaigns.
+
+
+
+On Thu, Aug 3, 2023 at 7:26 PM Susan Abbott <suabbott@usaid.gov> wrote:
+
+  Yes, definitely we can offer feedback. Tomorrow I will send the updated version of the report w case studies and
+  a MERL tipsheet. I will also send a PPT version of the slidedeck.
+
+
+
+  Folks will have until Tuesday to offer feedback, suggestions to improve and so on.
+
+
+
+  We cannot ask them to major rewrites, but if the report is lacking or misses the mark in a big way, gets
+  something just wrong or there are some light touch issues/ mistakes, etc. they will fix those.
+
+
+
+  On Thu, Aug 3, 2023 at 5:05 PM Vera Zakem <vzakem@usaid.gov> wrote:
+
+     Hi!
+
+
+
+     Can we offer any feedback?
+
+
+
+     When might this be ready to go up!? So critical!
+
+
+
+     I would like to draft a WWU on this to go to SP!
+
+===== page 6 [text layer] =====
+     On Thu, Aug 3, 2023 at 9:51 AM Susan Abbott <suabbott@usaid.gov> wrote:
+
+          FYI -- Vera, may be useful for the OKR meeting.
+
+          ---------- Forwarded message ---------
+          From: Dean Jackson <                 @gmail.com>
+          Date: Thu, Aug 3, 2023 at 10:48 AM
+          Subject: Slideshow
+          To: Susan Abbott <suabbott@usaid.gov>
+
+
+
+          Here you are! Waiting on Jeremy to say whether or not we should circulate a version with our notes, but in
+          the meantime this PDF has all the slides. Is this helpful? Let me know if I can do anything else.
+
+
+
+          - Dean
+
+
+
+
+          --
+
+          Susan Abbott
+
+          Information Resilience & Tech Advisor
+
+          Democratic Resilience and Innovation Team
+          Center for Democracy, Human Rights, and Governance
+          US Agency for International Development
+
+          Contractor with WWC Global, a Pequot Company
+
+          Mobile:
+
+          Email: suabbott@usaid.gov
+
+
+
+     --
+
+     Vera Zakem
+     Chief Digital Democracy and Rights Officer
+     USAID
+     vzakem@usaid.gov
+
+
+
+
+--
+
+Susan Abbott
+
+Information Resilience & Tech Advisor
+
+Democratic Resilience and Innovation Team
+Center for Democracy, Human Rights, and Governance
+US Agency for International Development
+
+Contractor with WWC Global, a Pequot Company
+
+Mobile:
+
+===== page 7 [text layer] =====
+            Email: suabbott@usaid.gov
+
+
+
+
+       --
+
+       Vera Zakem
+
+       Chief Digital Democracy and Rights Officer
+
+       USAID |
+
+
+
+
+       --
+
+       Susan Abbott
+
+       Information Resilience & Tech Advisor
+
+       Democratic Resilience and Innovation Team
+       Center for Democracy, Human Rights, and Governance
+       US Agency for International Development
+
+       Contractor with WWC Global, a Pequot Company
+
+       Mobile:
+
+       Email: suabbott@usaid.gov
+
+
+
+
+       --
+       Susan Abbott
+       Information Resilience & Tech Advisor
+       Democratic Resilience and Innovation Team
+       Center for Democracy, Human Rights, and Governance
+       US Agency for International Development
+       Contractor with WWC Global, a Pequot Company
+       Mobile:
+       Email: suabbott@usaid.gov
+
+
+
+  --
+  SHANNON MAGUIRE
+  Senior Media Advisor, Technical Support Office, Democracy & Governance Division, Europe & Eurasia Bureau
+  U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT
+  Ronald Reagan Building 1300 Pennsylvania Ave, 4th Floor, Washington DC
+  M                | smaguire@usaid.gov | USAID.gov | @USAID
+
+
+
+
+--
+Susan Abbott
+Information Resilience & Tech Advisor
+Office of Global Trends and Technology and DRG Bureau
+US Agency for International Development
+
+===== page 7 [OCR of page image] =====
+Email: suabbott@usaid.gov
+
+--
+Vera Zakem
+
+Chief Digital Democracy and Rights Officer
+
+USAID | [REDACTED]
+
+--
+Susan Abbott
+
+Information Resilience & Tech Advisor
+
+Democratic Resilience and Innovation Team
+Center for Democracy, Human Rights, and Governance
+US Agency for International Development
+
+Contractor with WWC Global, a Pequot Company
+
+Mobile: [REDACTED]
+
+Email: suabbott@usaid.gov
+
+--
+Susan Abbott
+Information Resilience & Tech Advisor
+Democratic Resilience and Innovation Team
+Center for Democracy, Human Rights, and Governance
+US Agency for International Development
+Contractor with WWC Global, a Pequot Company
+Mobile: [REDACTED]
+Email: suabbott@usaid.gov
+
+--
+SHANNON MAGUIRE
+Senior Media Advisor, Technical Support Office, Democracy & Governance Division, Europe & Eurasia Bureau
+U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT
+Ronald Reagan Building 1300 Pennsylvania Ave, 4th Floor, Washington DC
+M [REDACTED] | smaguire@usaid.gov | USAID.gov | @USAID
+
+--
+Susan Abbott
+Information Resilience & Tech Advisor
+Office of Global Trends and Technology and DRG Bureau
+US Agency for International Development
+
+===== page 8 [text layer] =====
+     Contractor with WWC Global, a Pequot Company
+     Mobile:
+     Email: suabbott@usaid.gov
+
+
+
+--
+SHANNON MAGUIRE
+Senior Media Advisor, Technical Support Office, Democracy & Governance Division, Europe & Eurasia Bureau
+U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT
+Ronald Reagan Building 1300 Pennsylvania Ave, 4th Floor, Washington DC
+M               | smaguire@usaid.gov | USAID.gov | @USAID
+
+
+
+
+--
+Susan Abbott
+Information Resilience & Tech Advisor
+Office of Global Trends and Technology and DRG Bureau
+US Agency for International Development
+Contractor with WWC Global, a Pequot Company
+Mobile:
+Email: suabbott@usaid.gov
+
+
+Attachments:
+IIR Program Review FINAL (08 Aug 2023)_clean (1).docx 5.6M
+
+===== page 8 [OCR of page image] =====
+Contractor with WWC Global, a Pequot Company
+Mobile: [REDACTED]
+Email: suabbott@usaid.gov
+
+--
+SHANNON MAGUIRE
+Senior Media Advisor, Technical Support Office, Democracy & Governance Division, Europe & Eurasia Bureau
+U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT
+Ronald Reagan Building 1300 Pennsylvania Ave, 4th Floor, Washington DC
+M [REDACTED] | smaguire@usaid.gov | USAID.gov | @USAID
+
+--
+Susan Abbott
+Information Resilience & Tech Advisor
+Office of Global Trends and Technology and DRG Bureau
+US Agency for International Development
+Contractor with WWC Global, a Pequot Company
+Mobile: [REDACTED]
+Email: suabbott@usaid.gov
+
+Attachments:
+IIR Program Review FINAL (08 Aug 2023)_clean (1).docx 5.6M

@@ -1,0 +1,246 @@
+===== page 1 [text layer] =====
+                              TERMS OF REFERENCE
+              Working Plan for USAID Information Resilience Policy Group
+                                TOR v.1.0 June 15, 2022
+          ______________________________________________________________
+
+CONTEXT:
+Mis/dis/mal-information is one of the most complex and challenging concerns of our time and
+has wide scale implications for USAID across all aspects of our development work. Information
+manipulation has become a fundamental tool of near-peer adversary and violent extremist
+groups, both in conflict and non-kinetic environments, to undermine confidence in the ability of
+fragile governments and civil society institutions to protect people and their human rights.
+Furthermore, mis/dis/mal-information is eroding democracies globally and increasingly a tool
+used by autocratic actors to suppress opposition and civil society. Finally, not only are we seeing
+mis/dis/mal-information manifest and substantially impact the development sectors in which we
+work in, but our Missions and our implementing partners are increasingly the subject of targeted
+mis/dis/mal-information campaigns.
+
+In April of 2021, the National Security Council Democracy and Resilience directorates
+established the Information Integrity & Resilience IPC to coordinate efforts to increase societal
+resilience to mis- and disinformation; safeguard the openness, diversity and sustainability of the
+information ecosystems; and minimize the effect of disinformation, propaganda and other
+information-based challenges to democratic institutions, processes and values. This IPC has
+tasked USG agencies to identify a lead entity with the primary responsibility of intra-agency
+coordination and to represent on behalf of their respective Agency. As part of this IPC, the
+Networking and Information Technology Research and Development (NITRD) Program was
+charged to lead the USG Information Integrity Research and Development Interagency Working
+Group (IIRD IWG). This working group was established to identify research gaps, define future
+research directions, enable opportunities for interagency collaboration and investments in
+information integrity. In December of 2021, the Biden-Harris Administration announced that the
+Information Integrity Research and Development Working Group was to develop and release the
+first of its kind strategic plan to combat mis and dis-information.
+
+In addition to these USG initiatives, USAID has also taken a number of steps to address this
+emerging challenge. In 2021, USAID released the Disinformation Primer and launched the
+interactive Countering Disinfo Guide. In 2022, USAID/DRG launched an Agency wide survey
+and received over 100 responses from Washington and the field. This was followed by their
+Mis/Dis/Mal-Information Strategic Planning Workshop with approximately 50 participants in
+May of 2022.
+
+PURPOSE AND GOALS:
+This document serves as a Terms of Reference (TOR) to guide USAID’s Information Integrity
+Framework as outlined in the Action Memo. This TOR covers the deliverables, advisory and
+working group composition, work plan, and timeline. This TOR should be considered a living
+document, as additional detail will likely be needed.
+
+
+
+
+                                                                                                  1
+
+===== page 2 [text layer] =====
+The USAID Information Integrity Framework will aim to ensure all aspects of Mis/Dis/Mal-
+information activities across USAID, including: budgeting, personnel, resources, staffing,
+training, resources, contracting and organizational structures. It will include, at a minimum,
+sections on (1) Information Integrity Definitions, (2) USAID Objectives, (3) Protecting USAID’s
+reputation and the reputation of our partners, (4) Understanding the Information Ecosystem, (5)
+Engagement with Tech Platforms, (6) Relationships with the Interagency, (7) Building Networks
+with Partners, (6) Training and Professional Development for Practitioners, (8) Employee
+Resilience
+
+The ultimate goal in developing a USAID Framework is to create an institutionalized culture of
+Information Integrity at USAID that is inclusive and protects information from harmful and
+inauthentic influence and so that the integrity of information is preserved, and USAID’s
+reputation, to include the reputation of its staff and implementing partners is maintained.
+
+DELIVERABLES:
+The main deliverable is the development of an Information Integrity Framework. The final
+updated policy will be delivered by December 9th, 2022.
+
+The new USAID Framework will be no longer than 30 pages and will be publicly available on
+USAID's website. It will be communicated and training will be done through a variety of
+channels, speaking to multiple audiences including USAID political and career leadership, staff
+in Washington and Missions, implementing partners, and other covered entities under the
+Framework. While the Framework will be written at a conceptual level, it shall be followed by a
+more detailed implementation plan (which will delineate operational requirements, monitoring,
+evaluation, and learning approaches among other components) enabling USAID to establish and
+iteratively improve upon a culture of information integrity at the Agency. An implementation
+plan outline of critical criteria (“Implementation Guidance”) will be developed by the
+Information Domain Task Team and Drafting Team. The Information Integrity Policy Advisory
+Group described below will oversee the finalization of an Implementation Plan, which will
+include updated ADS chapters as appropriate.
+
+ROLES AND RESPONSIBILITIES: Drafting of the USAID Information Integrity
+Framework will be informed by internal and external input and will be accomplished through an
+advisory group, Information Domain Task Team (IDTT), and drafting team as outlined below.
+
+       Information Integrity Advisory Group: The Information Integrity Advisory Group is
+       the Agency Information Integrity & Resilience Council, which is a body of
+       representatives from across USAID, including Mission representatives. The II&R
+       Council is charged with advising USAID’s leadership on cross-cutting and multisectoral
+       issues related to, and on the Agency’s policies and procedures for information integrity.
+       The role of the II&R Advisory Group will be largely to reach back to their OUs for
+       technical staff to join the IDTT working group and II&R Drafting Team (detailed below),
+       to coordinate the collection of feedback from Mission or Bureau colleagues for specific
+       draft policy products, and to share consolidated feedback back to the IDTT work steam at
+       key strategic points.
+
+       Information Integrity & Resilience Advisory Group Members: Chair, Vice Chair, and Ex
+
+                                                                                                 2
+
+===== page 3 [text layer] =====
+Officio, Primary, and Alternate Representatives to the Agency Research and
+Development Council (II&R Council Membership Roster), which includes II&R
+Secretariate and Mission Director-appointed representatives and Ex Officio members
+from across USAID as stipulated in the II&R Council Charter.
+
+Information Domain Task Team (IDTT): The Information Domain Task Team will be
+a cross-Agency working group. This group is expected to participate in a small number of
+participatory meetings and workshops in which the content of the framework components
+will be discussed, prioritized, and shaped. To the extent possible, IDTT members will act
+as representatives for their offices or bureaus, which may include convening colleagues
+for dedicated feedback sharing, idea generation and ensuring that their respective
+leadership is kept aware of ongoing policy development efforts as appropriate. IDTT
+members will be sought who represent a diversity of perspectives and voices including
+gender, age, ethnicity, seniority level, and hiring mechanism. An Agency Notice will
+announce the launch of the MDM framework initiative and invite colleagues from across
+the Agency and Missions to join the IDTT.
+
+IDTT Members:
+   ● DRG:
+   ● ITR:
+   ● GH:
+   ● OAA:
+   ● CPS:
+   ● CVP:
+   ● CMC:
+   ● LPA:
+   ● CFO:
+   ● CIO:
+   ● SEC:
+   ● AFR:
+   ● ASIA:
+   ● LAC:
+   ● E&E:
+   ● ME:
+   ● M/MPBP:
+   ● HCTM:
+   ● GC:
+   ● PPL/P:
+   ● Missions:
+   ● Leadership:
+
+Information Integrity & Resilience (II&R) Drafting Team: The Information Integrity
+Drafting Team will be a subset of the IDTT workstream that will be responsible for the
+written deliverables of the Information Integrity & Resilience Framework. The II&R
+Drafting Team will be a small group of USAID and staff dedicated to drafting the
+framing document, adjudicating comments, and incorporating feedback into the final
+document. They will come from across the Agency and will draw on the expertise of the
+
+                                                                                       3
+
+===== page 4 [text layer] =====
+       II&R Advisory Group and the IDTT to inform the preparation of the framework.
+       II&R Drafting Team Members:
+          ● DDI/DRG
+          ● CPS/OTI
+          ● LPA/
+          ● Other:
+
+TIMELINE:
+The development of a USAID II&R Framework will span approximately 6 months, beginning
+with the June 21st kickoff convening of the IDTT. A diversity of perspectives will be
+deliberately sought throughout the framework development process, from inclusion on the IDTT,
+focused listening sessions with the field and across the federal government, an RFI, and
+synthesizing comments from a breadth of sources.
+
+
+Annual Year 2022
+
+       6/21/22          ● Approval of II&R Action Memo received
+
+       6/24/22          ● Approval of Terms of Reference for II&R Council, IDTT and
+                          Drafting Team
+
+       6/24/22          ● Solicitation for IDTT members begins (Agency announcement and
+                          targeted solicitations)
+
+       6/28/22          ● II&R Council Kick-off meeting
+
+        7/5/22          ● IDTT kick-off convening and II&R Drafting Team membership
+
+      7/5-8/5/22        ● Focus group identification/selection, coordination, question
+                          development and Mission consultations
+
+       8/11/22          ● Presentation of findings to II&R Council
+
+       8/25/22          ● II&R Drafting Team presents v1 of framework to II&R Council
+
+        9/1/22          ● II&R Drafting Team drafts v2 based on II&R Council feedback
+
+        9/6/22          ● II&R Drafting Team creates Briefing Slides and/or a one-pager on key
+                          aspects of the framework
+
+       9/12-30          ● USAID-wide consultations conducted for additional input and to
+                          prepare OUs for internal comments on Draft v2
+
+       10/4/22          ● IDTT and II&R Drafting Team start discussions and drafting
+                          implementation guidance/outline that will lay out implementation
+                          criteria
+
+
+                                                                                             4
+
+===== page 5 [text layer] =====
+      10/11/22       ● Draft implementation guidance presented to II&R Council for
+                       feedback
+
+      10/12/22       ● II&R Drafting Team drafts v3 with consideration of internal Agency
+                       comments
+
+      10/31/22      ● Draft V3 is published for public comment
+
+      11/11/22       Public comment period closes
+
+       11/28        ● II&R Drafting Team incorporates public comments, as appropriate,
+                      into Clearance Draft v4
+                    ● Begin layout and design for final publication and posting on the
+                      Agency’s Policy Registry
+                    ● Plan policy launch communications
+
+      12/5/22        ● Begin Agency-wide clearances, including but not limited to: DDI,
+                       PPL, CPS, SEC, M, GC, BRM, and LPA
+
+      12/16/22       ● Final cleared framework is sent to the Agency Front Office for the
+                       Administrator’s approval
+
+        1/25            ● Framework launch event
+
+ ROLL-OUT PLAN ● Revised USAID Information Integrity & Resilience Framework
+   and INITIAL   posted on Agency’s Policy Registry, a public-facing website
+  ANTICIPATED  ● Communications: Agency Announcement; press release; Social media
+IMPLEMENTATION
+      STEPS
+
+
+CRITICAL DOCUMENTS:
+  ● USAID Operational Policy: ADS Chapter 200 Development Policy
+  ● USAID Guidance: Guidance on Writing and Reviewing Development Policy; A
+    Mandatory Reference for ADS Chapter 200
+
+
+
+
+                                                                                            5

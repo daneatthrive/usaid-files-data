@@ -1,0 +1,174 @@
+===== page 1 [text layer] =====
+         Readout of 01.12.2024 Briefing for House Judiciary on Information Resilience
+
+January 12, 2024
+
+BLUF: DRG Vera Zakem, ASIA Mark Akpaninyie, and AFR Chris Runyan briefed House Judiciary
+Staff on information resilience efforts as part of a larger response to their inquiry.
+
+
+USAID
+   ●​ Vera Zakem, Chief Digital Democracy and Rights Officer, DRG Bureau
+   ●​ Chris Runyan, Senior Coordinator/Senior Advisor, Africa Bureau
+   ●​ Mark Akpaniniye, Senior Advisor, Asia Bureau
+   ●​ Christina Tsafoulias, LPA
+   ●​ Graham Markiewicz, GC
+
+
+     ​
+     ​
+
+
+
+
+Discussion:
+   ●​ LPA gave a run of show for the briefing as well as a preview of Tranche 1 of documents
+      (40 docs, 3400 pages) responsive to the Chairman’s Letter.
+   ●​ Vera gave introductory remarks and framed the problem for USAID.
+          ○​ USAID is the development and humanitarian agency of the U.S. government.
+             Most people are familiar with us as the ones who lead the US government
+             response to humanitarian crises, natural disasters, etc. But beyond that, we work
+             in some 100 countries around the world, and have formal missions—our part of
+             an embassy structure—in 80 countries. Our non-disaster response work is very
+             focused on education, economic growth, fostering trade, health and nutrition,
+             governance, and supporting U.S. national security.
+          ○​ We work exclusively overseas, so American citizens are not part of our efforts
+             and U.S. domestic issues are not in our mandate or authorities. That’s relevant in
+             part just to sort of preemptively point out that our specific work and focus can
+             really differ from foreign country to country. In the field (which is what we call
+             for the countries where we have missions in), we work very closely with
+             diplomacy and defense partners to get this work done.
+
+===== page 2 [text layer] =====
+○​ Digital technology and social media intersect with USAIDs commitment to
+   strengthening freedom of expression and access to information. Some 1 in 3
+   people in the countries where we work don’t have access to the internet, for
+   example. And in other countries, governments often censor and control
+   information, and access to technology, goods and services. So at a high level,
+   something you’d see across a lot of our Missions is efforts to get people
+   broadband access, efforts to build that last mile connectivity in rural areas,
+   supporting efforts that enable people in somewhat oppressive situations to raise
+   their voices.
+○​ I mentioned repressive environments and actors, and one key focus for us and all
+   of the US government is the PRC, which is increasingly using both the
+   information and media space and technology to control and censor people, and
+   reduce competition in developing countries. This is obviously a key challenge to
+   our national security.
+○​ We have been grateful in receiving bipartisan, bicameral support to carry out this
+   work in info integrity and the digital sphere. This includes the FY23 SFOPS
+   appropriation, which directs USAID to strengthen protections on digital security,
+   address aspects of foreign information manipulation overseas, particularly from
+   the PRC and the Kremlin, and strengthen protections for civil society in to
+   counter government censorship and protect freedom of expression, and
+   strengthen capabilities for responsible use of technology.
+○​ Finally, on our engagement with tech companies. Our staff overseas and in DC
+   routinely engage with many private sector companies that work in middle and
+   low income countries where we have missions and programs. We start from a
+   place of knowing that we don’t have the resources, and no one government
+   does, to achieve our development objectives alone. So private - public
+   partnerships are critical to our success. These companies include agriculture
+   companies, transportation companies, tech, and many others. Technology
+   companies make up only a small percentage of our interactions with the private
+   sector. The best way to think about it, is our interaction with tech companies falls
+   into a couple of categories:
+○​ Access and opportunity: Often companies, or sometimes our partners in USAID
+   partner countries, ask us to connect to tech companies to build awareness,
+   strengthen civic engagement, as well as spur economic development. Typically,
+   we act as a facilitator in these conversations and the mission puts them in touch
+   with civil society partners on the ground.
+○​ For example, we have facilitated for YouTube to conduct training for our civil
+   society partners on how to use YouTube for storytelling and how to expand
+
+===== page 3 [text layer] =====
+         content creators’ reach. Last year, we did this in Eastern Europe, including in
+         Moldova and Belarus.
+     ○​ In many cases, we hear from partners in governments and civil society that they
+         do not know how to meaningfully engage with tech companies. It is still a newer
+         space, even though much of the developing world has come online and people
+         use tech companies to access information and conduct business. Often, our
+         partners overseas tell us that they lack contacts and an understanding of who
+         can address urgent issues. When these issues are flagged to us and when they
+         have a direct connection to our development partnership, we may facilitate the
+         connection or be supportive in highlighting what partners are bringing to us.
+●​ Mark gave provided examples on Information Integrity and Resilience
+     ○​ Authoritarian governments have become increasingly successful at elevating an
+         authoritarian model of technology governance, use, and developmental
+         approaches around the world, and governments across the democratic spectrum
+         have manipulated technology and data in what some experts refer to as "digital
+         repression," or the intentional use of digital tools and technology to suppress or
+         violate human rights, including free speech and press.
+     ○​ Countries, particularly the PRC, are heavily investing in essential technology
+         infrastructure like data warehouses, data centers, and artificial intelligence (AI)
+         hardware/software to do just this around the world.
+     ○​ In this era of Big Data, those who control access to the data and can make the
+         most sense of it — such as through the use of AI and machine learning — will
+         control the flow of information and influence.
+     ○​ The rise in authoritarianism abroad is marked by regimes and other foreign
+         malign actors restricting the information environment, and it is a cross-cutting
+         issue that impacts all of our democracy and development work. This is
+         particularly true in an ever growing online and digital world in USAID partner
+         countries overseas where foreign malign actors seek to limit freedom of
+         expression.
+     ○​ USAID sees this as a dual challenge as it both undermines the democratic fabric
+         in countries where we operate but also poses a direct threat to the safety and
+         security of our staff, programs, and partners, especially when false narratives
+         against staff or programs are shared with the goal of maligning the USG abroad.
+     ○​ USAID’s approach in addressing the emerging threats posed in the information
+         environment is to build long-term capacity by strengthening local actors in the
+         middle- and low-income countries to be able to defend against malign foreign
+         influence campaigns overseas.
+
+===== page 4 [text layer] =====
+   ●​ Chris detailed how USAID’s work in addressing foreign information manipulation fits into
+       four categories:
+           ○​ First: Investing in programming across different international development
+               sectors (e.g. education, governance, health) to strengthen information integrity
+               and resilience, and mitigate the harm to our work from this problem.
+           ○​ Second: Building external partnerships to strengthen USAID’s capabilities to
+               address information manipulation. This is important for us, since the threat from
+               information manipulation in international development work goes far beyond
+               USAID’s capacity, and since this is an emerging problem ripe for partnerships with
+               other donor countries, private sector players, and multilateral organizations.
+                   a.​ Such efforts were also able to highlight a recent botnet campaign geared
+                       towards Indonesia that used fake accounts to propagate a narrative
+                       presenting a happy view about the conditions for the Muslim Uyghur
+                       population in Xinjiang.
+           ○​ Third: Reducing the physical and digital security risks to USAID missions,
+               programs, and partners. We are invested in confronting the worst forms of
+               foreign information manipulation and the malign use of digital platforms -
+               because if unaddressed, it can lead to the targeting of our staff, partners,
+               beneficiaries, and programs.
+           ○​ Fourth is strategic communications. USAID is investing in communicating publicly
+               out front more creatively and reaching audiences where they are, so that the
+               communities and people that we serve understand the impact of the work that
+               we do.
+Questions:
+             I’m interested in more specific programs, can you tell us more about the
+       Disinformation Primer?
+   ●​ Vera: This is a menu of options depending on the needs of the mission/country. Cross
+       sectoral issue, multiple teams contributed to its production.
+   ●​        The Committee has continued interest in documents related to the Disinfo Primer
+       and other publications.
+   ●​ Chris: The Primer is similar to the framework we do in other places. We have a library of
+       support documents.
+   ●​ Vera: The Counter Disinformation Guide is a tool to give practitioners some technical
+       knowledge about what these issues are. Tech and legal regulatory environments change.
+       Complex overseas environment, these documents can help staff address these
+       challenges.
+
+===== page 5 [text layer] =====
+   ●​        In addition to the Bot net example, other examples of information manipulation
+      can be a problem for USAID programing.
+   ●​ Chris: USAID, partnering with civil society, students and other organizations, amplifies
+      our ability to find these kind of manipulations.
+   ●​ Vera: These partnerships are our competitive advantage. Kenya, food security example.
+      In Georgia, information manipulation campaign. Use of AI to translate and reach more
+      people.
+   ●​ Mark: Info manipulation has an effect on physical security of our implementation.
+      Solomon Islands example.
+   ●​        What does this all add up to? Reputational assault against USAID prevents uptake
+      of USAID programs. Makes interventions less effective and leads to ineffectiveness of
+      aid. Use of digital platforms, create or disseminate programs for USAID.
+
+Due outs:
+     ●​ Continued document production in response to Chairman’s letter.

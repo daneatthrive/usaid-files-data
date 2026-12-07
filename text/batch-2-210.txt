@@ -1,0 +1,160 @@
+===== page 1 [text layer] =====
+How do social and behavior change approaches support information integrity and
+resilience?
+
+Social and behavior change (SBC) interventions aim to affect key behaviors (both
+positive and negative) and social norms that enable them by identifying and addressing
+the barriers to information integrity and the incentives people face in this space.
+Whether to increase adoption of a beneficial health practice, counter corruption or find
+ways to reflect local concerns and identify common values in support of democracy
+programming, USAID has utilized social and behavior change approaches in
+programming and research across various sectors.
+
+The behavioral decisions that people make to produce and consume content and act
+upon different types of information depends on their individual capacities and
+motivations, national or local laws and regulations, and the social environments they are
+in. Specific social norms and the larger narrative spaces in which they are embedded
+play an important role in information integrity and resilience. People’s behaviors often
+reflect the attitudes and expectations of people around them that encourage or
+discourage information integrity and resilience. A social and behavior change approach
+to addressing challenges to information integrity and resilience begins with a
+comprehensive understanding of specific behaviors that are being taken or not: Why are
+they happening, and who or what drives them?
+
+
+Social and behavior change approaches can play a significant role in supporting
+information integrity and resilience by addressing the underlying factors that influence
+how individuals engage with and respond to information. Some approaches that have
+been successful include:
+
+   1. Understanding what communities value: Whether it is in trying to understand
+      the appeal of authoritarian governance models or norms around corruption,
+      adopting a social and behavior change approach can identify the core values and
+      norms that may lead to a better understanding of what is important in people’s
+      lives. This can create a feedback loop that allows for a better understanding of
+      how to frame SBC programming to be more responsive to what motivates
+      people’s behavior.
+   2. Community Engagement: Community engagement refers to the process of
+      actively involving communities in addressing issues that affect them. It requires
+      two-way communication that seeks to build trusting relationships, share
+      information, and gather input to ensure that the perspectives and needs of the
+      community are considered in decision-making processes. It is a key element in
+      successful SBC programming and enables collective, empowered changes in
+      behavior, environments, policies, programs, and practices within communities.
+
+===== page 2 [text layer] =====
+    3. Agreeing on the defined behaviors: Start with defining what behaviors most
+       closely align with information integrity within target populations rather than
+       starting with the interventions to be implemented. Identify critical factors
+       inhibiting or motivating practice of priority behaviors, key supporting actors and
+       necessary interventions.1
+    4. Fostering trust in and use of reliable sources: Through social and behavior
+       change efforts, trust in reliable sources of information can be reinforced. It is
+       imperative to identify, through formative research, who the trusted authorities are
+       within diverse communities. Actively engaging with these sources, including
+       community leaders, faith-based institutions, reputable news outlets, academic
+       institutions, and expert voices, not only ensures the dissemination of accurate
+       information but also addresses community concerns, fostering the development
+       of reliable and trustworthy information. Consequently, programs should
+       emphasize and guide individuals and communities towards these trusted
+       sources, promoting access to dependable information.
+    5. Infodemic management: An infodemic is an overabundance of information,
+       including misinformation and disinformation, that spreads rapidly across digital
+       and physical environments during a public health emergency or crisis. It refers
+       to a situation where there is too much information, some accurate and some
+       inaccurate, making it difficult for people to find trustworthy sources and reliable
+       guidance, often leading to confusion and mistrust. Infodemic management is the
+       systematic use of risk- and evidence-based analysis and approaches to manage
+       the infodemic and promote a healthier information environment. 2 It aims to
+       enable good health practices through four key activities:
+           a. Listening to community concerns and questions
+           b. Promoting understanding of risk and health expert advice
+           c. Building resilience to misinformation
+           d. Engaging and empowering communities to take positive action
+    6. Addressing Cognitive Biases: Social and behavior change approaches can also
+       address cognitive biases that may make individuals more susceptible to
+       misinformation, such as confirmation bias or the tendency to seek out
+       information that confirms preexisting beliefs. By raising awareness of these
+       biases and providing strategies to mitigate their influence, these interventions
+       help individuals approach information with greater objectivity and open-
+       mindedness.
+    7. Engaging with media: Social and behavior change programs can also work
+       closely with local media to improve their capacity to report. This engagement
+       may include offering resources and training opportunities for journalists and
+
+1
+2
+
+===== page 3 [text layer] =====
+       media professionals to enhance their skills in research, verification, and ethical
+       reporting practices.
+   8. Building critical thinking skills and promoting media literacy: Social and
+       behavior change interventions often focus on promoting critical thinking skills
+       among individuals. By encouraging people to question information, verify its
+       credibility, and analyze its sources, these approaches help individuals become
+       more discerning consumers of information. These activities can be paired with
+       strengthening media literacy. Media literacy includes building a population’s
+       understanding of the techniques used to manipulate information, recognizing
+       bias, and distinguishing between fact and opinion. By empowering individuals
+       with these skills, they become better equipped to navigate the vast amount of
+       information available to them, reducing their susceptibility to misinformation.
+       This, in turn, reduces the likelihood of falling for misinformation or disinformation
+       campaigns.
+   9. Encouraging pro-social norms and behaviors: Social and behavior change
+       interventions often seek to promote pro-social behaviors within communities. By
+       fostering a sense of collective responsibility and encouraging behaviors that
+       prioritize the dissemination of accurate information and combat the spread of
+       misinformation, these approaches contribute to the creation of resilient
+       communities that are better able to withstand the impact of false or misleading
+       information.
+   10. Developing Compelling Narratives. Disinformation narratives can be engaging
+       and compelling. Fiction often has a power to resonate with people’s beliefs and
+       values in ways that can be more engaging and satisfying than straightforward
+       facts and reality. SBC has the ability to bring a broad set of tools to help shape
+       and strengthen counternarratives by understanding the beliefs and values of
+       affected communities, and positioning key issues within a strategic frame that
+       will draw attention, resonate and engage these communities. The tools used in
+       SBC programming include a wide array of audience research, storytelling
+       techniques and media formats that can be integrated for maximum effect, and
+       incorporate compelling, value-laden imagery, relatable characters, testimonials,
+       first-person accounts, long-form dramas and other creative narrative approaches.
+
+For further information, please email collective at xxxx.
+
+
+Resources and examples:
+
+Infodemic
+Infodemic management
+UNICEF Behavioural Drivers Model
+Community Engagement
+Community Engagement Minimum Standards
+DRG SBC Practitioner Guide
+DRG SBC Primer
+
+===== page 4 [text layer] =====
+Fighting Corruption:
+   ● Countering Corruption through SBC
+   ● FHI360 Using Social and Behavior Change to Fight Corruption
+
+(SBU, USAID Internal) Understanding Pro-Authoritarian and Pro-Democratic Narratives
+   ● (SBU, USAID Internal) Tips for more effective messaging based on an SBC
+      approachMG-MessagingSummary2v11-full.pdf
+   ● (SBU, USAID Internal)Why Narratives Matters to Democracy: Findings from a Global
+      Study
+   ● (SBU, USAID Internal) Global Findings and Recommendations slide deck
+   ● (SBU, USAID Internal) Country-specific findings:
+         ○ El Salvador
+         ○ Indonesia
+         ○ Kenya
+         ○ Nigeria
+         ○ Peru
+         ○ Serbia
+         ○ Uganda
+
+Additional Resources
+
+
+Drafters:
+
+Levi Adelman (DRG), Kama Garrison (GH), Bea Reaud (DRG)                    5/8/2024

@@ -1,0 +1,275 @@
+===== page 1 [text layer] =====
+              Charter for the
+     Council on Information Resilience
+                   of the
+U.S. Agency for International Development
+
+
+                                                 Version 1.0
+                                            Date: 06/14/2022
+
+===== page 2 [text layer] =====
+                                CHARTER for the
+             COUNCIL ON INFORMATION INTEGRITY AND RESILIENCE
+                                    of the
+            U. S. AGENCY FOR INTERNATIONAL DEVELOPMENT (USAID)
+
+A. Official Designation
+    The Council on Information Resilience (henceforth IR Council) advises USAID’s leadership on
+    cross-cutting and multisectoral issues related to, and on the Agency’s policies, procedures and
+    budget for addressing Mis/Dis/Mal-information and promoting information integrity. The
+    Council serves as a forum to champion and advance USAID’s programmatic investments,
+    training, coordination, operational and reputational risks and employee resilience in order to
+    achieve USAID and U.S. Government’s strategic objectives related to information integrity and
+    resilience. This Charter defines the Council’s purpose, scope, authority, responsibilities,
+    membership, and operations.
+
+B. Context and Definitions
+   Mis/dis/mal-information is one of the most complex and challenging concerns of our time and
+   has wide scale implications for USAID across all aspects of our development work. Information
+   manipulation has become a fundamental tool of near-peer adversary and violent extremist groups,
+   both in conflict and non-kinetic environments, to undermine confidence in the ability of fragile
+   governments and civil society institutions to protect people and their human rights. Furthermore,
+   mis/dis/mal-information is eroding democracies globally and increasingly a tool used by
+   autocratic actors to suppress opposition and civil society. Finally, not only are we seeing mis/dis/
+   mal-information manifest and substantially impact the development sectors in which we work in,
+   but our Missions and our implementing partners are increasingly the subject of targeted mis/dis/
+   mal-information campaigns.
+
+   In April of 2021, the National Security Council Democracy and Resilience directorates
+   established the Information Integrity & Resilience IPC to coordinate efforts to increase societal
+   resilience to mis- and disinformation; safeguard the openness, diversity and sustainability of the
+   information ecosystems; and minimize the effect of disinformation, propaganda and other
+   information-based challenges to democratic institutions, processes and values. As of June
+   2022, this IPC has tasked USG agencies to identify a lead entity with the primary
+   responsibility of intra-agency coordination and to represent on behalf of their respective
+   Agency. Additionally, as part of this IPC, the Networking and Information Technology
+   Research and Development (NITRD) Program was charged to lead the USG Information
+   Integrity Research and Development Interagency Working Group (IIRD IWG). This working
+   group was established to identify research gaps, define future research directions, enable
+   opportunities for interagency collaboration and investments in information resilience. In
+   December of 2021, the Biden-Harris Administration announced that the Information Integrity
+   Research and Development Working Group was to develop and release the first of its kind
+   strategic plan to combat mis and dis-information.
+
+   In addition to these USG initiatives, USAID has also taken a number of steps to address this
+   emerging challenge. In 2021, USAID released the Disinformation Primer and launched the
+   interactive Countering Disinfo Guide. In 2022, USAID/DRG launched an Agency wide survey
+   and received over 100 responses from Washington and the field. This was followed by their Mis/
+   Dis/Mal-Information Strategic Planning Workshop with approximately 50 participants in May of
+   2022.
+
+===== page 3 [text layer] =====
+C. Authority
+    This Charter recognizes the IR Council as an Advisory Body that oversees and coordinates
+    Agency-wide programmatic investments, goals, training, employee resilience and objectives
+    related to information integrity and resilience and recommends management improvements
+    to advance them.
+
+D. Objectives, Purpose, and Scope
+    The purpose of the IR Council is to help USAID understand and address complex
+   international development challenges which are emerging from distorted and
+   manipulated information ecosystems. USAID’s leadership should mobilize funding and
+   technical assistance to holistically understand, evaluate and identify emerging
+   information ecosystem challenges. The intent of the IR Council is to help our Missions,
+   Bureaus, and Independent Operating Units (M/B/IOs) to understand the unique
+   challenges, opportunities, risks, and resiliencies in each country as they relate to the
+   information ecosystem, and prioritize areas in which the Agency can mitigate risks and
+   build national capacity and commitment.
+
+   The IR Council serves as the Advisory Committee for USAID and the primary Advisory Body
+   for cross-cutting and multisectoral programmatic, research and development, training and
+   interagency coordination policy development as it relates to information integrity and
+   resilience for the Agency. Since much of our development and humanitarian work is contextual
+   and inherently interdisciplinary, the Council provides overarching guidance on the operational,
+   programmatic guidance, training, research and investment as it relates to addressing challenges
+   related to addressing and mitigating the impacts of Mis/Dis/Mal-information.
+
+   The Council serves as a platform to elevate operational and public communications challenges,
+   operational risks concerns, interagency and policy gaps and to strengthen evidence-based
+   decision-making within USAID. The IR Council will help streamline the Agency’s processes and
+   policies related to information integrity and resilience. The IR Council supports USAID’s OUs
+   to advance the use of locally led solutions to address information ecosystem challenges.
+
+   The IR Council coordinates with entities in the U.S. Government to help address global
+   development and humanitarian information ecosystem challenges. By facilitating greater
+   coordination and collaboration on cross-cutting and multisectoral R&D activities within USAID
+   and among external stakeholders, the Council will strengthen evidence-based program decisions
+   for improved outcomes. By incorporating the benefits from research and development, in
+   conjunction with evaluation and innovation, USAID will ensure the judicious use of tax dollars to
+   achieve the U.S. Government’s international development objectives.
+
+   The scope and key functions of USAID’s IR Council include the following:
+
+       ●​ Produce a set of definitions to categorize the information ecosystem scope challenges and
+          which is consistent with the interagency’s.
+
+       ●​ Support and coordinate technical leadership for USAID’s cross-cutting information
+          resilience activities:
+               ○​ Serve as a resource for USAID’s leadership on the Agency’s information
+                   resilience-related policies and documents, and associated issues of interest to the
+                   Administration and the Agency; and
+               ○​ Serve as a champion to build Agency wide capacity and talent and to support
+                   technical and employee resilience training for information resilience across the
+                   Agency;
+
+===== page 4 [text layer] =====
+    ●​ Support and coordinate tracking and reporting recommendations for USAID’s
+       information resilience programmatic and operational activities:
+           ○​ Survey and catalog existing programs that are addressing MDM, identify gaps
+              and opportunities for innovation, and establish mechanisms to share best
+              practices;
+           ○​ Survey and identify needed operational changes to address reputational, security
+              risk, and employee resilience.
+           ○​ Develop a manageable set of strategic objectives;
+           ○​ Produce an annual report at the conclusion of each Fiscal Year and other IR-
+              related documents;
+
+    ●​ Support and coordinate technical and operational policy guidance on IR;
+          ○​ Develop and implement a IR Framework for wide application across the Agency;
+          ○​ Establish clear strategic communication guidelines in relation to addressing and
+              mitigating information ecosystem challenges and reputation risks to USAID, its
+              staff and implementing partners;
+          ○​ Development and implement agency guidance on tech engagement as it relates to
+              information ecosystem challenges;
+
+    ●​ Support and coordinate programmatic and operational oversight for information
+       resilience related activities;
+
+    ●​ Serve as an institutional champion for the enhanced use of information resilience
+       research and development outputs by USAID’s Missions, Bureaus, and Independent
+       Offices (M/B/IOs) to advance the Agency’s development objectives;
+           ○​ Serve as a resource to USAID’s Missions and B/IOs to design and integrate
+               information resilience activities in furtherance of their development objectives;
+
+    ●​ Guide USAID’s engagement with other USG entities, implementing partners, multilateral
+       partners, donor partners and the private sector on information resilience-related issues;
+           ○​ Serves as the lead for USAID interagency coordination for information
+               resilience;
+           ○​ Serves as the lead for GEC coordination, maintains the                         ;
+           ○​ Establishes and maintains Information Resilience Community of Practice with
+               implementing partners, NGOs;
+           ○​ Survey and identifies MDM issues for our implementing partners, and how we
+               can respond;
+           ○​ Supports the formation of locally led independent coordination bodies, inclusive
+               of civil society, the tech sector, and relevant government stakeholders to elevate
+               and prioritize concerns, promote accountability, and facilitate cooperation.
+
+Information Resilience Task Team (IRTT): Formerly, the Information Domain Task
+Team (IDTT), the IRTT will serve the cross-Agency technical level working group. This
+sub-group is divided into four working groups: 1. programming, innovation and
+development technical sectors, 2. strategic communications, 3. operational risk and 4.
+coordination and outreach. Leads for those working groups will be designated by an Assistant
+Administrator. The IRTT will meet on bi-weekly basis to address specific issue areas related to
+information resilience. Each of these working groups is expected to participate in a small
+number of participatory meetings, mission consultations and workshops in which
+components of USAID’s framework will be discussed, prioritized, and shaped. To the
+
+===== page 5 [text layer] =====
+        extent possible, IRTT members will act as representatives for their offices or bureaus,
+        which may include convening colleagues for dedicated feedback sharing, idea generation
+        and ensuring that their respective leadership is kept aware of ongoing policy development
+        efforts as appropriate. IRTT members will be sought who represent a diversity of
+        perspectives and voices including gender, age, ethnicity, seniority level, and hiring
+        mechanism. An Agency Notice will announce the launch of the IRTT and solicit for
+        technical level participation. Designated M/B/IO representatives are expected to be able to
+        support this effort with 25% of their time for the duration of their commitment.
+
+        Cross-Cutting Crisis Response Team: As needed, the Information Resilience Council
+        has the authority to stand up a rapid response coordination team to respond to immediate
+        and urgent Mis/Dis/Mal-information threats. This team will be ad-hoc and flexible in
+        nature and only be mobilized when deemed urgent and necessary.
+
+The IR Council will review this Charter annually to ensure the group adapts and learns from its
+experiences and remains responsive to emerging needs.
+
+    E. Membership and Secretariat
+       The Secretariat for the IR Council is housed in the Center for Democracy, Human Rights and
+       Governance (DRG) within the Bureau for Development, Democracy, and Innovation (DDI),
+       but is an agency-wide entity. The Agency’s Senior Advisor for Tech and Democracy chairs the
+       Council, and serves as USAID’s Coordinator on MDM issues. The Council will choose a Vice
+       Chair annually on a rotating basis from among its members from Pillar Bureaus.
+
+        Because the Agency’s information resilience portfolio involves across all sectors and
+        geographies, the members of the Council should be AA/ DAAs from relevant B/IOs that
+        engage with information resilience activities or seek to counter the risks posed by adverse
+        information ecosystems.
+
+        The following M/B/IOs and positions have permanent representation on the IR Council:
+
+            1.​ Bureau for Development, Democracy, and Innovation, Center for Democracy,
+                 Rights & Governance;
+            2.​ Bureau for Development, Democracy, and Innovation, Innovation, Technology &
+                 Research Hub;
+            3.​ Bureau for Policy, Planning, and Learning;
+            4.​ Bureau for Legislative and Public Affairs;
+            5.​ Bureau for Global Health;
+            6.​ Bureau for Conflict Prevention and Stabilization;
+            7.​ Bureau for Humanitarian Assistance;
+            8.​ Bureau for Africa;
+            9.​ Bureau for Asia;
+            10.​ Bureau for Europe and Eurasia;
+            11.​ Bureau for Latin America and the Caribbean;
+            12.​ Bureau for the Middle East;
+            13.​ Bureau for Management;
+            14.​ Office of Budget and Resource-Management;
+            15.​ Bureau for Legislative and Public Affairs;
+            16.​ Office of the General Counsel
+
+    F. Meetings of the IR Council
+
+===== page 6 [text layer] =====
+    The Chair of the Council will be responsible for scheduling the meetings and for developing
+    and disseminating the agenda and materials for each (in consultation with other stakeholders
+    within the Agency). The Secretariat for the IR Council will assist with tasks such as the
+    following: drafting minutes of the sessions of the Council; compiling, tracking, and managing,
+    as appropriate, the implementation of the Council’s decisions; maintaining the Council’s files
+    and archives; and preparing and disseminating summaries of meetings that cover issues
+    discussed, action items, and decisions taken.
+
+    The IR Council will meet every two months, but the Chair may call a special meeting to
+    address any emergent issue that needs immediate attention. Meetings will take place virtually
+    or at USAID’s Washington headquarters unless otherwise announced.
+
+    The following provides an overview of the IR Council’s meetings:
+
+        ● The Secretariat for the IR Council distributes an agenda not less than 24 hours prior to a
+            meeting of the Council.
+        ● Meetings of the IR Council will only take place if a quorum is present, which is three-
+            quarters of the M/B/IOs representatives;
+        ● If a representative will be unable to attend in person, he or she may appoint a designated
+            representative by notifying the Chair of the IR Council.
+        ● The Secretariat for the IR Council prepares and disseminates, within three business
+            days, minutes that cover the issues discussed, action items, and the voting results of
+            each meeting.
+
+G. Deliverables
+   The IR Council will coordinate the development of the following deliverables:
+
+        1.​ An annual work plan to guide the IR Council’s efforts;
+        2.​ An Agency wide stock-taking of information resilience activities, updated annually;
+        3.​ Updated guidance and reporting on information resilience activities, and investments in
+            the Agency’s budgetary and accounting systems;
+        4.​ Proposed Agency Information Resilience Framework, including chapters of the ADS;
+        5.​ As requested, written recommendations to the Administrator on information resilience-
+            related issues;
+        6.​ Updated guidance and reporting requirements for reporting on cyber and information
+            related security threats to USAID missions, staff and implementing partners;
+        7.​ Updated guidance for strategic communications messaging as it relates to threatening
+            information environments;
+        8.​ Other products identified by the membership of the IR Council
+
+H. Financial Commitment and Resource Implications
+   The role of the IR Council is primarily advisory, and, as such, M/B/IOs make no financial
+   commitment to participate in the IR Council. The execution of responsibilities of the Council will
+   require staff time, subject to the work plan developed by the Council. However, the IR Council
+   will review its resource needs periodically.
+
+I. Termination Date
+    The IR Council will review and revise its Charter, role, and responsibilities every five years,
+    unless the USAID Administrator terminates the Council in writing sooner.
+
+===== page 7 [text layer] =====
+    J. Authorizing Official
+
+​      USAID Administrator

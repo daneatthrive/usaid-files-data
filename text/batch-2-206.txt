@@ -1,0 +1,1024 @@
+===== page 1 [text layer] =====
+IRC Programming Committee, Bi-Weekly mtg (2023-
+08-02 10:50 GMT-6) - Transcript
+Attendees
+Amalia Prado Meza, Amy Malessa, Amy Southworth, Anton Schneider, Caroline Hubbard, Christopher
+Runyan, Dean Jackson, Dean Jackson's Presentation, Dilshika Jayamaha, Jeremy Horowitz, Kristoffer
+Svingen, Leia Reisner, Rachael Jackson, Shannon Maguire, Susan Abbott, Vera Zakem
+
+
+Transcript
+This editable transcript was computer generated and might contain errors. People can also change the
+text after it was created.
+
+Susan Abbott: Over to you, Jeremy.
+
+Jeremy Horowitz: Thank you, I'm Dean, are you able to share slides?
+
+Dean Jackson: Yes, it could be just a moment and…
+
+Jeremy Horowitz: Great.
+
+Dean Jackson: I will do that.
+
+Jeremy Horowitz: Dean's doing that. Let me just briefly introduce myself. Jeremy Horowitz, I serve as the
+project director for this activity. I'm joined by Dean Jackson and Rachael Jackson, no relation, who are the
+subject matter experts that have done? A lot of the heavy lifting on this activity. We also were aided by
+invite Yvonne. Saul, who could not be with us today? Great, to be back with you all.
+
+Jeremy Horowitz: And while Dean is hopefully scrolling up to the first slide if you would Dean. Let me just
+say, the purpose of today's presentation is to share findings and recommendations of this information
+integrity and resilience program review. Before we get started I want to make sure to offer heartfelt, thank
+you to many folks who provided input and information to the team. Helped us wrangle documents, make
+connections with mission personnel, and iPS and many other things. Starting, first and foremost with
+Susan and Chris, but also, Adam Shannon del Chica. Josh, Anton Vera, Louise. Nicole and probably
+others. And I'm forgetting so heartfelt. Thanks again. next slide, please Dean
+
+Jeremy Horowitz: So for today's presentation, we plan to use about 40 minutes to present key findings
+and recommendations saving. Hopefully 15 or 20 minutes of this one hour block for Q&A and discussion,
+The Newark team will then stick around for another half hour for more extended discussion with anybody
+who has the time to stay for that as well. So I'll start with a very brief overview of research, questions and
+methodology, keeping this short. Since I think many folks are already familiar with the study, then hand it
+over to Dean and Rachael for findings and recommendations.
+
+Jeremy Horowitz: And just to reiterate, what Susan said, a moment ago. This is a good time to be
+presenting these ideas with you. We are just in the final stages of working to submit an revived an
+
+===== page 2 [text layer] =====
+updated report by the end of the week. comments, and suggestions are most welcome. We'll do our best
+to integrate feedback from today's session into the final report as best as we're able. Next slide.
+
+Jeremy Horowitz: And one more, Great. So this stock taking is guided by six questions and let me just
+say a few words without reading all of the sub questions Here. The first set of questions, relate to
+theories of change that are being used by various activities that fall under the broader information
+integrity and resilience umbrella. Second, we were asked to undertake a stock taking of activities, and
+quantifying and characterize the types of strategies and approaches being used, whether some types are
+underrepresented or over-represented and so forth.
+
+Jeremy Horowitz: a set of questions that relate to whether and how current activities among the 23
+included in the review, are addressing cross-cutting issues, particularly related to gender, but also to other
+marginalized or vulnerable groups, Fourth. Instead of questions around a stock taking of monitoring
+evaluation research, and learning approaches, including the types of indicators being Fifth a set of
+questions related to analysis of impact and here, I should note that this is not a formal evaluation. Rather
+the goal was to take stock of the evidence base for the main types of activities being implemented
+identify information gaps. Pull out key findings as best as we could in the available information and
+proposed strategies for filling those gaps.
+
+Jeremy Horowitz: And then last, we were asked to offer a set of recommendations both in terms of
+programming and also related to merle approaches. Next slide. So ultimately, we were able to include 23
+projects in this review, this map shows the geographic spread as well as labels for the projects. Those
+might be a little small for folks to read. But the key thing to take away from this is that the set of 23 are
+meant to be representative of the broader IIR, portfolio of Activities USAID funds. So we understand, there
+are currently more than 70 activities. That relates to information integrity and resilience goals in one way
+or another and the 23 here meant to I'll be in a small sample of that larger set.
+
+00:05:00
+Jeremy Horowitz: I think everyone is aware that this is a very complex landscape. And so, the set of 23
+activities was designed to be inclusive, both of the wide range of activity types. That USAID supports, as
+well as the vastly different country contexts in which activities are implemented. Next slide. Then just a
+few words on methodology. We started with a document review. Ultimately, including more than 200
+individual files, these were mostly work plans, quarterly and annual reports, and many frameworks
+evaluations and other types of documents from these 23 activities.
+
+Jeremy Horowitz: We conducted a set of key informant interviews. The current count is 20 KIS with 41
+respondents, although we're still doing some follow-up interviews. So that'll grow before all is said and
+done. But this included folks in DC both within USA and implementing partners, including many people on
+the call today as well as mission staff and implementing partners in the field. We selected seven country
+case, studies with USAID Ukraine. Georgia, Serbia, Libya, Nicaragua Indonesia and Tanzania. Where we
+did a deeper engagement through Key informant interviews. Again, with country personnel to dig into the
+key questions, guiding the review.
+
+Jeremy Horowitz: And then very briefly as always the case we faced some limitations. I could mention
+several but two that are I think particularly important to note is as Susan mentioned at the outset, the
+timeline given the overall contractual mechanism that this falls under, we were really only able to work
+from April through the end of July. So by four months and that meant in some cases, we had to do things
+like conducting key, informant interviews in groups rather than individually. It also meant there wasn't a
+lot of time for follow-up where we had apps and information that we wanted to dig into and try to fill And
+
+===== page 3 [text layer] =====
+then lastly, in terms of limitations, there were also many countries for which the information available was
+somewhat thin. So for several projects we only had a handful of documents from which to work and so
+there were sometimes gaps in what was included in those materials.
+
+Jeremy Horowitz: Next slide. Okay, I am going to hand the floor over to Dean Jackson, who will start to
+dig into the findings.
+
+Dean Jackson: Thank you Jeremy. Hopefully everyone can hear me, As we wait into our findings, I'm
+going to start with the stock taking exercise. We conducted across the 23 programs that we reviewed,
+and then I'll pass it over to Rachael. We'll discuss our findings related to monitoring evaluation. And after
+that, we'll give our sense of what activities are making an impact and our recommendations for future
+programming. Our stock taking exercise. Started with looking at how USA defines these challenges in the
+theories have changed. It brings to bear on them in interviews. Almost all participants that we asked
+understood missing disinformation. According to Clara Wars Information Disorder framework for the
+quote here on this slide. However, many of them expressed, the desire for clearer or more descriptive
+terms. USA programs respond to a really wide mix of problems. They respond variously to health and
+other misinformation foreign authoritarian influence. Hate speech state propaganda attacks on free
+media.
+
+Dean Jackson: Misleading Political Campaigns during election season, Many interview, participants felt
+but conflating these terms. And these problems was unclear and could even be counterproductive, for
+example, in context where the main challenges in the information environment are domestic rather than
+foreign or in countries where highlighting poor interference might be politically sensitive. We were also
+asked to look into the concept of information resilience.
+
+Dean Jackson: USAID staff were less clearer and had less consensus on this term. But most agreed that
+it's a longer term and broader goal than countering MR. Disinformation, many described the latter to be
+more reactive and interagency working group. The National Science, Technology Councils already
+weighed in on this term and offered beginning of some definitions. They take the widely used in related
+term information, integrity and define that as a measure of s comp media, contents, rigor, objectivity, and
+professional quality. Under this construct, you can think of missing. Disinformation as analogous to low
+integrity information, then they use information resilience to refer to media environments with appropriate
+levels of information integrity and in which news consumers can identify and access high integrity
+information.
+
+00:10:00
+Dean Jackson: the National Science, Technology Council also lists preventing and mitigating avoidable
+harms from low integrity information as an objective. And that I thought this was very useful because
+USA programs often and appropriately in my view respond to harms in their objectives and theories of
+change rather than using language like countering disinformation. And so, here is just a list of harms from
+missing disinformation that I compiled from our interviews from the National Science and Technology
+Council report and from program documents, and most of them will probably look familiar to you all.
+
+Dean Jackson: As part of the review, we grouped USAID approaches to addressing these harms into five
+categories. According to their theory of change, want to take a moment to say that only about half of the
+programs Included explicit theories of change in the documents provided that is to say there might be a
+more explicit hearing change elsewhere but we didn't have access to it for programs that we didn't have
+access to. That explicit theory of change. we inferred one either from the objectives stated in documents,
+or we ask about them during interviews.
+
+===== page 4 [text layer] =====
+Dean Jackson: The first category of theory of change is systemic and organizational, support to media
+theories of change. In this category often frame, their objectives around, BD development, media,
+sustainability or other forms of support to journalists Many of these activities started before 2018 and
+their program descriptions and designs, and their moral plans, don't always address information directly
+instead. They often take an indirect approach in all more, under the umbrella of promoting information,
+resilience on the slide Here is the theory of change from the media program at Ukraine. This theory of
+change is shorter and
+
+Dean Jackson: Then than many and is somewhat unusual. And that it references both countering malign
+influence and supporting European integration as rationales for supporting quality information. Second
+category includes theories of changes somehow improve citizens, ability to critically evaluate news and
+information. This again is the media program in Ukraine's theory of change. And this category includes
+media literacy typically but also fact checking and I've highlighted here some relevant text that The links
+this theory of change to this category and notice the link between kind of supply, and demand, the idea
+being that if media literacy increases demand for journalism expected to grow and then the supply of high
+integrity journalism will become more sustainable.
+
+Dean Jackson: The previous two categories account for the majority of programs under the review, fewer
+theories to change into the remaining three categories and the Georgia Information Integrity Project. We
+study of changes on this. Slide is actually exemplary of all three of the third category includes projects
+that are designed specifically to encourage greater collaboration and innovation between civil society
+organizations Here. I've highlighted the part of this theory of change that links to that category.
+
+Dean Jackson: Here, I've highlighted the portions that focus on the fourth category, which is research and
+monitoring of the information environment. Often programs use approaches from this category, use that
+to inform, or somehow amplify their other activities. So, for example, the media program in Ukraine, use
+media monitoring to track improvements in the objectivity and professionalism of the media outlets
+assisted over time. So it can be used as a moral strategy as well. And then the fifth and final category is
+strategic communications. Again, this is from the Georgia Information Integrity Project. There were not
+many Business category. In fact, I think the only one that fits squarely here is the giip.
+
+Dean Jackson: These programs use value-based messages to iver Narratives meant to dissuade
+audiences from internalizing this in this information. the messages are fact-based. They don't rely on
+debunking. Instead, they draw on other aspects of identity and community promote USAID objectives like
+social, cohesion, and respect for human rights, Flexibility and iteration are really important to these
+programs. They often require sophisticated audience research to inform their design, and they have to be
+nimble enough to stay relevant, to current political discourse, Next we looked at the activities covered
+under these theories of change and we took stock of what USAID is doing in this space. And then we
+developed a new typology to help understand how the 23 programs in this review fit together.
+
+Dean Jackson: We started with a typology provided to us by USAID. It included eight categories. Plus
+another category just other and we could map against those categories, the activities in this review. And
+we found that with a few minor exceptions, this was pretty inclusive of the programs that we reviewed. It
+was a little cumbersome to use. Non-categories was a lot and most programs fit into multiple categories.
+It also didn't tell us a whole lot about how these different categories fit together or relate to one another.
+So we kind of took this and adapted it Splicing, a few categories adding a few others but mostly sticking
+to the original terminology to develop this graphic, you'll see at the top. There are two columns,
+representing Information, Resilience, and Harm Mitigation and Information integrity, and the Resilience
+column you have media
+
+===== page 5 [text layer] =====
+00:15:00
+Dean Jackson: Development activities in the other column are research and communications media
+literacy. In fact, checking along the bottom, kind of spans, both columns and in the middle you have
+information, resilience hubs, which amplify the other four categories, the rows speak to supply and
+demands of the problem. For example, media developments usually focused on producers and
+Distributors of information, all media literacies, usually more about Strategic communications, in both
+rows because programs like the giip, they supply alternative narratives that are intended in part to reduce
+demand from a disinformation.
+
+Dean Jackson: This typology is designed to reflect the 23 programs included in this review. So we're not
+making a claim to have the whole universe of approaches. There might be other approaches not reflected
+here. It's also primarily concerned with media programs. We include civil society under that media
+umbrella when it's focused on advocating for media reform or distributing information to the public. But
+there are probably non-media programs focused on things like conflict resolution, social, cohesion, and
+other topics that are relevant here and they might not be as well captured by this technology, just because
+of the nature of our review and the programs in it. This graphic looks at the representation and reviewed
+activities across some categories. In the proposed typology, there are more than 23 circles here even
+though there were 23 programs because again, most programs fit into multiple categories. And when you
+look across them, you see that media support programs are the most well represented followed by media
+literacy programs.
+
+Dean Jackson: Much less well represented were strategic communications programs and almost no
+Expense explicitly mention engagement with the social media industry, either as part of a regulatory effort
+or as part of an effort to improve Moderation standards
+
+Vera Zakem: Hey Dean. I apologize. I just joined a little late. This is Vera on this is awesome and I know
+there's more slides to come And if you don't mind me geeking out for a second on this so this was the
+platform accountability Can you go back to the previous life for a quick second? So, efforts to hold digital
+platforms accountable for the effects of ranking on A commending of content. did you actually find of the
+programs that you reviewed in the countries? Were there any programs that were doing this?
+
+Dean Jackson: So actually no. But the reason it's in here is because it is under the original typology
+actions to compel th. It's kind of in the middle actions to compel social media platforms to take
+responsibility…
+
+Vera Zakem: Okay.
+
+Dean Jackson: which sort of implies that maybe similar someone is working on, something related to this
+but it just didn't come up in our
+
+Vera Zakem: yeah, the reason I say that is because we actually don't Directly engaged with companies
+and push them to do any concept moderation. You're just not like I think there's just a fine line we can
+kind of alert the companies of Hey our partners are seeing this,…
+
+Dean Jackson: Yeah.
+
+Vera Zakem: On the ground is this information. Can you help with servicing them, but We're never gonna
+tell Susan's the government. Certainly within you said, Please remove this content or Because of what
+we're seeing, Can you please change your policies? And I would hope that our mission will do the same.
+
+===== page 6 [text layer] =====
+So that's interesting, just, with the original typology, but it is actually a really interesting finding at least
+that of the things that you found there was actually nothing related to this either. Yeah.
+
+Dean Jackson: Yeah, yeah. And we're sensitive of the free expression concerns and…
+
+Vera Zakem: Yeah.
+
+Dean Jackson: the sensitivities around that it originally. I think we set a little more about the typology, but
+it was so not central to what we were seeing that we actually sort of minimized. It's representation here.
+But even advocacy support for advocacy groups that are focused on the space that might do what you
+said and flag. Things just really didn't seem to be a major thrust in the activity. We reviewed. Great
+interjection. Yeah, We had a lot of conversations about that. yeah. So this is the sort of Distribution.
+
+Vera Zakem: And sorry, one more question. I'm so sorry you guys and…
+
+Dean Jackson:
+
+Vera Zakem: where is strategic communications in this, or my
+
+00:20:00
+Dean Jackson: Number four.
+
+Vera Zakem: Number four.
+
+Dean Jackson: Strategic communications, alternative narratives. And then there are two
+
+Vera Zakem: Wait, I'm still missing it somehow. Is alternative near is that? How are you defining? I guess.
+Strategic communication means something specifically. How are you defining strategic communications
+in alternative? Because Message the bridge audience without resorting to overwhelming fact countering.
+So these programs may be faster. Attitude, No change. So is there a good example? Is that the fact that I
+know, I'm extremely familiar with the Georgia program and in that case they are actually doing campaigns
+within that program, To retargeting audience. So I think of strategic comes in that sense versus kind of
+
+Vera Zakem: Providing sort of different messages So I'm just kind of thinking in terms of almost
+definitions because I bet as I send this up we may get some questions about what are we specifically
+mean in terms of charcom? Just kind of how we're thinking about this at the agency.
+
+Dean Jackson: Yeah, absolutely. This is a category that's kind of built for The Georgia program. There
+were other great examples.
+
+Vera Zakem: Okay.
+
+Dean Jackson: I think there were other examples of messaging campaigns that I think maybe Kyrstan
+was sorted into this category but it's really mostly Georgia and…
+
+Vera Zakem: Georgia. Yeah,…
+
+Vera Zakem: it means it's just maybe helpful to just kind…
+
+Dean Jackson: Yeah, but
+
+===== page 7 [text layer] =====
+Vera Zakem: because I just know what Georgia I know they do They look at the different messages and
+areas but they do actual Campaigns Online and Offline to Targeted audience. Susan Go Susan.
+
+Susan Abbott: Yeah, I was just gonna say,…
+
+Vera Zakem: Go ahead.
+
+Susan Abbott: Maybe we can because we have quite a bit of time for A built into this coming back and…
+
+Vera Zakem: Sorry, I didn't mean to.
+
+Susan Abbott: we also have booked an additional 30 minutes beyond this presentation for anyone who
+wants to stay on. So let's maybe…
+
+Vera Zakem: Okay.
+
+Susan Abbott: if we can hold questions until people or comments until Dean and Rachael, get through all
+the slides and then we'll totally come back to this because these are really important points you're making
+but yeah, thanks Vera.
+
+Dean Jackson: yeah, and I made a note that maybe we can emphasize How much this category exists for
+Georgia and potential future programs like Georgia? But it's kind of a universe of one.
+
+Dean Jackson: Okay Yeah great questions though. I'll try to quickly blitz through just some examples of
+what's in these categories. so, for the first one or media support media program in Ukraine, a large long-
+standing program, one of the main activities that I found interesting in it it's really wide-ranging but was
+the support for destatization of regional media, which Many of the state outlets haven't been really
+reformed since the Soviet era. Of a big achievement of this program was helping Ukraine state
+broadcaster, become a public broadcaster, really elevated. The balance of objectivity and
+professionalism, it's coverage in the process.
+
+Dean Jackson: But, this program helps with me, key media, legislation and legal support to journalists
+support for investigative programming. It really is a full spectrum. Approach USAID also supported media,
+reforms in Tanzania Serbia, and in Libya, usaida supporting media work and a country with no
+contemporary history of press freedom. So a lot of the media regulations have to be built from scratch or
+totally totally overhaul. As I said before these programs are often kind of indirect in their approach to
+countering Miss Indisinformation and they're mostly designed before the recognition of these programs
+is usg priorities. So they're objectives and rural plans, may not speak directly to that even if they're very
+relevant. Under this category again mostly media literacy also some fact-checking.
+
+Dean Jackson: The target audience subject matter and delivery mechanisms for media. Literacy are
+really important variables in the Indonesia program, for instance, a program, use online games to each
+unusual constituencies and then they studied the impact of those games through partnership with
+academic scholars in Ukraine media, literacy activities, helped, recipients, identifying news content and
+recognize mission. Disinformation It also, experimented with novel, delivering mechanisms, like public
+exhibits to reach it all audiences. And in Serbia, they took a bit of a different approach where the subject
+matter focused less on verification and more on understanding the Serbian media ecosystem. So it's just
+kind of a really diverse landscape and media literacy. I already talked a little bit about research and
+monitoring.
+
+===== page 8 [text layer] =====
+Dean Jackson: Many programs did make use of this. I gave the example if Ukraine earlier The program.
+At Libya also concluded, research component, working with journalists and other stakeholders to develop
+a hate speech, lexicon and understand the origins of hate speech. And then of course, there was a lot of
+medium monitoring done in Ukraine and in Georgia audience research informed those communications
+campaigns. The final two category is our least represented. And again, best example for both really is the
+giip, which use audience research to identify the themes shown here as important. And then it held design
+sprints where civil society organizations kind of came together and boot camp responsive
+communications campaigns with support from the implementing partner, So, those two approaches
+really worked together in that case. And now, I'll turn it over to Rachael to talk about cross-cutting issues
+in rural.
+
+00:25:00
+Rachael Jackson: All right, great. Yes. So related to these crosscutting issues. We were really looking at
+what share of activities are addressing issues related to gender and marginalized groups. And of the 23
+programs, we reviewed we found that eight were meaningfully addressing, Jesse issues and by
+meaningful, we mean they were explicitly designed to address issues or challenges based by women or
+marginalized groups. And they should a really deep level of consideration of Jesse issues. And we found
+nine programs that were addressing just Jessie issues at cursory way. So this typically included just
+ensuring that women and marginalized groups had access to their programming. And we also included a
+couple of programs that actually didn't have any documented Jesse planning. But they're
+
+Rachael Jackson: They're activities happened to have a positive effect on women and marginalized
+groups. And then there were six product activities that we reviewed that had no evidence of Jesse
+consideration. And I do have an asterisk next to this because some of these programs just didn't have a
+lot of documentation for us to review. So it may be that they did have Jesse policies, but we just didn't
+receive them in our documentation next, slide, please.
+
+Rachael Jackson: All right, so when we talk to interview respondents, most of them agreed that Jesse is
+an important consideration when designing and MDM and IR programs. But as we dug in a little deeper,
+we found that many programs failed to really prioritize Jesse considerations during program design. And
+one respondent that we talked to noted that often in USAID, when people think about gender, they think
+only about gender-based violence, and tend to overlook the need for gender approaches and other
+programming. And we saw that in a couple of the interviews that we had where interviews said that
+gender was simply not relevant to their activities.
+
+Rachael Jackson: So in this quote we have here one person said that information affects everyone no
+matter their gender. So disinformation narratives target men and women equally which the literature
+shows in most contexts, that's not true. And then there was another respondent that said that because
+their programs targeted, small media organizations, which Tend to be run by women and people from
+other marginalized groups. They didn't need to do anything to specifically target and these groups or
+adopted Jesse Lens for their program. Next slide, please. So, looking at what, Jesse strategies are being
+used. As I mentioned before, sort of just the inclusion, just involves targeting women, and marginalized
+groups to participate in activities. And then making sure that they're indicators can be disaggregated by
+gender, ethnicity or age.
+
+Rachael Jackson: Next slide, please. And the programs that had more meaningful, just the inclusion.
+Usually had multiple activities across multiple of these domains here. looking at supporting
+organizational, change and capacity building. So, for example, increasing opportunities for women in the
+
+===== page 9 [text layer] =====
+media, Or focusing on developing media, organizations ability to advance, Jesse issues and empower
+women. Elevating marginalized voices and fostering dialogue. And so essentially creating a safe and
+democratic space by supporting the dissemination of media, and particularly using their publications and
+programming to make marginalized groups more visible.
+
+Rachael Jackson: Protecting marginalized Communities. and some examples of this were providing
+physical security training for female journalists and war zones. And then just recognizing the unique risks
+that marginalized groups face and mitigating those Promoting Jesse topics to the general public. So this
+involved carrying out gender awareness campaigns within social networks, or supporting content
+creation, on socially important topics, such as gender, equality and minority rights. Ensuring accessibility
+was just ensuring that their project activities were accessible for people with disabilities and providing
+accommodations. And then creating Jessie Merle approaches that really incorporated, a gender-sensitive
+and inclusion awareness approach in all of their activities. Next slide, please.
+
+00:30:00
+Rachael Jackson: and so for you, the Ukraine, Program is an example of this. And here, we saw that local
+partners and subgrain to Did a number of the activities that we talked about before to try to promote
+jesse issues. And so they strobed to promote gender sensitivity and reporting and portray men and
+women. In gender-neutral ways, avoiding stereotypes. They created TV talk shows featuring marginalized
+voices, they created content on gender issues in Ukraine and raised awareness of the need for gender
+sensitive reporting. They provided mentoring which allowed journalists to cover stories on IDPs and they
+supported local broadcasters to reach people with disabilities. Minorities, IDPs conflict affected
+communities, and people in the East and South Next slide, please.
+
+Rachael Jackson: All right, so looking at the mural approaches, we had two questions here. First of all,
+what moral strategies and indicators are currently being used by USAID and its implementing partners.
+And we essentially split the types of approaches that we saw into two categories versus theory-based
+Merle, and the other is complexity of Flexity of where Mel also known as Next slide, please. So, the theory-
+based mural really focuses on assessing the predictable aspects of an activity based on work plans,
+results, frameworks, and theories of change. And this is the very traditional form of Merle and we found
+that all programs are doing this and they typically use indicators and targets to assess an activities
+progress.
+
+Rachael Jackson: Complexity aware now really focuses instead on monitoring unpredictable aspects of
+an activity which could include the external program context emergent or unpredicted outcomes and
+diverse viewpoints. It's typically indicator free because it's focusing on unpredictable things. So you can't
+predict things and create the indicators to follow them. And instead it, identifies and tracks areas of a
+program that are vulnerable to complexity. And we saw that this was largely used by programs to assess
+emergent outcomes. Next slide, please. And within the theory-based mural, we found that there were over
+300 indicators, used across the 23 programs that we reviewed.
+
+Rachael Jackson: and the vast majority of those indicators were focusing on measuring program outputs
+or shirt short-term outcomes with very few as in maybe five or six out of the 300 measuring longer-term
+outcomes or impacts. And one of our interview respondents noted that there is this missing piece, you've
+got the output and short-term outcome indicators and then Huge gaps and then impact indicators. But
+there's really no data that we have in this intermediate area that shows how one thing leads to another in
+the causal chain. Next slide, please.
+
+===== page 10 [text layer] =====
+Rachael Jackson: And so, the next question we ask was our theories of change being used to inform
+moral strategies and as Dean noticed noted earlier several programs did not have explicit theories of
+change and that they did have results frameworks and we found that activities with explicit theories of
+change. Did consistently develop, moral strategies that were informed by those theories of change. But
+they only measured if then statement they just pretty much ignored measuring the then statements
+making it impossible to assess the accuracy of the theory of change. Next slide, please. So, here's an
+example of
+
+Rachael Jackson: Some Theory-based Moral Challenges. First, we noticed that theories have changed
+tended to be missing critical assumptions and links in the causal chain. So we have an example here
+from Serbia's strengthening media systems program. that says if media independence is increased, and if
+a more competitive and self-sustaining, media environment is created than citizens can be informed and
+hold their governments accountable and We think there are probably a lot of other things that need to
+happen between there to help citizens actually help hold their governments accountable and that those
+intermediate steps are just really missing from these theories of change.
+
+00:35:00
+Rachael Jackson: And then statements are often very long-term goals that are not measurable within the
+program period. And the result is that they are not measured and so then we can't assess the accuracy of
+the theory of change and we also found that when program plans changed theories of change. We're
+rarely updated. so then it was unclear whether they no longer expected to meet the outcomes, then
+statements and their theory of change, or if they were intending to change the theory of change, Next
+slide, please.
+
+Rachael Jackson: There were two major moral challenges that we noticed in the programs. First of all,
+complexity, strengthening IIR encountering MDM are complex or wicked programs. There are major
+knowledge gaps in the scientific evidence. About both the problem and the solutions and multiple
+stakeholders are required to address the issue. And all the stakeholders have different pieces of
+information and often have differing viewpoints on what should be done about it. And so it's really difficult
+to make evidence-based decisions because they're just such huge gaps and knowledge. And so I are an
+MDM issues typically require changes to entire systems so media environments or social attitudes and
+social cohesion.
+
+Rachael Jackson: And so many programs integrated complexity aware male approaches to monitor for
+emergent outcomes. And so that includes outcome harvesting the use of sentinel indicators and then
+developing learning, agendas that look at areas of complexity. and so, That was the way that programs
+tried to acknowledge the challenges of complexity and address them. Next slide, please.
+
+Rachael Jackson: The other major challenge that we saw was a lack of appropriate resources and
+funding was certainly one of the resources that people said that they needed more of within the Merle
+sphere. But people were quick to point out that it wasn't just funding. It was also time and staff and that
+especially to do some of this complexity aware mill. It does take more time, it involves gathering partners
+and just doing things that take more time than the normal. And so they needed that additional time to be
+able to do it. and they said it would help if USAID did more to encourage them to update their program
+documents of their theories of change in male plans. Alright, so I'll hand it back over to Dean to talk about
+the analysis of impact.
+
+Dean Jackson: Thanks Rachael. So now that we've looked at what USA is doing and how USA measures
+it, we want to take a moment to ask What works. I want to ask, Which of the types of programs examined,
+
+===== page 11 [text layer] =====
+under this review, have the most to recommend them as information resilience or counter Miss Indus
+information programs.
+
+Dean Jackson: So first, I'd say that. We all generally agree, the evidence for media development,
+programs was probably the most well-developed of any category. Programs often draw on strong
+indicators, that should success for example, every dollar a grant funding that the Serbians strengthening
+media systems program gave resulted in $1.50 increase in revenue to the assist outlet. It's a great sign of
+impact in. Nicaragua and external evaluation found that there might not be an independent media sector
+for Nicaraguan audiences at all without USAID support.
+
+Dean Jackson: that by itself, tremendous impact. However, media support programs typically aren't
+developed. As I said a couple of times with information resilience encounter disinformation in mind, and
+this is really reflected in the moral approaches. So it's possible to say These programs have positive
+impact on the information environment. But with the evidence available for this review, it was difficult to
+say whether or not they Miss Indisinformation less harmful those are two distinct objectives and in US
+states currently doing more to evaluate the former than the latter. similarly media literacy programs,
+typically didn't have strong indicators, tracking how many training how training, recipients engage with
+news media after receiving training,
+
+Dean Jackson: those that did have those kinds of indicators often relied on self-reports from trainees, or
+they use national surveys. As a proxy for USAID impact. An exception again, is the advancing media
+literacy project Indonesia which did work with scholars to design, rigorous academic studies. Have been
+effectiveness. The academic literature on me literacy suggests that. It really can help citizens recognize
+and reject false or biased media. But the way the training delivered matters media literacy, as I said
+before is conceptually very broad. And for these purposes literature suggests that the ability to find and
+use credible, external sources, to verify content, and claims is more impactful than education about
+digital media journalistic ethics, or the media industry writ large.
+
+00:40:00
+Dean Jackson: In terms of what didn't work kii respondents and outside literature are both gave mixed
+reviews of fact checking but in context like emergency situations back checking can really be life or death
+and so USAID staff were reluctant to totally discount. and other programs were difficult to evaluate
+communications and resilience hubs. the Georgia Information Integrity Project. As we discussed are
+pretty novel, especially in this space for USAID and the low number of programs. Just made it difficult to
+All generalizable conclusions. We want to be cautious about how much we relied on just one program. so
+in terms of what all this means for our recommendations, In.
+
+Dean Jackson: I'll get to that in a moment, but Many staff in interviews offered examples of how local
+context matters for their programs in Serbia, for example.
+
+Dean Jackson: The implementing partner compared their program to the media program in Ukraine and
+said that, unlike that program, they focused more Lesson regulation and more on media sustainability. It
+found that business operations weren't well supported by other donors in Serbia. And that the biggest
+access really for independent media, there was unequal access to finance and dependence on grant
+funding which made outlets slow to adapt to new technology and a poorly connected to their audiences.
+They didn't find it the legal and regulatory environment was actually a major stumbling block. the media
+sector had other issues that were more important. The opposite of in Ukraine were media regulation, was
+actually very important and there was an opening to improve the regulation. And really
+
+===== page 12 [text layer] =====
+Dean Jackson: Set up a more positive enabling environment for media. So the local context, really
+matters. we also found that sometimes it's important to question basic assumptions about how we think
+miss and disinformation impacts societies. The answer is only aren't always the same across contexts in
+Indonesia, for example, USAID supported research found that there's not one population demographic.
+That's more vulnerable than others elderly adults. For example, we're not found to be more susceptible
+which is something I think often assume in many contexts. So it's really worth going back and revisiting
+some of those basis functions in different contexts. When you start to design a program,
+
+Dean Jackson: And then finally recommendations for a whole society approach to Combating, this
+information are very common, but what does that mean in practice? Really, we had some interesting
+conversations about this and in Georgia interview, participants pointed out, that the domestic
+government's media strategy is become kind of their chief information problem displacing Russian
+disinformation. And that really means that since the state is adversarial, in many ways to information
+resilience, the whole of society approach as commonly understood isn't really feasible and this might
+actually go a long way to explaining why the Georgia program is so novel and why it is innovated in the
+ways that it has
+
+Dean Jackson: we'll move on to recommendations. I'll give a set of programmatic recommendations and
+then Rachael and Jeremy can close this out with recommendations about monitoring and evaluation. Our
+first recommendation is very simple. We were asked if USA should prioritize long-term investments or
+focus on developing rapid responses. The answer is really. Yes. And if you're on a team that deals with
+elections or conflict, you likely have to respond to pressing needs. And you probably don't have time to
+wait for generational change, but at the same time, short and long term approaches can be ary. Long-
+term investments, should make short-term responses less urgent and less costly over time. Similarly we
+were asked of information resilient should be treated as its own field or efficiently treated as a cross-
+cutting issue. And again I think the answer really is kind of both information resilience issues as one
+interview person said are probably going to affect Almost all of USAID's, programmatic priorities,
+programs in every
+
+Dean Jackson: Of every sort will be affected by problems in the So integrating, cross-cutting approaches
+Information resilience is very prudent, but many programs do. And we'll probably continue to focus on
+making change in the information environment, they're primary objective and so, there also can be
+standalone programming. These two things can complement each other and exist in harmony. In terms
+of what works in merits, don't look down on. We recommend continuing to make investments immediate
+development and media literacy internally. I think it would help if USA decided, where these programs
+should reside and whether or not their goal is to promote information resilience and mitigate
+
+Dean Jackson: harms from a syndisinformation or alternatively. If it's to advance pre-media in an uniform
+citizenry for their own sake Future, iterations of these activities are intended to mitigate harm from a citiz
+information and promote resilience. Then it would help to develop information, resilience related
+indicators, objectives, and rural approaches to more clearly connect their outputs to their outcomes. And
+for media literacy, we suggest that USA do more to identify and drill down on the most impactful forms of
+curricula and the most effective delivery mechanisms. It's a promising area in which there is a lot of
+activity, but it would be a worthwhile investment to continue refining, approaches there.
+
+00:45:00
+Dean Jackson: First retreated communications programs, we recommend more conversation and
+exploration around this topic. These programs have a lot of promise. They can address social elements
+
+===== page 13 [text layer] =====
+of Miss Indisinformation that we're really well understood by USA's public health team and interviews.
+Their experience during covid in earlier health crises showed how important community values. And
+community leadership can be to changing citizen behaviors. But some interview participants express
+reservations about whether or not persuasive messaging fits into USAID's mandate as a development
+agency. And so we recommend the agency really kind of further deliberate and reflect on.
+
+Dean Jackson: On these approaches, how they want to proceed with them and whether or not they
+should be expanded how they can best be evaluated or final programmatic recommendations. That I'll
+just list really quickly before we get into the monitoring and evaluation recommendations first measure
+change incrementally and not generationally to do this usage to develop objectives that match the
+available time frame and resources. This might mean designing more experimental iterative programs
+which is an approach we heard about from the Office of Transition. It's initiatives and other teams. We
+also noted in the Typology section that this review was limited to media programs, but many interview,
+participants expressed a desire to build on interesting work, USA is doing with artists and other
+stakeholders and expanding the range of information resilience activities beyond the media. Sphere.
+
+Dean Jackson: And then finally consideration of Jesse issues, wasn't even a cross programs, despite the
+fact that many harm citizen this information do disproportionately affect women and minorities. And so
+we recommend that USAID encourage deeper consideration here. Rachael.
+
+Rachael Jackson: All right, I'm just gonna run through these very quickly so that we have time for
+questions. but do please note, if you have any questions about them and I'd be happy to describe it in
+more detail. So, the first recommendation is that USA should increase resources and for moral
+approaches for IIR activities. And so that we can expand the evidence base on what works and help fill
+some of the knowledge gaps That make evidence-based decision making so difficult. And we will note
+that resources. Again includes, not just money, but also time and staff. And we also recommend that you
+consider funding multi-project evaluations to expand. The evidence base for priority activity areas. Next
+slide, please,
+
+Rachael Jackson: These two recommendations go together so USAID and IPS should consider increased
+use of complexity where and systems thinking moral strategies, And they may want to expand their moral
+approaches to work with programs that are designed for adaptability iteration and learning. So
+complexity where and systems thinking approaches, often are designed for adaptability and learning, You
+can also use approaches like developmental evaluation and that are really intended for innovative and
+novel programs. Next slide, please.
+
+Rachael Jackson: And then finally, we do recommend that USAID increased, the use of impact evaluation
+methods for some types of activities. And in the report we go into a little bit more detail about which
+activities it is and is not appropriate to do. But again this can just help to build that evidence base so that
+it can make future programming decisions and a bit easier to make evidence-based decisions.
+
+Dean Jackson: Here we go,…
+
+Rachael Jackson: Yeah. I'll just say,…
+
+Dean Jackson: ahead, Rachael.
+
+Rachael Jackson: as you read the report, you'll find a lot of appendices, of course. Got of course, the case
+studies a list of all theories of change, a list of all indicators by program, type, And get a list of the
+activities included in the document and review and case study research. And then our key informant
+
+===== page 14 [text layer] =====
+interview, guys, and an additional materials. Yeah, but I'll just stop there and open it up to questions. We're
+excited to chat with you more about this.
+
+00:50:00
+Susan Abbott: Either way, maybe we can come back to some of Vera's questions Now. It's still Great
+Vera. Do you want to come in? I mean a lot of this was initially inspired by a lot of your questions about
+What's not working? We started with a list of what was called the Disinformation activity sheet and in that
+spreadsheet, the initial typology that Dean shared, that's where that list came from. And so I guess one
+reaction for me is it's really great to be able to see what an independent Research team has done in terms
+of sense, making and stock making our stock taking of all of these different activities and
+
+Susan Abbott: I find it to be very helpful. I think there's probably a lot of questions and things that we'll
+need to discuss internally or even in concert with Some of it coming out of our Resilience learning
+retreats as well.
+
+Susan Abbott: but I just wanted to say thank you for this very comprehensive presentation and deep dive
+around these programs definitely and really curious what questions people have or even just reactions
+from dilshika based on your interaction with our Information Resilience Council and your efforts to, bring
+in the Philippines and Indonesia and other Asia programs, is this helpful to you similarly, like Caroline,
+
+Susan Abbott: Your reactions on gender and Jesse would be super helpful and of course, Amy as always
+since, this space so it'd be great just to hear your thoughts and impressions. So maybe as you're
+gathering thoughts and questions, we can turn it over to Vera to kick us off with some good questions
+and also feedback. what did you think of this? Is this going in a good direction for your purposes?
+
+Vera Zakem: Yeah, I thought I was excellent. I think we need this information. I mean we can kind of work
+with you Is If I miss this at the beginning is this the final draft or we have the opportunity to presentation
+opportunity to provide a little feedback to before we super finalized it
+
+Jeremy Horowitz: Yes, and no. This is the nearly final draft. So
+
+Vera Zakem: Got it. Okay, no that's
+
+Vera Zakem: Yeah, yeah, no, no, not wholesale. No, no, no. That might be I might just just because there's
+gonna be elements of this presentation. I can tell you up front, I'm gonna want to take it up the chain,
+pretty fast. and so, I might just ask just a few verb word, Tweakages, just to kind of align a little bit with
+some internal things, but not to think you're findings that or do additional research. it should be kind of
+more of a simple things. But no, I thought it was really, really great. I mean, I think again like the Finding
+about I mean we can talk about the platform of accountability but the stratcom how it was very really you
+Dean I think you had mentioned. It was Georgia and forgive me for not remember, who was the other one?
+
+Dean Jackson: I think Kyrgyzstan had an element of.
+
+Vera Zakem: Ferguson Kyrgystan has an element but hearing more and more is something internally like,
+I'm focusing I'm really bringing the entire agency together to really understand what the court capabilities
+are needed for our agency across the board across sectors. and certainly strategic communications and
+the different programmatic responses are really
+
+Vera Zakem: Needed across the board. And this was obviously just a representative sample. But are they
+really think it's a really great representative sample of some of the findings. And I actually genuinely think
+
+===== page 15 [text layer] =====
+an. I'm thinking about some of the other things, that we're working on. I actually think This presentation
+would even help inform the other thing that we're doing, you and I should touch base and Amy too. I was
+thinking, but I think it's great. this is know, I remember years ago, I did something like this. looking at a lot
+of he was government programs across three government agencies, and one fiscal year, and it was like,
+and I know this is hard work, but I think it's
+
+00:55:00
+Vera Zakem: So a cannot understand it's important for you to kind of bring your independent voice to just
+really kudos and just really grateful for the work that you've done, just real quickly as Collect, their
+thoughts, could you go back to the slide If is there was a top line, slide of what's particularly been
+successful across the board versus not? It just want to take it a two second and I really want to hand it
+over to others. I really want others to talk. Or ask questions rather.
+
+Dean Jackson: Here we go. Was it this one or
+
+Vera Zakem: So It's a media literacy so It sounds like media support activities and are achieving their
+objectives was there. other categories that you found that types of activities that you felt like are
+achieving their objectives as well. Which I understand.
+
+Dean Jackson:
+
+Dean Jackson: Yeah, I mean we think media literacy.
+
+Vera Zakem: Sushi.
+
+Dean Jackson: It's kind of mixed but there are actually examples of programs That seem to be moving
+the needle,…
+
+Vera Zakem: Okay.
+
+Dean Jackson: but the tracking could be better. strategic communications,…
+
+Vera Zakem: Okay.
+
+Dean Jackson: the Georgia program had Really interesting, qualitative evidence, not all of which we were
+able to access but going beyond to their sort of script indicators in rural plans, they're doing focus groups
+and things. As to see how those campaigns land. It'd be really interesting to sort of track over time
+whether those changes are enduring, but I really think that and some of The social and behavior change
+stuff that public health is doing all that is worth. More attention, at least, it's
+
+Vera Zakem: How interesting. Okay, no. no, that's good. No, I'm not Amy, please.
+
+Amy Malessa: So I have one comment and then one question. Thanks so much for the new typology. I
+think it's really useful and look forward to discussion across the agency on it under strategic
+communications. I would just note that not all of what we do is alternative narratives and some of what
+we do especially given some of our initial work in Ukraine and how that's kind of being exported to other
+countries right now is helping government strengthen their own strategic communications. And so I feel
+like that was a piece that was kind of missing from this puzzle. So I just wanted to add that. And then a
+question for you under complexity aware Mel, there was a bullet related to indicators and it mentioned
+that they typically do not include indicators. So I think that's something that we probably struggle with the
+
+===== page 16 [text layer] =====
+benefit from a conversation around because a lot of our programs do track specific indicators at the
+output or the outcome level. So I think maybe hearing a little bit more from you in the report about what
+that could look like to kind of move away from indicators to monitoring for some of the vulnerabilities.
+
+Amy Malessa: Think that you mentioned and kind of the complexity that we're tracking here would be
+useful conversation to kind of look more at what that looks like from a practical perspective inside of
+enemy plans. Thanks.
+
+Rachael Jackson: Yeah, absolutely. And I can share some resources that we developed for ilab that are
+now publicly available, but go in a lot more detail than what we did in this report. But yeah, so, Typically,
+as I said, because Camel is really looking at the unpredictable aspects of an activity. You can't really
+create indicators related to it because you don't know what you're looking for. Always. But it can be really
+helpful to add complexity to a logic model, by really looking at a logic model and thinking about Are there
+aspects of complexity. So things in the external environment people with different viewpoints and
+
+Rachael Jackson: Things like that that could impact our program and its ability to achieve what we're
+trying to achieve. And so once you identify where those areas are then you can kind of identify some
+other methods for following up on that. So, just, A very, very simple example is. So, for example, if you're
+trying to
+
+Rachael Jackson: Push for more resources to go to. Some government agency. But there are other
+people that are trying to use those resources for other things that can potentially impact your programs
+outcomes. and so you can just kind of monitor for is that happening. Are there people that are sort of
+opposed to your programming or have a different viewpoint that are trying to pull resources from the
+program? so once you identify what's actually happening developing and Activities, try to address that. So
+yeah, I could go on about this for a really long time. So let me just pause there and see if that answers
+some of your questions or if you have any other specific questions about
+
+01:00:00
+Amy Malessa: That sounds great look forward to those specific resources that you mentioned about, kind
+of what that looks like in practice as it applies to individual programs or even more discreet projects.
+
+Rachael Jackson: Alright, great.
+
+Rachael Jackson: Caroline.
+
+Caroline Hubbard: Yeah, I guess I did have a question. I was just curious. it seems like most of the
+examples that you were sharing on programming with the Jesse Lens, didn't necessarily address the sort
+of gender dimensions or the gendered impact of dismissal information. But we're more generally about
+information integrity. So making sure that women marginalized voices, were included or have access or
+their lens was on the way information was shared. But I'm just curious, whether programs that were
+actually looking at way, the manipulation of gender norms, for example, and the spreading of, let's say a
+lie or disinformation campaign. Them manipulates a gender norm controls for a political outcome or that
+type of manipulation actually impacts information integrity so that real nexus of gender and dismissal
+information.
+
+Rachael Jackson: yeah, I didn't see any that were addressing specific.
+
+===== page 17 [text layer] =====
+Rachael Jackson: Sort of. Gender norms or biases and other than to improve reporting that it doesn't use
+stereotypes and things like that. I think it was the Ukraine program. There was one activity that
+
+Rachael Jackson: Essentially, they were trying to increase the number of women. Going up for election
+and they did see an increase in women. So there's a little bit with that. But yeah, I think for the most part
+they were sort of addressing general gender norms. and kind of organizational level changes to media
+and to newsrooms but yeah, not really going after specific messages.
+
+Dean Jackson: And I think the program to look at there, if you want to explore more, the Libya programs.
+Interesting. Because it had a focus on hate speech and elections. And you can see how misogynistic
+speech, would be used suppress email, voter turnout or to harm, female candidates. I don't think they had
+any indicators tied to that, I don't recall off the top of my head, if they had programmatic elements
+specifically addressing that, but it would be an interesting conversation to have
+
+Caroline Hubbard: Okay, great. Thank you.
+
+Dilshika Jayamaha: Just a couple of quick thoughts to offer or No. Thank you very much for the
+presentation. This is really useful. I think just a few things off the top of my head. I think we need to be
+mindful about the number of activities that by looking at here in terms of the broader recommendations,
+you're drawing out from these examples. So I'm sure you're mindful of that. I can see you not in Jeremy.
+and the other sort of big piece of this is I think we really need to get some feedback from the missions
+because
+
+Dilshika Jayamaha: Each of these activities is context-specific, they are being implemented by different
+types of partners. If you look at the email activity, for example, in Indonesia, there's an huge academic
+component to it and then there's others that are likely run by the conventional quote, unquote, beltway
+bandits or sort of mid-range kind of organizations. So there's a lot of that also to pass through in terms of
+how activities are implemented. The design state is not one set template. So there's they some amount of
+commonality. But then there isn't also because just by the nature of the way they're being designed. So I
+think we need to be mindful that. We're not looking oranges to oranges as it were and then two very other
+quick thoughts.
+
+Dilshika Jayamaha: In terms of how we interpret information just to emphasize again, I think it's very, very
+important to get the missions feedback on some of this. And I know there is a time crunch as well, Susan,
+but that aspect is important because very often. What happens is this information gets consumed here at
+the DC level and then become sort of more of a mandate. Whereas I think this really needs to be tailored
+and pass through sort of missions ability to remain flexible to respond. To the contextual sort of
+challenges and difficulties on the ground. So those are just some couple of Thoughts.
+
+01:05:00
+Susan Abbott: The genre. yeah, I just quickly on the mission feed, but Shannon, I think has already shared
+this proactively with the three countries that she selected for the case studies, I don't know that we'd be
+able to get mission feedback from The full range of the 23 activities, at this point, but certainly, for the
+case study. So for you, if you'd be willing to share it with Indonesia to get their feedback, that would be
+great.
+
+Dilshika Jayamaha: Yeah, I think Josh may have also shared it, but I'll check with him to make sure And
+then, I think the other couple of very quick thoughts I had was the stratcompies. the first
+recommendation, that's the
+
+===== page 18 [text layer] =====
+Dilshika Jayamaha: Behavior change, Sort of expand programming, informed by behavior change theory. I
+think there's A lot to discuss. It's a very new field for USAID outside of the sort of global health office. So
+it's a good recommendation but I think there's a huge amount of sort of discussion that needs to be had
+around it and the last one is the strategic communication. So they strategic communications that sort of
+build into activities. These are we branding marketing strategies and the actual activity in and of itself?
+And then there's stratcom that kind of, is led by the communications teams within the mission. So there
+has to be a sort of a balance between those two as well when it comes to interpreting and understanding
+and implementing the recommendation around Stratcom. So those are some couple of very very quick
+thoughts but thank you overall. This is very useful.
+
+Dean Jackson: Thanks I'm sensing maybe the strategic communications is a distracting term for what
+we're trying to cover and wondering, I wonder if there's an alternate way to label those programs.
+Although I think we should also acknowledge is Amy said that they do more than deliver alternative
+narratives to convince you on and if you have suggestions, I'm open to them.
+
+Vera Zakem: Yeah, I think I'm sorry I'm gonna maybe if I can attract. It's so important to everything that
+we do and I actually think this needs to be in it. what I would recommend is It's about alternative
+narratives that we're thinking about the need to reach audiences where they are. It's not so much and
+really show the impact of USA d efforts, right? So, it's about developing strategic communication
+campaigns exactly what the Georgia program is doing and has done this online. And, social media on,
+television offline, reaching into more, what's great, grocery stores. So I think it is a critical.
+
+Vera Zakem: I think, but s less about I would say in my experience at least alternative narratives but more
+about Showcasing it's like showcasing. There's two ways is really to show. If you will.
+
+Vera Zakem: The impact of USA you work, that's one, but also it is to get kind of, factual information out
+there as well. So anyways, Susan over to you. But I just think this track com is gonna be really really
+important. And I also think it's clear finding that you at least have the ones that you surface, you have the
+Georgia Information Integrity Program because it has a core element of it. There's obviously a bunch of
+other programming. I don't think that you are able to look at the half, some elements of us not exclusively.
+And at least the ones that you looked at. The car has had a little bit of that, So it's a little bit less than we
+just scraping or anything but the ability to get credible information out, Rachael audience, where they are
+and all social impact of our efforts. That's just how I view because I've just been working on this stuff for
+a little bit here. Go ahead, Susan.
+
+Susan Abbott: Yeah, I'm just wanted to flag for others on the call. the earlier today, we had a call with Zinc
+network and they gave a specialized presentation on resilience and information integrity. I think I sent
+around the slides to the programming committee, but it's interesting for me to Hear a lot of the questions
+and comments and Vera just flagging for of the different facets that people may either really love or take
+very intense disagreement around. It was this stratcom piece but I think that there's a lot of interest
+around this topic and It sounds like we need to kind of open up this space a bit more and
+
+01:10:00
+Susan Abbott: look to some of the Oti programs and the Georgia program in particular to learn more from
+I'm just giving that as a comment, but then a next thing I wanted to say, because we're at time is
+
+Susan Abbott: I've shared the latest version of the draft. So if everyone could take a look at it and send us
+any top line comments, any glaring errors or any feedback you want to give the norc team that would be
+great on Friday. We'll send around the revised draft with updated case studies and a moral tip sheet. So
+
+===== page 19 [text layer] =====
+feel free to share that or I guess Fridays version with the case studies is the better one to share with
+missions.
+
+Susan Abbott: For your respective mission or pieces of the report that you want people to weigh in If you
+could please give us their feedback by Tuesday and we have to ask that kindly of you because this norc
+tasker is part of allure to contract, managed by evidence in learning and Newark and its partners presently
+have. Actually the lion's share of their workload all happening at the same time is this Tasker? And so
+their team is under pressure to finish everything by August 14th and we're not allowed to proceed beyond
+that Period and Jeremy. And his team have been asked to close this down by the end of next week and
+really do apologize for that timing. it kind of is what it is. but thank you so much to everyone for joining
+and thank you so much to Jeremy, Gen, Dean, and Rachel.
+
+Susan Abbott: for this wonderful presentation,
+
+Jeremy Horowitz: Thank you, our pleasure, good to be with you.
+
+Susan Abbott: All I'll stay online, but I'm going to stop recording. Thanks everyone.
+
+Dean Jackson: All right, I think they went well.
+
+Susan Abbott: Yeah, I do too. Thanks so much for kind of rolling with it. I think one of the comments I've
+received already from Vera is she mentioned it during the call? But she was texting me tomorrow. we're in
+a three hour workshop with a lot of people from across the agency. To look at the results. Framework
+around information, resilience and integrity. And she's asked, if we can share your PowerPoint and some
+of the materials with that team. So if you could send me your PowerPoint, that would be great.
+
+Jeremy Horowitz: I'll do that.
+
+Susan Abbott: And Kristen, Chris and I were chatting as well. I don't know.
+
+Susan Abbott: I don't know if there's a 20 minute version of this presentation. I'm just trying to because
+as you've seen all these people are really busy and they're double and triple booked I mean your point
+Rachael about money staff and time is usaids kind of that's my lesson learned Joining on this side has
+been eye-opening. Because there's two that the team on this side is really small and they all do the work
+of a lot of people and are just very good at multitasking. And it's pretty incredible to see. But
+
+Susan Abbott: You've surfaced and I think, in my opinion, have kind of honed in on some of the most
+important things that we should be focusing on. So thank you very much. I know B will be appreciative to,
+hopefully she's pretty on top of things. Hopefully, she'll listen to this recording. I think this strap com
+piece, comes out to me loud and clear. And I like, how you had it in the exact summary. Jeremy. I
+struggled on that particular sentence. Should we soften it a bit? But now, I've decided to keep it in
+because it will make people talk.
+
+Susan Abbott: And yeah, I think it went really well. I wish that more people could have joined, but It's
+August. A lot of people are on vacation. We had Marianne's memorial and then other people being double
+booked. So I think we'll just let you have your time back unless you want to stay on with us but I think It's
+great. And I'd love to share this PowerPoint with the
+
+01:15:00
+Susan Abbott: Vera's team.
+
+===== page 20 [text layer] =====
+Kristoffer Svingen: Yeah, I just jump into. Yeah, and also our team leaders, Morale has gone on to her
+next post and we have a new team lane Andrea Fugal. But she's here, she would have loved to have
+joined. She's doing a ton kind of in dock, admin stuff. You will relay how this went to her. Of course, as
+well. But no, just a big. Thank you stack going with Susan, said, I think was really well received and, I think
+you guys made great embellishments to the initial product that you guys sent. and I think it was great,
+stimulated, great conversation, obviously good questions, nothing worse than presenting and having
+crickets. So that should be hopefully reass provoked, thought and yeah, I guess if my only regret is that
+they're
+
+Kristoffer Svingen: I wish a few others could have been on but Susan said That's just kind of how things
+go and August and giving USA. It's crazy schedule and resources. Lack of sometimes. So yeah, I just
+wanted to put that in. I know you guys have done. A lot of hard work, so thank you and we'll look forward
+to chatting a little bit more.
+
+Jeremy Horowitz: Sounds good. Our pleasure. I don't think there's anything from our side that we wanted
+to discuss, but let me just check Any final points before we wrap up.
+
+Rachael Jackson: No,…
+
+Dean Jackson: I don't know, I mean, I'll go ahead. Rachael. Yeah,…
+
+Rachael Jackson: I was just saying nothing from me.
+
+Dean Jackson: I Can be available if there's any other follow-up questions or things happy to continue
+talking about this just also acknowledging that we're under tight deadlines but Susan how to get a hold of
+me.
+
+Jeremy Horowitz: Alright, very good.
+
+Kristoffer Svingen: Also Dean Winter roll,…
+
+Jeremy Horowitz: So I think
+
+Kristoffer Svingen: winter roll with the jump in questions as you're presenting. You handle that not really
+well. So yeah.
+
+Dean Jackson: It is valuable life, skill home that millions of years dodging tigers.
+
+Kristoffer Svingen: It's what I've learned exactly. That's what I've gathered in my government experience.
+You come in with the briefing sheet and, Principal grabs your talking points and starts asking you other
+anyway. So I will turn it back over you, Jeremy. you're gonna say something.
+
+Jeremy Horowitz: I think that's it. Just to say, be on the lookout on Friday for the updated draft and then
+we will be on the lookout for feedback next week and I think we'll bring this in by Wednesday. Many
+thanks.
+
+Susan Abbott: Thank I think we're in really good shape and I look forward to finding out how we can take
+this forward. I'll need to talk this. I don't know how it works but I'll talk to Matt.
+
+Jeremy Horowitz: Sounds good and safe travels to both of you.
+
+===== page 21 [text layer] =====
+Kristoffer Svingen: Thank you. Right.
+
+Susan Abbott: Thank you. Bye.
+
+Rachael Jackson: Right.
+
+Jeremy Horowitz: however,
+
+Meeting ended after 01:18:36 👋

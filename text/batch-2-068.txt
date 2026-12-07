@@ -1,0 +1,97 @@
+===== page 1 [text layer] =====
+The user experience on tech platforms can be degraded or rendered unsafe by a proliferation of
+false or misleading information, illegal content (such as child sexual abuse material), and
+bullying and harassment. User engagement in unsafe online environments contributes to
+significant mental health impacts, and sometimes leads to legal action or physical harm in the
+real world. In the context of USAID’s work, one example of this is coordinated social media
+defamation campaigns against civic activists or journalists, which are increasingly used by
+governments and non-state actors as a means to target critical voices and chill dissent.
+
+To address online safety, many tech companies, including most large social media companies,
+have established internal units to address trust and safety issues on their platforms. Among
+other responsibilities, trust and safety teams develop and implement content moderation
+policies for platforms, and engage with internal and external actors on trust and safety issues.
+
+Approaches to trust and safety vary considerably across companies and country contexts, and
+are often critiqued as insufficient by civil society, media, activists, governments, and the general
+public. For example, the international NGO Access Now tracks and reports on tech platform
+accountability issues, calls attention to specific trust and safety incidents, and makes
+recommendations to better align content moderation policy and practice with human rights
+norms.
+
+Some companies have made good-faith efforts to create safer environments and improve the
+quality of the information on their platforms. However, these efforts are often compromised by
+inadequate staffing and resources; conflicting priorities between a company’s trust and safety
+priorities and profit motives; and disagreements among users, the public, corporate executives,
+and government stakeholders about what constitutes appropriate content moderation. For
+example, Twitter had a reputation for being a relatively good performer among its social media
+peers on trust and safety issues until new leadership cut most of its trust and safety staff. Since
+then, civil society groups have documented a significant increase in hate speech and
+information integrity issues on the platform. Meta’s Trusted Partners Program is another high-
+profile example of the challenges trust and safety efforts face. This program enables selected
+and vetted users throughout the world, including some civil society groups, to have a direct line
+to the company to flag content moderation issues. The idea of the program is very promising;
+however, implementation has proved challenging. A report by Internews highlighted inadequate
+resourcing, slow response times, and poor communication as hindering the effectiveness of the
+program.
+
+Trust and safety issues are often exacerbated in USAID contexts. Even though social media is a
+ubiquitous form of online communication in many USAID partner countries, technology
+companies have struggled to moderate content in local languages, and the approaches they do
+take are often ineffective. In some cases, the consequences are disastrous. One infamous
+example is the failure to sufficiently moderate local language hate speech on Facebook in
+Myanmar in 2017, which directly fueled the Rohingya genocide.
+
+===== page 2 [text layer] =====
+Reports have also noted that social media platforms tend to be overly responsive to content
+removal requests from governments, particularly in authoritarian contexts that are profitable for
+platforms. Content moderation in these situations in effect suppresses free expression and
+abets efforts to restrict civic space. In conflict contexts, governments and government-affiliated
+non-state actors are known to spuriously flag content for removal, such as videos or photos of
+war-time atrocities posted by independent journalists and human rights defenders. Platforms
+generally have not devoted sufficient resources to ensuring this content is appropriately
+moderated and preserved and archived for human rights documentation purposes.
+
+Trust, safety, and related information integrity issues increasingly impact USAID and its
+development programs and priorities throughout the world. These issues are particularly
+relevant for democracy, human rights, and governance programming and can include:
+    ●​ Targeted technology-facilitated defamation and harassment of civil society, journalists,
+        human rights defenders, and reform-minded politicians and government officials.
+    ●​ Government censorship and restrictions on the free flow of information, including efforts
+        aimed at influencing elections, limiting the ability of citizens to access a variety of
+        information and perspectives, and preventing organized non-violent collective action.
+    ●​ Information campaigns that mobilize anti-democratic actors by scapegoating racial or
+        ethnic minorities, LGBTQI+ communities, and other marginalized groups.
+    ●​ Flooding the information landscape with false, misleading, and/or conflicting information
+        in an organized effort to create confusion, sow distrust and division, and mute civic
+        activism.
+
+To address trust and safety issues in their contexts, Missions can consider a variety of
+approaches and resources, including:
+    ●​ Programming that supports civil society, independent media, human rights defenders,
+       and reform-minded politicians and government officials. Depending on the context, this
+       may include:
+           ○​ civil society watchdog and advocacy activities;
+           ○​ content production and fact-checking from independent media outlets;
+           ○​ increased citizen digital literacy; and
+           ○​ increased protections for reformers to address the legal, digital, mental health,
+                and physical security risks they face.
+    ●​ Integrating trust, safety, and information integrity considerations as part of analytical
+       activities that inform Mission strategic planning.
+    ●​ Use development diplomacy and USAID’s convening power to organize interagency and
+       multilateral efforts.
+    ●​ Engage with relevant local and international private sector technology companies to
+       improve communication and coordination on trust and safety issues, in line with U.S.
+       policy and best practices.
+    ●​ Support from DRG Bureau mechanisms and funds. These resources may be able to
+       provide support on a variety of trust and safety issues relevant to Mission priorities.
+
+===== page 3 [text layer] =====
+U.S. Government engagement with companies on issues of trust and safety, particularly social
+media content moderation, are politically sensitive in the United States, as demonstrated by the
+Murthy v. Missouri case currently pending with the U.S. Supreme Court. Accordingly, all USAID
+staff and implementing partners seeking to engage with the private sector about trust and safety
+must be sure that their interactions are not perceived as coercive or significantly encouraging in
+nature and do not aim to change specific existing internal policies of technology companies. For
+additional details and guidance, USAID staff should consult their Regional Legal Advisor or GC
+representative.

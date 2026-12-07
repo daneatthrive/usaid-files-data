@@ -1,0 +1,634 @@
+===== page 1 [text layer] =====
+IRC Programming Committee, Bi-Weekly mtg (2023-
+08-30 10:03 GMT-6) - Transcript
+Attendees
+Amy Malessa, Amy Southworth, Anton Schneider, Caroline Hubbard, Christopher Runyan, Courtney
+Radsch, Dilshika Jayamaha, Kayla Goodson, Kristoffer Svingen, Michael Jarvis, Michael Jarvis's
+Presentation, Susan Abbott, Ulvi Ismayil, yery menendez
+
+
+Transcript
+This editable transcript was computer generated and might contain errors. People can also change the
+text after it was created.
+
+Susan Abbott: Okay, welcome everyone to our
+
+Susan Abbott: weekly IRC Programming Committee Meeting. I'm recording today's session for people
+who couldn't be on, We still have a number of people who are out either on TDY or on vacation today.
+We're joined by Dr. Courtney Radsch, and by Michael Jarvis from the Transparency Accountability,
+initiative Courtney, I know you've recently joined full-time elsewhere. So maybe you could each say a few
+words just about yourselves and the perch that you're sitting at at the moment. But for those of you who
+have not met Courtney and Michael's, Organization, Transparency and Accountability initiative is based
+Open up Hub in Washington DC and Michael You may say a few words about it but just want to give a
+shout out to Michael because he's been a great partner to
+
+Susan Abbott: USAID and to our efforts on the information, resilience and integrity front and there are
+host and partners for our ilience learning, retreats and our upcoming retreat is on September 14th at open
+Gov hub. And if you haven't received an invitation, or if you'd like more information, just
+
+Susan Abbott: Send Chris and I an email, but I'm going to turn it over to Courtney and Michael because at
+one of our second information, resilience learning retreat Courtney and Michael presented, an infographic
+on information ecosystems that has been quite helpful to many implementing partners and others and at
+USAID and state in thinking about how we think about the information space and we've had a lot of
+requests to get the infographic and to share it more broadly within USAID. So, we wanted to dedicate this
+week's programming committee meeting to learning more about the work that Michael and Courtney
+have been doing and to share with you their research and thinking that Courtney has led on. So, over to
+you, Michael and Courtney.
+
+Michael Jarvis: Maybe I'll kick off and then pass to Courtney because she's gonna lead through the
+Description of the tool itself. So wonderful to me, all those who I've met. And as Susan mentioned, our
+leader collaborative of funders, seven US space. Foundations. So the likes of Ford Foundation Hewlett
+Foundation open society foundations, but also to affiliate government members, the UK's agency fcdo
+and actually most recently, USAID itself and our main contact point. There is through Shannon Green and
+the DRG Bureau as is now and our members have long-funded. Media work, amongst many other things.
+
+Michael Jarvis: But have been increasingly concerned about the rise of miss and disinformation and how
+that's impacting a range of their programming. But also recognizing that they're in a reactive mode,
+
+===== page 2 [text layer] =====
+they've been funding, a lot of fact, checking, for example, and things that are in response to the problem
+and perhaps not. Taking a step back and thinking about what is it that we actually want to see in the
+world and what is a more systems approach to get there? So that was the initial impulse To reach out to
+Courtney and see if she would help us think through what that system's Could look like mine has led to
+the tool and I'll let her talk to that and No need for me to repeat on that front. The only other elements are
+just reference are that
+
+Michael Jarvis: We are working on a interactive version of the tool. You'll see it's quite complex. So, in the
+next couple of months, there will be an online version that will be, clickable and you can dive deep on
+different elements and see the relationships more clearly between them. And we're also working on a
+mapping of funding. Against the different elements in the ecosystem, the Courtney will presents and
+that's being done together with the OECD. So include philanthropic funding but also OECD DAC,
+government funding and quite comprehensive sort of going thinking about support to ICT infrastructure
+all the way up to, very specific types of media or
+
+00:05:00
+Courtney Radsch: Okay, thanks so much. My name is Courtney Raj. I am now, the director of journal and
+the director of the Center for Journalism in Liberty at Open Markets Institute and I did this project. While I
+was a fellow at the Institute for Technology Law and Policy at UCLA drawing on my background as a
+scholar of media and technology, as well as my career in media and press freedom, and media
+development. And so, this tool that I developed was as Michael explain at the past of thinking about, what
+is it that we are trying to create and not just thinking about what we're trying to combat and so I'm going
+to attempt to share one of my screens to see if I can show some of the individual pieces instead of trying
+to overwhelm everyone, but essentially,
+
+Courtney Radsch: I can find it on my screen unfortunately but Michael I don't know if you have those
+slides and you want to show them otherwise I'll just show the individual slides. But basically the goal here
+is to look at this from an ecosystem perspective and so what I did is a pretty large literature review and
+this came, As I was finishing up a larger port for the State Department on understanding responding to
+global emerging news threats which involved research and interviews with hundreds of journalists around
+the world.
+
+Courtney Radsch: World and a survey and looking at basically kind of what the literature talks about in
+ecosystems. And so, this healthy information, ecosystem idea is looking beyond, kind of the binary logic
+of disinformation, or misinformation, which tends to focus too much on accuracy and ficticity facticity
+versus kind of the role that information communication play as cultural practices as ways that we think
+together that we construct meeting collectively, the way that the kind of infrastructure on which our
+communication system plays a role in the role that the media system, including fictional entertainment
+media user generated content etc, plays in this. And of course the broader, what we often call the
+enabling environment.
+
+Courtney Radsch: This broader context the public sector and the private sector in which these systems
+are embedded. And so this infographic shows gives us a sense of how to think about what a healthy
+communication ecosystem looks like in a healthy information, ecosystem and the various different
+components that are most important. Obviously you can drill down much more deeply. But what this
+draws on is the research that kind of shows like the most
+
+Courtney Radsch: Most important factors getting from kind of a er The further out from the center that
+you go to a greater level of detail further into the center that you go. And so I really would love to try to
+
+===== page 3 [text layer] =====
+show, Okay, can you guys all see that the healthy information? Ecosystem graphic, okay, so if you look at
+the center of this graphic, we are looking at kind of the core of an information ecosystem, which is these
+nonfiction media. So here, a specialty journalism, but it could also refer to documentaries. anything?
+That's really nonfiction because there is this idea that they're embedded in this broader media system,
+that includes generated content. But the idea in an ecosystem is that keystone species play a really
+fundamental role in ensuring to health of an information.
+
+Courtney Radsch: And if these keystone species are not surviving and thriving, it puts the entire
+ecosystem at risk. And so at the center of a healthy information, ecosystem are the news media and
+nonfiction media. And specifically, you'll see these keystone species this idea of investigative and
+watchdog reporting public service media writ large. Not just kind of the formal public service, but really
+media news that have a public service orientation, the national and then within this different elements
+that help us drill down into various aspects of healthy balanced resilient systems, which include
+
+00:10:00
+Courtney Radsch: The business organizational model the editorial choices, the professionalism and
+preparedness and resilience. And within, each of those, I've drilled down even a bit more again, because
+this is the core of the ecosystem, This includes within each of these individual aspects, this kind of
+overarching, you'll see on the triangle you'll see, transparency and diversity and pluralism. And so those
+kind of values, apply to every element within this system. That is part of what makes it healthy and
+resilient and survivable. So, this applies to having diversity and pluralism within the editorial choices. So
+this is languages independence, coverage beats etc. It applies to the business and organizational level.
+So whether we're talking about the economic model and ownership that
+
+Courtney Radsch: Platforms and that media exists on the proximity to the audiences. Similarly with
+preparedness and resilience here. We see safety and security adoptability training the digital ecos
+infrastructure, etc. So you can kind of drill down in greater detail at the center of the econ of the healthy
+information ecosystem. And if I can just pause for a moment, maybe I should explain the promise of a
+healthy information. Ecosystem, is that it is balanced. And whereas, individual organisms might all often
+die, these keystone species are part of what makes it healthy and ensures that it remains healthy. And so,
+thinking about these organisms, as the center of a networked environment allows us to see how these are
+all interrelated. And I'll note that
+
+Courtney Radsch: This is a rhizomatic approach to an ecosystem, so it focuses on kind of the larger
+networks that are enmeshing humans and non-humans alike and it's not putting the information
+consumer at the center of it. So of course there is definitely a role for the individual and for communities
+but unlike a lot of behavioral interventions and analyzes this is taking a rhizomatic environmental
+structural approach. So
+
+Courtney Radsch: That we can understand both how human and non-human elements interact and you'll
+see that again reflected in the center of the graphic. Now if you pull back within the media system, you'll
+see that it's kind of balanced on these gear looking things. So this represents the infrastructural level of
+the information ecosystem and this refers to things like the platforms and mediums that you use,
+broadcast radio print, social media internet etc, things like artificial intelligence and machine learning
+data, the business models that these technologies are built on.
+
+Courtney Radsch: Moderation is a really important factor. That affects the resilience of these keystone
+species. So you'll see that the media system is somewhat balanced on this. Because, if something gets
+really out of balance here, for example, content, moderation, we know has an overwhelming impact on
+
+===== page 4 [text layer] =====
+professional media around the world, especially in non English. And so we can use this to see how things
+are in balance and how things are interrelated.
+
+Courtney Radsch: So then, with the infrastructure level, there are key kind of connectivity requirements
+here. So you need access and connectivity. If you're not digitized in your media, you're gonna have some
+limited connectivity to this broader infrastructure. If you're not datifying for example, your media content,
+you're not digitizing it. It's going to have limited circulation within the ecosystem, but more broadly, the
+media system, and of course, the infrastructure level is embedded in the private sector. There's a role for
+civil society, so you'll see that those are kind of the two wings and then all of this being embedded in the
+public sector. obviously there are potentially in numerable, number of factors that affect the media
+system that affect the infrastructural level and the effect, the information ecosystem. But what I did again
+based on
+
+Courtney Radsch: Empirical research and a really extensive literature view in multiple languages and
+specifically trying to focus on literature. From not only from the global North is to identify some of the
+most important factors or aspects in the private sector in civil society and more broadly within the
+enabling environment, created through the public sector that affect
+
+00:15:00
+Courtney Radsch: The health resilience balance of the ecosystem. So you'll see, for example, in the civil
+society wing, that independent self-regulatory, professional body is associations unions, whether we're
+talking about, journalism tech, entertainment, media etc, are really important because they help watch
+dogs. They help bring what's in this media system out to a broader audience, they keep tabs on things.
+Monitoring groups are really important, Press freedom, monitoring digital rights Modern. For example,
+Similarly legal organizations. most of these media outlets need legal support of one way or another from
+basic incorporation issues if they come under threat for example, and of course academia. So these are
+all really important parts that interact with the media system to encourage resilience.
+
+Courtney Radsch: Health. Similarly, in the private sector, having market, research, and audience
+measurement is really critical for a healthy media system. You find in countries that do not have good
+audience measurement, you can't figure out if you're serving audience needs, there's a lack of ability to
+translate audience wants and needs into the media system. Similarly, the role of technology in ICT
+companies is really
+
+Courtney Radsch: Critical especially and this graphic works at multiple different levels, local regional
+global, you can see for example technology and ICT companies. In the Global North have an outsized
+impact on the health of information ecosystems everywhere in the world and even on, local media
+systems. Similarly legal organizations and the availability of vertising. the advertising sector has a huge
+impact on the economic models that are available to news media, for example. And then of course this is
+all embedded within a broader public sector and what we often call the enabling environment of which
+there are a few key factors. So one is the level of political interventionism. So how much intervention do
+you see in civil society in the private sector in the media system? do you?
+
+Courtney Radsch: A lot of politics entering in or is there some level of independence There the levels of
+press freedom and Internet freedom. The funding for public service media which has to do with the
+balance of the rest of the system and then of course the legal regulatory system broadly competition.
+Standards are really important because that affects the broader. Again relationship between the
+infrastructural level and Your system and privacy and data protection, because that allows, certain
+economic models to hold it affects safety and security etc. So, this
+
+===== page 5 [text layer] =====
+Courtney Radsch: This is a lot to see all at once, but I think that what this underscores is that you can
+look at how your programming or your funding is supporting different aspects of this system And then
+you can look at kind of these other aspects that are part of the system, but also separate. And so, this is,
+at the center, you see people in communities. So, as I mentioned, it's not that, they're not present in here,
+but this is kind of asking us to rethink how we analyze these systems. So a lot of the disinformation and
+misinformation interventions are focused on behavioral change understanding, how individuals consume
+information, etc and again that is somewhat important but a lot of that is constrained by the systems in
+which they're embedded are constrained by the infrastructural platform
+
+Courtney Radsch: Terms etc, that they have access to. So
+
+Courtney Radsch: Very important including their informational needs their beliefs, the level of civic and
+scientific literacy in particular as well as the role of median information. Literacy. Similarly norms in a
+given whatever your level of analysis is, whether you're talking about a local level a national level, the
+norms around transparency around trust, we talk a lot about trust in media but though trust is something
+that has a lot to do with, factors that are way beyond the information system that are important but not
+necessarily in control of, for example, the media system and then similarly, access to information. So,
+freedom of information, s procedural, efficiencies do officials engage with the press. All of these sort of
+things you'll see, the kind of look
+
+00:20:00
+Courtney Radsch: Sons this idea that they help create resiliency, the sun is an essential part of an
+ecosystem and they fuel the ecosystem. So, there's a lot to digest here, obviously, and I think that it would
+probably make sense to open it up, more for questions now and just to remember that. This is aimed at
+sparking. station and helping us to think about where
+
+Courtney Radsch: the balance of our attention and our resources are going because what this could do
+and, I think what we're aiming to do with the interactive version is to see all right, maybe we're giving a lot
+of money and attention to people and communities, but we're not looking at how that relates to the
+infrastructural level or how, the infrastructural level is interacting with these keystone species or how
+competition policy is helping to create an enabling environment. So if we can think about how all these
+are interrelated then maybe we can come up with a more comprehensive approach to supporting and
+information environment which we know that during times like crisis or election poms under great
+pressure. And so thinking about again, healthy information ecosystem, the role of anchor institutions as
+keystone species,
+
+Courtney Radsch: Really vitally important to ecological survival of the ecosystem without which these
+keystone species ecosystems are unhealthy and likely to threaten their survival because these keystone
+species sculpt the environment and create a habitable environment. But you can't only focus on keystone
+species because again, if you don't have the sun, if you don't have the water, Or if you don't have the soil
+in which they're embedded, then again you're not going to actually be able to cultivate these species. And
+so I think that we can maybe delve into some greater detail going to discussion but I want to Leave it
+there for now. So thanks.
+
+Susan Abbott: Any questions or comments reactions from our IRC group?
+
+Courtney Radsch: Michael, do you want to take that one?
+
+Michael Jarvis: Yeah, I think.
+
+===== page 6 [text layer] =====
+Michael Jarvis: I think it's beyond pe. Currently Although it would be a really helpful element to be able to
+add, I think, there are other evidence reviews and not least those commissioned by, Matt Baker and his
+team at USAID. But there are other elements that have been trying to look at the efficacy of specific types
+of interventions. And I think here we were more trying to change the nature of the conversation, a little bit
+and encourage people to look at how different type types of interventions and entry points into relates
+and how you need to think about them. Not as one-offs, but as part of a system, In context. So
+
+00:25:00
+Michael Jarvis: I think we're a bit easier to tell how much of a lift. It will be to add that layer. Once we've
+completed the funder mapping because the ding mapping talks about. these are funded projects that
+have particular interventions built into them, so it might actually be a logical extension to then add.
+
+Michael Jarvis: that piece to the map and it will probably depend. I think if there's demand for that and if
+it makes sense to do it through this or as I say, if it's better done through other,
+
+Michael Jarvis: evidence review type of approaches, but yeah, I can see it's certainly see the appealing
+why you're asking it and Courtney. I don't know if you've seen anything equivalent to that where people
+have Tried look across.
+
+Courtney Radsch: So I am a member of the panel on the information environment, which is kind of like
+the IPCC for Information systems and trying to really understand What does the scientific literature show
+about this? And so, there have been three major literature reviews about the efficacy of interventions, and
+those have informed, this analysis. So one is the IP I ease. Another is the one the group from University of
+Maryland, that Susan brought to one of the things that you guys organized a couple months ago, I saw
+draft of their
+
+Courtney Radsch: Paper, that they'll be publishing in an academic journal, looking at evidence and how
+applicable that actually is to especially global South, how much evidence is North versus global south-
+based, not to give away the ending, but guess what? It's almost all done in the global North, which are
+very little evidence about Global South and then there's one done by Claire Wardle. So there are efforts to
+look at the efficacy of interventions, but I would suggest that a defining efficacy. It's not the same across,
+all of these studies. So that's hard to email and I think that none of them are really looking at the efficacy
+of the They look at the efficacy of a specific type of intervention. So we did this behavioral thing with
+people online and did that change their behaviors for a short level of time. yes or no great but things like
+
+Courtney Radsch: improving the digital safety and security of journalists, it's hard to say that does lead?
+We know we know that but there's not a study that demonstrates that is based on, the kind of wider
+analysis and experience, I think many of you probably know I spent several years at the committee to
+protect journalists. So a lot of this is also informed by, again let's kind of like
+
+Courtney Radsch: Qualitative Experience in the Sector and We Know, Again there are lots of studies
+about specific things that are done on social media like labels on disinformation or labels on state-owned
+media, so little things that have been tested that may or may not be efficacious. So I think you could add
+that in, but what this does is it does draw on the literature and the empirical evidence about what matters
+for resiliency and health in media systems and then within information environments, more broadly and
+really again like bringing in a lot around the infrastructure level and what we know,
+
+Courtney Radsch: Is affecting other parts of the information system, so I'm not sure that really answers
+your question. But I think that the question is somewhat challenging because I don't think that anyone has
+
+===== page 7 [text layer] =====
+really done an analysis to assess the efficacy of multiple interventions to see about their impact on the
+information ecosystem. It's only about into very small levels of intervention. So to some extent I think
+there's a lack of empirical evidence about A standalone. But when you gather it all, this is what you get.
+
+Amy Malessa: Great, So that's really helpful. And I'll do around for the links to those little tour reviews.
+And follow up with you Susan. I would love to kind of take a look at them in a little bit more depth and
+appreciate your comments on the limitations and appreciate any thoughts today, that you have and kind
+of areas in terms of this infographic that you feel like are particularly underfunded recognizing the value
+and taking a more holistic approach to looking at the holy ecosystem.
+
+00:30:00
+Courtney Radsch: Yeah, I mean I will say if I look at now, I'm trying to zoom in, if I look because again
+because I was doing this in conjunction with the urgent, coming out of all of these really in-depth
+interviews primarily with journalists working in environments, where there was pressure building, who had
+gone through crisis or working in exile. really tough situations and specifically trying to assess their
+needs. This comes out like there is, for example, I would say a lack of support for the link between civil
+society and the media system. So, we don't see for example, in a lot of countries their support for
+individual media outlets, but not also for digital rights organizations.
+
+Courtney Radsch: Who need to help advocate for better content, moderation in those countries and
+languages, or for monitoring groups and academia to do the research. So it's kind of like that
+triangulation. I think that I I see in a lot of countries that there is a real lack of focus on Standards and we
+talk a lot about the legal regulatory system but I found that especially as you see a lot of the reactions
+around the world are coming from the competition authorities in terms of trying to rethink the imbalance
+in the playing field between large technology platforms and news media. there's just not a very little
+support for The very little support especially in the Global South for any sort of
+
+Courtney Radsch: Capacity, building understanding to work on competition issues or for example to
+work on legal regulatory systems with respect to the technology media relationships. So almost every
+journalist or news media leader that I spoke with for the urgent report. express that there was just a lack
+of capacity there in the fuses in the few countries, for example.
+
+Courtney Radsch: Where you do see some progress being made. So Indonesia, it is because there's
+really strong independent self-regulatory, professional bodies about the Press Council, you've got
+Anyways, you got a lot of civil society. You've got digital rights groups, You've got a strong, diverse media.
+So you have more of those factors. And so I think that's maybe one way to look at it. But I can, send out
+some links, I can give them to Susan to send out but you might want to read a few of these things
+together so I can send out the Ipie literature reviews, Susan already has the other one, and the urgent
+report, which might all be helpful for thinking about where the funding is and isn't going.
+
+Susan Abbott: Caroline. You have your hand up. And I have a question too, but Caroline you go first.
+
+Caroline Hubbard: And thank you Courtney for this presentation. I was wondering if you could speak
+some to the gender dimensions of this seek of the ecosystem and maybe if there are what's coming on
+the research, in terms of Making it healthier or the challenges related to gender norms?
+
+Courtney Radsch: Yeah, so I think that you can see gender show up in norms as you mentioned. Norm's
+culture and trust, that's gonna show up there. You see it in safety and security. I mean, diversity and
+pluralism, by definition incorporates, the gender dimension, I mentioned safety and security because
+
+===== page 8 [text layer] =====
+that's an area where, if you're trying to build resilience and preparedness, part of that is safety and
+security, there is a gender element to that. One of the things that came out, in this research is if we're not
+thinking about the gender dimensions of safety and security, you could end up not funding, media
+because it's more costly to have women reporters because they need to take different forms of public
+transportation, or they need additional security training or that sort of thing. Similarly, in the business or
+an organization aspect if you think about diversity,
+
+Courtney Radsch: Pluralism When it comes to ownership and independence inherently, there's a gender
+dimension. So I think you can see gender comes out in a lot of ways and part of that is because these
+Kind of underlying overarching values of diversity and pluralism. Inherently has to incorporate, diversity
+and gender pluralism. Does that make sense?
+
+00:35:00
+Caroline Hubbard: Thank And if there's any literature you can share on that, I'd love to see it as well.
+
+Courtney Radsch: Yeah, and the urgent report includes some specific discussions of gender in that
+sense. So that might be a helpful resource also.
+
+Courtney Radsch: and I would just also add for example, so you could look at this and be like okay one of
+the things we know happens a lot are these state-sponsored information operations so if you want to
+have a healthy information ecosystem that can be resilient to those state-sponsored information
+operations, What does that look like part of? It might be levels of trust. Another is that this strength of the
+media system, their professionalism part of it is that infrastructural level that will impact, how much
+amplification in the social media aspects of those disinformation campaigns? and I think it's really
+interesting. I don't know if you guys saw the reports over the past two days about recent Russian and
+Chinese State sponsored information operations, but it looks like so that there was a DSA review of the
+Russian information operations, which reach a lot more people in Europe.
+
+Courtney Radsch: Whereas the Chinese ones reached very few people and so that you could look at
+them like, Okay, what are some of the reasons why? And if we want to go if we think about reach, etc,
+That's like the infrastructure level, That's thinking about what role did the tech platforms play. But then
+you'd want to look at those and think about, okay, what role did the media play, How strong are the norms
+and the culture around transparency and trust, what role people in communities did their beliefs and their
+information needs play in that. And so you could look at that and be like, okay, This is how we want to
+conduct an analysis of the actual impact of these information operations that we knew took place on the
+infrastructural level. may not have a result in
+
+Courtney Radsch: making keystone species less healthy or in undermining trust norms or, the beliefs
+that people have about whatever the issues in those information campaigns were addressing
+
+Susan Abbott: My question Courtney and Michael is a little bit about the work that you're doing to map
+and look at donor funding. In this space, can you talk a little bit more about what you're doing with OECD
+in this regard? And how Donor agencies would use this infographic map their funding and how it relates
+to Information integrity or information resilience on the one hand, and MDM or disinformation stuff on the
+other. And with your work with OECD, is it with the newly launched Miss Disc Info Hub or is it with A
+different part of OECD.
+
+Michael Jarvis: Great, I can. Respond on that, Susan. So
+
+===== page 9 [text layer] =====
+Michael Jarvis: it's what partnering with is actually different part of the OECD. It's under their group in this
+called governor, which is really the
+
+Michael Jarvis: good governance leads of most of the OECD donor agencies but it's traditionally been
+where the media support has come from and so they've had A long-standing interest in healthy media,
+and they've been broadening that out to think about information systems. And they're working closely
+with this new hub and the findings for this funding review, I hope will be shown at the OECD Conference
+on Missing, Disinformation in November. But Essentially, their review has two parts to it. They're looking
+at
+
+Michael Jarvis: trying to, Aggregate funding against different layers of the system and it's hard to do a
+perfect match. Of course, when you're looking at funding codes and how funding is tagged in databases,
+but we will roughly be able to get a sense of official donor assistance. Going to the infrastructure level. To
+that media system in the middle to the civil Saudi elements, the public sector elements and the sons to
+give them a better name at the top there which would include some of the media literacy work etc. and
+then, They have a second element which is looking which gets a big more back to Amy's. First question,
+Where they're reviewing. Some of the details of those projects.
+
+00:40:00
+Michael Jarvis: Talking to some of the major funders one-on-one and asking for any evaluations and
+other literature they've done that would suggest, not just volumes, but also efficacy of some of the
+funding going to those different layers. On our side, we're complimenting that with A review of.
+Philanthropic funding. Bucketed again, around these sort of major blocks, the infrastructure level, the
+media system, the norms piece of the top and subsiding public sector. and that's The codes. Don't match
+perfectly in philanthropic databases with ODA databases but We're going to be able to make it work there
+close enough that we'll be able to have some assurance that we're comparing apples to apples. And then
+
+Michael Jarvis: Together, we look at where the bigger gaps emerging and how do those relate to some of
+our Instincts about where those gaps are. Including the Courtney already referenced So that's sort of the
+
+Michael Jarvis: Projects in the timeline would be. To have something hopefully at least in draft form
+across all of that in October. And again I hope It can be already for the November conference, but I think
+that second element of the OECD review, whether they are getting to some of the evaluative pieces, could
+be really useful as long as alongside the quantity of assessment volumes of funding and that would be
+broken down by geography as well. So that you can look at what's going to subs are in Africa versus
+what's going to Latin America etc. And we have to take out a lot for the philanthropic family that's going
+within the US which tends to dominate the philanthropic funding in this space and make sure it's
+international grant making that we're looking at.
+
+Michael Jarvis: Jerry Menendez, is on the call who's also coordinating that and Jerry. I don't know if
+there's anything you wanted to add Just on that process. And then perhaps, Courtney had on any sort of
+what she sees as the needs in that regard.
+
+yery menendez: Not Michael. I think you covered up pretty well. Thank you.
+
+Courtney Radsch: Yeah, I would just add to that. I think it's valuable to look at the efficacy of individual
+programs and interventions. As part of the analysis. But what I would also do because the premise and
+this is again deeply rooted in the literature on ecosystems is that healthy is defined essentially balanced
+and resilient system and information creation, exchange flow utilization and the capacity to absorb
+
+===== page 10 [text layer] =====
+change to adapt and transform. While maintaining the health of keystone species. I would be also looking
+at
+
+Courtney Radsch: Yes, the amount of money but also just where the attention is going. Because I would
+imagine that you would see a huge amount of going to that top sun. you see a smaller amount going to
+the nonfiction media journalism, to some aspects of that, but not other aspects of it. And so, what you
+might end up seeing is, if you could kind of, even just visualize where the attention is going, I'm sure you
+will see, gaping holes. Right? and I think what's useful about this tool is
+
+Courtney Radsch: It's not location dependent. This is an ideal type. I would say. So this could be used at
+again like a local level, or national level or a global level. But the good thing about the infrastructural level,
+is It enables us to talk about these information ecosystems recognizing that they are both local and
+global. I mean there are just very few
+
+Courtney Radsch: I mean, I would say they're probably almost virtually no information ecosystems that
+don't have some element of globe, that global connectivity. And so I think that's really what's been
+missing from a lot of programming. And interventions is understanding, if you've got a mobile phone,
+you've probably got whatsapp, that's gonna be affecting your information ecosystem, Facebook is the
+Internet for a lot of people and a lot of places, So I would love to see a visual that shows where the
+attention is going. So that you could see my gosh, we're doing so little to work on the legal enabling
+environment or, probably we're doing more on that. We're doing very little to work on competition
+standards.
+
+00:45:00
+Courtney Radsch: To work on the advertising sector, And so you could see if we're thinking about health
+and resiliency, we need to have an advertising sector. we're never going to have media sustainability, for
+example, if we don't have advertising and that's going to affect the system. So I mean, that's another way.
+I think that you could use this tool
+
+Susan Abbott: Chris Runyan. Are you still on the call? I think you are.
+
+Susan Abbott: I can't tell.
+
+Christopher Runyan: Very shaky connection from Kumasi Ghana. And I've,…
+
+Susan Abbott:
+
+Christopher Runyan: I was late joining and I've had some spotty audio, but this is really fascinating the
+parts that I've been able to catch. Thanks.
+
+Susan Abbott: I just wanted to maybe offline or in another way. Chris, we can connect you with Michael
+and Courtney because they're working with OECD DAC but govnet and it seems that as all always has
+happened. There's always the big agencies working on different pieces of the same problem. And
+coordination seems like it would be really helpful and there's some kind of complementary lines of efforts
+that I think it would be interesting for us to try to draw connections and make those connections and see
+how they might be helpful to each other.
+
+Susan Abbott: All right. Any That's very good.
+
+===== page 11 [text layer] =====
+Christopher Runyan: I sorry Susan, there's a lag there. Yes, I agree. And in fact, that's exactly what I was
+sharply listening to. I had a burp In the connection. When you ask the question about the connection to
+the OECD mystis hub. I think I heard the answer was, It's not a direct project of theirs Because, of course,
+we haven't heard about this explicitly quite that way. But it's coming through the media part of the
+functional areas that we see looks at. And I did hear the point about this boiling up in October for also
+possible, presentation at the November, which is very exciting and I agree Susan. It sounds like there are
+several areas here on not only the donor coordination side, but more broadly on the partner side and
+complementarity that I think are really intriguing. So I look forward to following up with you on some of
+those bits as well. So, thanks cheers.
+
+Susan Abbott: Thank you for joining us from Ghana. That's really kind of I have one last question, Michael
+and Courtney that will be helpful for our IRC group and just thinking about information ecosystems
+Generally. I think we're starting to get to a place where we're having interesting and discussions and
+debates about is there a discrete line of effort or set of programming for information resilience and
+integrity or supporting information, healthy information ecosystems, that's its own set of work and it's its
+own discipline. That either is distinct from overlaps with other lines of work.
+
+Susan Abbott: So USAID has recently, we've been looking at where funding goes and much of the work is
+coming through. Dear democracy, and governance, programs, largely channeled through independent
+media support or elections related programming. Are you finding as you're doing this mapping or thinking
+about this? Courtney, like you mentioned the legal and regulatory and the tech facing work Are you both
+Michael and Courtney starting to think about?
+
+Susan Abbott: Information integrity and resilience is being an emergent new field of practice to itself. Or
+do you see it as being cross-cutting and kind of overlaying already existing lines of effort?
+
+Courtney Radsch: I mean Michael, why do you talk about what you are seeing and I can talk about what I
+think it should be maybe.
+
+Michael Jarvis: Yeah, I think. what we're currently seeing is,
+
+00:50:00
+Michael Jarvis: An initial strong need just to get to what Chris was talking about which is people being
+aware of what others are already doing. And how their programming might interrelate including potential
+negatives and unintended consequences of different interventions on each other.
+
+Michael Jarvis: This information ecosystem frame is one way to get people to. Have those
+conversations? I think information resilience is where we just as equally good shorthand.
+
+Michael Jarvis: We're seeing it on the private foundation side as well as the government owners this
+siloisation that's in place across different program areas into you because it also intellects into sexual
+programming, like health and climates. Where Pathways are so important to good results. So,
+
+Michael Jarvis: There are transaction costs to getting people to coordinate. We hope tools like this one,
+just give a conversation starter for those connections to start to be made more effectively. And I don't
+think yet there's a clear sense of what. Is the additional layer of programming that. Beyond bring that I
+think these too early amongst our members at least for them to have a clear sense of What could be
+potentially a top-up layer of information. Resilience. Programming that helps make all the other slow
+better.
+
+===== page 12 [text layer] =====
+Michael Jarvis: That clarity isn't quite there yet and I suspect Courtney from some of the field
+conversations, you're much more in the weeds of you see some of those needs emerge before the donors
+do themselves. And that's having a channel to hear that direct from the partners, not just like doing it to
+donor, is going to be important. So maybe that's a transition to you.
+
+Courtney Radsch: Yeah, I think that I mean information resilience I would say is a little bit different from
+healthy information environment because resilience, I think assumes that you already have something to
+make resilient
+
+Courtney Radsch: I mean, I'm also words person so that's why I like healthy better because we can more
+easily identify what is healthy and what you need to add or put against potentially subtract but mainly to
+add and support in order to get to health versus resilient which seems like you need some sort of basis.
+Already that said, I mean, access information. Which also I think you can entitled provision to information,
+I mean, one of the big things I've seen in the field so I remember being in Libya, for example, you can do
+all the work you want with the media, but if you don't have the public sector, providing access to
+information, providing proactively information, and in this era Datified and digitized information.
+
+Courtney Radsch: You're gonna have a lot of challenges there, and I think we rarely see, for example, the
+kind of good governance programming and political party programming, and, the ndi IRI type stuff, being
+really at all connected with this idea of a healthy information ecosystem, but the provision of information
+in ways that work, I'm not saying just digital, in highly oral societies. You might need radio with etc, but the
+digital is going to be really important because you have a lot of digitized disinformation activity. So, that's
+something where I don't know so much that it's coordination because I think I have an allergy sometimes
+to the idea of coordination because I just saw in the press freedom world like we created so many
+coordination mechanisms. That it wasn't even clear. What we're coordinating or why or how that
+
+Courtney Radsch: Ended up being more impactful, but I think it is about seeing the interrelation and
+maybe it's more about being intentional. In how these things interact or for example when I did a media
+assessment in Mozambique there is no equipment in the one the one journalism university, they're so
+academia. there's no feeder into the media system. So how are you going?
+
+Courtney Radsch: To, create a healthy journalism. How are you going to support those keystone
+species? So, I think, for me, it's like looking at it that way less, and maybe you call it coordination, but
+maybe you call it being more explicit in how these different components, which might be done by very
+different parts of the assist mechan assistance, mechanism or donors, or even by different donors. Could
+all be creating this vision and then to envision that and also I think to think about how you assess or
+measure impact, because I think one of the problems is some of these things are going to kind of create
+the good soil that you need to grow these things out of. But it might take years, And it might not be clear
+that. this thing we did over here didn't work, but it's actually because we didn't do
+
+00:55:00
+Courtney Radsch: All these other things over here that we needed. So for me, that's where I see a lot of
+The utility of this coming in, obviously it's gonna be really, really hard I think for donor agencies and
+philanthropies to do that, especially I mean again since I'm, here as an independent expert, I think there is
+this big desire to glom onto the latest shiny thing. I'm sure everyone remembers when everyone's into
+digital security because that's The thing or network building or, now we're into disinformation and
+
+Courtney Radsch: To some extent. I think I put in a link to my article. I did about this graphic for the
+Center for Democracy and Technology, but I do think that the disinformation field has kind of become too
+
+===== page 13 [text layer] =====
+big to fail and so it is about reclaiming some of that space for this idea of cultivating healthy ecosystems
+and getting away from there. They're just as this dominant narrative that this is an information problem
+and if we just provide better information, things will be better. And I think that's really important to get
+away from. And one of the things I highlight in the analysis, here is
+
+Courtney Radsch: Information. Communication is not just about being able to make better decisions.
+There is a ritual component to things. There is the cultural component. I mean, Susan, you're also media,
+scholar. But if we think about the role that information communication plays it's much broader than just
+informational. So even though this is called a healthy information ecosystem, it's broader than just pure
+Recognizing information, plays all these different types of roles in our communities. And I think we need
+to help donors and program people understand that and think about how these different components
+interact. And essentially, the enabling Environment. We talk about it a lot but we don't get into specifics
+and I don't think we do the analysis to really figure out how to create the enabling environment.
+Meaningfully.
+
+Susan Abbott: On that note and a wonderful note to end on because we want to do an information
+resilience learning retreat on the enabling environment sometime next year. Courtney show. Maybe we
+can touch base with you on that. And thank you for sharing this infographic and your research with us
+Michael and Courtney. I hope we can keep using it and talking about it and we will be sharing this
+information in your contacts with the colleagues from USA. If that's okay. And I think we are at time so
+we'll end now. But thank you so much and we will stay in touch.
+
+Courtney Radsch: Thanks. Bye.
+
+Susan Abbott: Free.
+
+Meeting ended after 00:58:48 👋

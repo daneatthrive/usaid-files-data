@@ -1,0 +1,136 @@
+===== page 1 [spreadsheet sheet] =====
+## xl/worksheets/sheet1.xml
+Company/Product	Conduct Non-public outreach to CSOs, HRDs, or other users at risk?		Mechanism(s) in place for receiving updates on a global/regional/ or country-level operating environment from civil society		Mechanism(s) in place for receiving reports from civil society about threats/attacks USING the company’s platforms to target HRDs.		Mechanism(s) in place for collaborating with civil society on responding to attacks AGAINST/ON the platform which target HRDs.		established appeals process for appealing account or content restrictions/takedowns?		Primary POC(s) for civil society (division of company/org) 	Which teams handle broader issues surrounding HRD protection?	Which teams receive and handle reports about misuse of platforms/products to target defenders/civil society?
+Formal mechanism(s)	Informal mechanism(s)	Formal mechanism(s)	Informal mechanism(s)	Formal mechanism(s)	Informal mechanism(s)	Formal mechanism(s)	Informal mechanism(s)	Formal mechanism(s)	Informal mechanism(s)			
+YouTube			Google is a member of the Global Network Initiative (GNI)								Josh Blumenfeld?	youtube: trust and safety team?	
+Facebook	according to July 2022 Meta Human Rights Report, Meta is "partnering with human rights organizations on training and outreach" (https://about.fb.com/wp-content/uploads/2022/07/Meta_Human-Rights-Report-July-2022.pdf)		Member of the Global Network Initiative (GNI)						start with Help Center; once one has exhausted Meta's appeals process, can escalate appeal to the Oversight Board, an independent body https://transparency.fb.com/oversight/appealing-to-oversight-board/              https://about.fb.com/news/tag/oversight-board/		Alex Walden?	Risk & Response Division (within Global Operations team)
+
+Content policy team Human Rights Policy Team	
+													
+WhatsApp	Yes, related to specific incidents targeting civil society. 												
+Twitter													
+TikTok											Trust & Safety Team/Outreach and Partnerships	Trust & Safety Team	
+Signal													
+Jitsi Meet													
+Telegram													
+Wire													
+Wickr													
+Yahoo			Member of the Global Network Initiative (GNI)										
+Zoom													
+Dropbox													
+Microsoft (Hotmail, Teams, Slack, Skype, etc.)			Member of the Global Network Initiative (GNI)									Microsoft Technology & Human Rights Center	Microsoft Technology & Human Rights Center
+LinkedIn													
+Grindr													
+Match													
+Tinder													
+Apple													
+Reddit													
+Tunnelbear													
+CloudFlare	In the early stages of Galileo, yes. Can't tell if this is ongoing.		No		Yes								
+Hover									most complaints directed through online complaint forms, but they explain that they are "unable to help with complaints regarding content"			generally, complaints go to the parent company Tucows	
+Digital Ocean
+
+===== page 2 [spreadsheet sheet] =====
+## xl/worksheets/sheet2.xml
+
+===== page 3 [spreadsheet sheet] =====
+## xl/worksheets/sheet3.xml
+Company	Initiative Name	Service (if applicable)	Program Type	Dates	Status	Access	Public	Regional/local vs. global effort	in response to specific event?	Public? (link)	Actively Promoted?	Updated Regularly?	Initiative Notes
+Google	Advanced Protection Program	Gmail	Attacks ON Platform (Enhanced Protection), Attacks USING Platform (Enhanced Protection)	44012	Active	Open	Promoted	Semi-Global ( https://www.facebook.com/business/help/620369758565492?id=1843027572514562)		https://landing.google.com/advancedprotection/	Yes		
+Facebook	Facebook Protect									https://www.facebook.com/help/1052552578831700			
+Facebook	Facebook Bangladesh project							local (Bangladesh)		https://about.fb.com/news/2020/12/taking-action-against-hackers-in-bangladesh-and-vietnam/			
+Facebook	Facebook Vietnam project							local (Vietnam)		https://about.fb.com/news/2020/12/taking-action-against-hackers-in-bangladesh-and-vietnam/			
+Facebook	Human Rights Defender Fund and Journalist Safety Initiative for Asia Pacific			Launched publicly November 2021				regional (Asia Pacific)		https://www.facebook.com/formedia/blog/meta-announces-human-rights-defender-fund-and-journalist-safety-initiative-for-asia-pacific			fund distributed through Civil Rights Defenders and International Center for Jounalists
+Facebook	Facebook Journalist Registration		Attacks ON Platform (Enhanced Protection), Attacks USING Platform (Enhanced Protection)	Launched publicly June 2020; ongoing				"More than 35 countries around the world"	Not clear	https://www.facebook.com/formedia/blog/journalist-registration-facebook		Most recent update August 2, 2022	
+Facebook	Trusted Partner Program		Content Moderation (Policy Feedback, Enforcement)		Active		Semi-Public	Global		https://transparency.fb.com/policies/improving/bringing-local-context			"Trusted Partners" program: "over 400 non-governmental organizations, humanitarian agencies, human rights defenders, and researchers from 113 countries around the globe" (list of organizations is non-public).
+Facebook	mobile upskilling program for Bangladeshi journalists		Guidance/Training							https://www.facebook.com/journalismproject/facebook-partners-with-cir-and-ccab			
+WhatsApp	Project to decrease spread of fake news in India							India	In response to killings of people in response to fake news spreading over WhatsApp				
+WhatsApp	partnership with Citizen Lab		worked with NGO Citizen Lab to analyze the victims of Pegasus attacks via Whatsapp						In response to Pegasus attacks				
+Twitter													
+TikTok	cannot find information on any specific initiatives												
+Signal	no specific initiatives that I can find  outside of its hallmark features of end-to-end encryption and not storing user data												
+Jitsi Meet													
+Telegram													
+Wire													
+Wickr													
+Yahoo													
+Zoom													
+Dropbox													
+Microsoft	Collaboration with Civil Rights Defenders		General DigiSec (Guidance/Training)	Announced in June 2022		1-1 Partnership			no	https://crd.org/2022/06/08/new-collaboration-with-microsoft-to-strengthen-human-rights-defenders-digital-security/		Just announced in June 2022/launching autumn 2022	mostly seems to consist of outeach and training to human rights defenders rather than internal Microsoft work
+Microsoft	Microsoft AccountGuard (for human rights organizers and for journalists)		Attacks ON Platform (Enhanced Protection)	launched in April 2020; ongoing		Open		As of March 2021: 31 countries	no	https://www.microsoftaccountguard.com/humanrights/			
+LinkedIn	Unnamed		Social Engineering (Enforcement)		Active	Open	Private	Global	no		No		Backchannel based initiative where a specific individual is contacted at the companies for review of accounts impersonating and/or targeting civil society (which is against Linkedin Rules). No special privlages provided to civil society. Must identify rule being violated. Company leadership may not actively know about this initiative so TuohyS will reach out to individual directly to request involvement in process.  
+Grindr			Attacks USING Platform (Product Design)		Active	1-1 Partnership	Promoted	Regional (MENA)	no	https://www.article19.org/resources/article-19-partners-grindr-improve-protection-lgbt-users/	Yes		
+													
+Apple	Lockdown Mode for iPhone			Announced in July 2022 and released with iOS 16 in September 2022	Active			global	Feature was announced after news reports on the iPhones of journalists, human rights activists, and others being attacked by Pegasus spyware	https://www.apple.com/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/	Apple news stories and other outlet news stories about the feature	Just released in July 2022	helps protect those at high risk of cybersecurity attacks such as state-sponsored mercenary spyware, aimed at human rights defenders, journalists, etc. Limits iPhone capabilities to protect users from attacks
+Reddit	Bug Bounty Program		Attack USING platform	Started in approximately 2018; opened to public participation in 2021	Active			global		https://www.reddit.com/r/redditsecurity/comments/mqse9a/announcing_reddits_public_bug_bounty_program/
+
+https://www.redditinc.com/policies/bug-bounty-program			Initial program partnering with HackerOne; now open to public participation
+Tunnelbear	Free VPN accounts for activists			Announced in July 2020		Closed							Originally partnered with four NGOs to distribute the accounts: Access Now, Frontline Defenders, Internews, and one undisclosed participant. Digital APEX has a connection with them to connect beneficiaries with VPN services
+CloudFlare	Project Galileo			2014-present				Global	No	https://www.cloudflare.com/galileo/	Yes	Yes, active.	Cloudflare Civil Society partners with respected free speech, public interest, and civil society organizations to identify at-risk websites eligible for participation in Project Galileo. By relying on these informed decision-makers, Cloudflare ensures the program benefits from civil society expertise and is not influenced by their biases. (Nor do they have to take accountability for inclusion/exclusion as they do not conduct this review.)
+
+Once a partner approves an applicant, Cloudflare extends its security benefits to ensure the organization stays online, protecting their voice from being silenced.												
+Hover	GDPR coverage to all users regardless of location			May 2018-present	Active	Open	Public	Global	In response to new EU GDPR regulations	Interpreting general data protection regulation principles (GDPR) – Hover Help Center			
+Digital Ocean	can't find anything about specific initiatives												
+Mozilla Foundation	Mozilla Technology Fund	Grants fund	Active	Open	Public	Global	https://foundation.mozilla.org/en/what-we-fund/awards/mozilla-technology-fund-mtf/	
+Mozilla Foundation	Rally	Public data tool	Active	Open	Public	Global	https://rally.mozilla.org/	
+Mozilla Foundation	Data Futures Lab	Innovation center	Active	Open	Public	Global	https://foundation.mozilla.org/en/data-futures-lab/	
+Mozilla Foundation	Open Source Audit Tooling	Public AI tool	Active	Open	Public	Global	https://foundation.mozilla.org/en/what-we-fund/fellowships/oat/	
+Cyberpeace Institute	Cyberpeace Builders	Technical Assistance	Cybersecurity solutions	-Present	Active	Open	Public	Global	https://cyberpeaceinstitute.org/cyberpeace-builders/	
+Mozilla Foundation	DNS over HTTPs technology	Encryption	Unknown	Open		Regional (as far as I can tell)	https://blog.mozilla.org/netpolicy/2021/06/10/working-in-the-open-enhancing-privacy-and-security-in-the-dns/		https://support.mozilla.org/en-US/kb/firefox-dns-over-https
+
+===== page 4 [spreadsheet sheet] =====
+## xl/worksheets/sheet4.xml
+								
+	Program Types				Program Public Nature			
+	Title	Type	Definition		Title	Definition		
+	Content Moderation	Topic	Inform content moderation efforts.		Promoted	Program information and how to participate is easily found and actively promoted by the company.		
+	Policy Feedback	Mechanism	Provide feedback on company policies.		Public	Program information and how to participate is easily found but NOT actively promoted.		
+	Enforcement	Mechanism	Identify and report on violations to existing company policies.		Semi-Public	Program is not conceiled. But, it not actively promoted or easy to find information about or to know if/how a group can participate. 		
+	Incident Response	Mechanism			Private	Information about program is not shared publicly. Participants may be asked to sign an NDA. Participation may be invite only.		
+	Guidance/Training	Mechanism	Support development of customized guidance/training for targeted HRD		Private (Sensitive)	Company actively tries to limit information about the program from being shared publicly. Participants may be asked to sign an NDA. Participation is invite only.		
+	Attacks ON Platform	Topic	Targeted attacks which compromise specific accounts (via account takeover, unauthorized access, coerced access, etc.) or the platform/service/application/device(s) itself (possibly due to known or unknown vulnerabilities) in service of repressive digital surveilance, censorship or further attacks against HRDs. (This includes working with civil society when vulnerabilities are identfieid which are being actively used against HRDs.)					
+	Attacks USING Platform	Topic	Non-Content based attacks using the platform. (i.e. Mass reporting of content, sending malicious files/links to the victim using the platform, using geolocation to track down targets in physical spaces.)		Access Types			
+	Social Engineering	Topic	Content based attacks on a platform which are in service of further attacks against HRDs. (i.e. impersonation, fraudulent identities,		Title	Definition		
+	Abuse	Topic	An attacker behaves in a hostile or offensive manner towards affected individual(s). (includes threats, intimidation, abusive behavior, bullying, exposure of sensitive/abusive information or content, etc.)		1-1 Partnership	One on One partnership between company and a single civil society organization		
+	General DigiSec	Topic	Digital Security information/knowledge which is not specifically related to protecting oneself using a specific companies platform.		Closed	Access is restricted to an group which has already been determined and is not accepting more members.		
+	Enhanced Protection	Mechanism	Additional protections/monitoring/services by a company for participating civil society organizations.		Open	New membership is open for more civil society to join. 		
+	Product Design	Mechanism	Provide feedback on design of companies products.					
+	Human Rights by Design	Topic	BSR Definition: A “human rights by design” approach would depend on the capability of three professional communities—business and human rights teams, research and design teams, and sales and marketing teams—to fully integrate human rights considerations into the development of products, services, and technologies.
+
+===== page 5 [spreadsheet sheet] =====
+## xl/worksheets/sheet5.xml
+Name	Parent company
+Alphabet	
+Google	Alphabet
+YouTube	Alphabet
+Meta	
+Facebook	Meta
+Instagram	Meta
+WhatsApp	Meta
+Twitter	
+TikTok	
+Signal	
+Jitsi Meet	
+Telegram	
+Wire	
+Wickr	
+Yahoo	
+Zoom	
+Dropbox	
+Microsoft	
+Hotmail	Microsoft
+Skype	Microsoft
+Salesforce 	
+Slack	Salesforce 
+LinkedIn	
+Grindr	
+Match	
+Tinder	
+Apple	
+Reddit	
+Tunnelbear	
+CloudFlare	
+Hover	
+Digital Ocean	
+Mozilla Foundation	
+Cyberpeace Institute

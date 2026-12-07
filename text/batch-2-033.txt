@@ -1,0 +1,627 @@
+===== page 1 [text layer] =====
+Internal SBU
+
+   USAID Administrator Power’s Remarks for a Senior-Level Information Resilience Council
+                                              Meeting
+                                           July 23, 2024
+                    Ronald Reagan Building (RRB) Mandela Conference Room
+                                           4:00 p.m. EST
+Context:
+        Chief Digital Democracy and Rights Officer (CDDRO) Vera Zakem asked you to deliver
+brief remarks at a senior-level meeting of the Agency’s Information Resilience Council (IRC) to
+launch the Agency’s guidance on information integrity and resilience (IIR) and to highlight the
+importance of IIR to USAID’s work around the world.
+        This work is more important than ever this year, given the impact that information
+manipulation campaigns, including the spread of false or misleading AI-generated content
+during elections, has had in the countries in which USAID operates. Information integrity and
+resilience work itself has come under a microscope recently, with many of our partners,
+researchers, and staff subject to heightened scrutiny. Your ongoing support for this work
+continues to be critically important to the Agency.
+
+Desired Outcomes:
+   ● That USAID Bureau and Independent Office (B/IO) leaders share the IIR guidance across
+       the workforce.
+   ● That members of the IRC and others working on IIR-related issues feel appreciated and
+       motivated during a rapidly changing and sensitive moment.
+   ● That leaders and staff across B/IOs recognize the importance of IIR to USAID’s work
+       across different sectors and support the further institutionalization of the IRC’s work.
+
+Participant List and Run-of-Show
+          You will meet CDDRO Vera Zakem in the Mandela Conference Room (RRB-ConfRm-
+7.08.450_460). This event is open to Assistant Administrators/Deputy Assistant Administrators
+(AA/DAAs), as well as technical members of the IRC, both online and in person. Please see the
+list of invitees in Tab 3. This event will not be recorded.
+
+Agenda:
+4:00–4:05 p.m.         CDDRO Zakem welcomes everyone and introduces Administrator Power
+4:05–4:10 p.m.         Administrator Power delivers brief remarks
+4:10–4:25 p.m.         CDDRO Zakem thanks the Administrator, answers questions on the
+guidance, and turns to sub-working groups
+4:25–4:35 p.m.         Deputy IRC Lead and Bureau for Africa Senior Coordinator Chris Runyan
+briefs on the National Security Council’s foreign malign influence framework and answers
+questions
+4:35–4:55 p.m.         Bureau for Legislative and Public Affairs, Office for International
+Communications Director Lauren Shaw and Senior Program Manager Michelle Trueheart brief
+on strategic communications successes and answers questions
+4:55–5:00 p.m.         CDDRO Zakem thanks sub-working groups and closes the meeting
+
+===== page 2 [text layer] =====
+Internal SBU
+
+
+5:00–6:00 p.m.      Refreshments and celebration
+
+Talking Points [provide no more than one to two points on up to four issues]
+      ● Information integrity and resilience is critical to USAID’s work. It affects
+          every sector of development and directly impacts the Agency’s ability to
+          operate overseas. As such, we must continue to elevate and
+          institutionalize this work.
+                 ○ Deputy Administrator Coleman and I set up this council in 2022
+                    and appointed Vera to lead it as a way to improve the Agency’s
+                    collective response to information manipulation and to
+                    integrate information integrity and resilience across our
+                    Agency. I am proud to see the amazing work you all have done
+                    since then.
+                 ○ The demand to take this step was evident. Information
+                    manipulation that harms the development work we do across
+                    sectors was rising — and it continues to rise.
+                 ○ Information is now weaponized in new ways, and this can
+                    impact the choices people in USAID partner countries make
+                    about their health, their children, and their freedoms.
+                 ○ Our strategic competitors also seek to manipulate information
+                    about and create reputational harm to the United States and
+                    USAID. For example, last year we worked with the interagency
+                    to expose a Russian state-backed information manipulation
+                    campaign about U.S. public health work in West Africa.
+                 ○ Unfortunately, this problem is likely to get worse before it gets
+                    better. In this age of emerging technologies such as AI, the
+
+
+                                                                                       2
+
+===== page 3 [text layer] =====
+Internal SBU
+
+
+                  digitization of the information environment is posing
+                  significant risk to online discourse and safety. And that is why I
+                  am particularly grateful for the work this Council does.
+               ○ From carrying out successful strategic communications
+                  campaigns in Kenya and Serbia — and with ongoing campaigns
+                  in Nepal and the Solomon Islands — to elevating USAID’s
+                  leadership on this topic at the NSC and the interagency … From
+                  working to develop mechanisms to ensure the safety of our
+                  staff, to building out innovative programming such as the
+                  Promoting Information Integrity and Resilience Initiative and
+                  increasing cooperation with partners like the OECD … The IRC
+                  has shown what is possible when we as an Agency come
+                  together.
+               ○ During this year of elections — and in light of advances in
+                  generative Artificial Intelligence, ongoing conflicts such as
+                  those in Gaza and Ukraine, and increasingly polarized societies
+                  — this work is perhaps more important now than ever, and
+                  demand is increasing across the Agency.
+               ○ USAID has to keep rising to this challenge. This includes
+                  building information integrity and resilience approaches into
+                  all of our programs, across all bureaus and sectors; filling the
+                  remaining gaps in agency capacity related to IIR identified in
+                  the objectives and key results exercise last year; and
+                  institutionalizing the IRC’s efforts.
+
+
+
+
+                                                                                     3
+
+===== page 4 [text layer] =====
+Internal SBU
+
+
+      ● The guidance launching today provides important updates on
+          information integrity and resilience work to help the Agency navigate
+          this uncertain landscape.
+      ● This guidance highlights the importance of information integrity and
+          resilience work to the Agency, standardizes terminology, and provides
+          timely updates on how we can engage with technology companies. Vera
+          and GC will share more details.
+                 ○ Please share this guidance with your teams in Washington,
+                       D.C. and overseas — but please ensure it stays internal to
+                       USAID.
+                 ○ Vera and the Office of General Council will hold an internal
+                       webinar tomorrow to further introduce the guidance, and they
+                       will join regional bureau mission director calls to brief on this
+                       topic.
+                 ○ The Office of the General Council will also continue to work
+                       with Vera and the IRC in light of the SCOTUS ruling, so please
+                       stay tuned for further updates.
+          ● Finally, I want to thank you all for staying in the fight and doing this
+               work.
+                 ○ I know it is a challenging time, but I also know the work you
+                       are doing is critical, and its impact can be felt around the
+                       world.
+Red Flags
+      ● On June 26, 2024, the Supreme Court ruled 6-3 in Murthy v. Missouri,
+         reversing a lower court order that had limited the contact the White
+         House and other administration officials could have with social media
+
+
+                                                                                           4
+
+===== page 5 [text layer] =====
+Internal SBU
+
+
+           platforms. GC is in contact with the White House and the Department
+           of State to determine what impact this decision will have on USAID and
+           the IIR guidance; however, GC and the IRC feel that it is prudent to share
+           the IIR guidance now given the number of questions they have received
+           on this topic.
+
+Communications and Public Amplification: N/A
+
+Background
+
+IIR Guidance
+       In 2022, recognizing the threat of information manipulation and the importance of
+information integrity and resilience to USAID’s reputation and programming, you and Deputy
+Administrator Coleman appointed Vera Zakem as the Agency Coordinator on this issue and
+stood up the Information Resilience Council (IRC). The IRC has brought together representatives
+from across the Agency to expand and accelerate work on information integrity and resilience.
+Recently, in light of increased congressional scrutiny and legal challenges regarding this work,
+Mission and Washington, D.C.-based staff have asked for (1) clarification on and definitions of
+the terms USAID uses in this realm and (2) clarification on whether and how to engage with
+technology companies. The approved guidance in Tab 2 seeks to answer these time-sensitive
+questions.
+
+National Security Council (NSC) Foreign Malign Influence (FMI) Framework
+        The NSC regularly convenes the interagency Foreign Malign Influence (FMI) Interagency
+Policy Committee (IPC), jointly led by Deputy Assistant to the President and Deputy Homeland
+Security Advisor Caitlin Durkovich and Special Assistant to the President and Senior Director for
+Democracy and Human Rights Kelly Razzouk. The IPC heavily focuses on information
+manipulation as a form of FMI by strategic competitors.
+
+
+
+        USAID consistently contributes to IPC deliberations and response options. As we
+proceed in these discussions, we represent USAID’s work in developing contexts outside of the
+U.S. and view the challenge of information manipulation through a development lens. Thus, we
+approach it as an information integrity and resilience issue, as well as a cross-sectoral issue that
+affects other development goals, including economic growth, health, and the environment.
+USAID’s assistance programs generally aim to increase resilience in media and information
+space, rather than engage in information/psychological operations, which are in the purview of
+the Department of Defense.
+
+Strategic Communications Successes
+       Since 2022, LPA has been spearheading the Agency’s strategic communications
+response on information integrity and resilience, taking a holistic approach to building an
+
+
+                                                                                                   5
+
+===== page 6 [text layer] =====
+Internal SBU
+
+
+enhanced strategic communications structure at USAID by increasing Missions’ capacity to
+conduct strategic communication campaigns in countries with USAID activities, filling in existing
+communications funding gaps at Missions where there is a need, and providing necessary
+training for Development Outreach and Communication Specialists (DOCs) and USAID staff.
+Through these efforts, LPA and the IRC have:
+    ● Trained over 75% of the global DOC network on building and launching campaigns that
+        improve USAID’s perception and protect us from reputational risk.
+    ● Hosted two global DOC community of practice calls on best practices in addressing
+        information manipulation, including engaging third party advocates.
+    ● Provided USAID’s workforce with three in-person communications training events to
+        enhance their communication skills and ability to promote information resilience with
+        positive, fact-based messages that foster trust among our audiences and help address
+        negative, false, or twisted narratives that could negatively impact our work.
+    ● Launched four strategic communications campaigns in collaboration with USAID
+        Missions to spread priority messages to preserve and strengthen our positive reputation
+        with local audiences.
+
+       To continue preserving and strengthening USAID’s reputation while addressing the
+continued threats posed by information manipulation, the Agency must continue to prioritize
+communications. Therefore, LPA is focused on gaining support to advance remaining
+communications priorities, including:
+   ● Providing surge and analytics support to Missions where information manipulation is
+       starting to affect our ability to work in that country or region.
+   ● Ensuring Missions have the appropriate staffing and funding that an increased focus on
+       strategic communications requires.
+
+Strategic Communications Campaigns
+       As part of the broader communications strategy, LPA with support of DA Coleman
+worked with four USAID Missions (USAID/Kenya and East Africa, USAID/Serbia, USAID/Nepal,
+and USAID/Papua New Guinea, Solomon Islands, and Vanuatu) to launch strategic
+communications campaigns in countries of geopolitical significance. The summary of each
+campaign can be found below.
+
+USAID/Kenya and East Africa
+       In the fall of 2022 through early 2023, USAID conducted a Facebook ad buy campaign in
+Kenya to raise awareness of the Agency’s food security efforts as a way to counter information
+manipulation on the source of the food security crisis. One week of ads on Facebook had
+approximately 775 percent more engagement (video watches, reshares, comments) than the
+USAID Mission in Kenya had for the entire previous calendar year on Facebook.
+       Following that campaign’s success, USAID launched additional strategic communications
+campaigns in three USAID partner countries: Serbia, Nepal, and the Solomon Islands.
+
+USAID/Serbia
+
+
+
+                                                                                                6
+
+===== page 7 [text layer] =====
+Internal SBU
+
+
+        The campaign in Serbia aimed to encourage young Serbians to be “connected to the
+world.” The campaign recently came to a close and, anecdotally, contributed to keeping Serbian
+youth interested in EU relations. The social media campaign reached more than 2.7 million
+people; an online influencer campaign reached 370,000; earned and purchased appearances in
+traditional media reached an additional 1.2 million people; and 14,500 people visited the
+campaign website. Opinion survey results show that 17 percent of the population remembered
+seeing or hearing about the campaign.
+
+USAID/Nepal
+         USAID/Nepal’s campaign is ongoing and seeks to reach Nepalis who indicated in recent
+public perception polling that they are either “slightly aware” or “moderately aware” of USAID’s
+work. The strategic communications efforts focus on the U.S. and Nepal’s long-standing
+partnership. During phase one of the campaign in April and May, USAID/Nepal boosted content
+on Facebook and reached 4.7 million users, which was a 105.3 percent increase compared to
+February and March 2024. The campaign is currently in phase two. Between July 5 and July 18,
+2024, USAID/Nepal will carry out a short-term public relations campaign that will combine radio
+appearances and in-person outreach events to highlight USAID’s work and increase brand
+visibility.
+
+USAID/Papua New Guinea, Solomon Islands, and Vanuatu
+        Given the tense geopolitical situation in the Solomon Islands, a simplified strategic
+communications campaign will begin there soon. The Mission started rolling out test content on
+social media, traditional media, and focus groups in February. However, the content creation
+vendor requested to terminate the contract in mid-March due to other obligations, and the
+campaign was put on hold. The new, simplified campaign will use social media (Facebook) and
+radio to highlight USAID’s work and partnerships in Solomon Islands.
+
+
+Attachments:
+       Tab 1 – Event request
+       Tab 2 – IIR Agency Guidance
+       Tab 3 – List of invitees
+       Tab 4 – CBS article: Supreme Court rejects challenge to Biden administration's contacts
+with social media companies
+
+
+
+
+                                                                                                 7
+
+===== page 8 [text layer] =====
+Internal SBU
+
+
+
+
+Tab 1 – Event Request
+
+                     U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT
+      EVENT REQUEST FOR ADMINISTRATOR SAMANTHA POWER FROM CHIEF DIGITAL
+                   DEMOCRACY AND RIGHTS OFFICER VERA ZAKEM
+   ● Name of the Event: Senior-level (AA/DAA) Information Resilience Council (IRC) Meeting
+   ● Venue: Point IV (preferred)
+   ● Date(s) and Time(s) of the Event: June 2024, depending on the Administrator’s
+     availability.
+   ● Role of the Principal(s): We would like to use this meeting to officially launch the Agency
+     guidance on information integrity and resilience (IIR). I’d be grateful if the Administrator
+     could drop by and offer informal remarks on the importance of informational integrity
+     and resilience to USAID’s work, help empower the Agency workforce that is working on
+     this issue set through the IRC, and celebrate the roll out of Agency’s IIR guidance.
+   ● Justification: This would be an opportunity to both celebrate the work the IRC has
+     accomplished across programs, policy/partnership engagement, communications, and
+     mitigating risk; launch the IIR Agency guidance; and demonstrate the IRC’s continued
+     importance to the Agency.
+   ● IRC Leadership and DRG Recommendation: Accept
+   ● Possible Alternate Principal(s): Deputy Administrator Isobel Coleman or Agency
+     Counselor Clinton White
+Purpose
+   ● Please identify what the Agency should accomplish at this event: This event is an
+      opportunity to demonstrate the progress that USAID has made on IIR and encourage
+      Agency leaders to continue prioritizing this issue despite increased Congressional
+      scrutiny and legal challenges.
+
+
+                                                                                                8
+
+===== page 9 [text layer] =====
+Internal SBU
+
+
+   ● This event is also an opportunity to socialize the Agency’s IIR guidance, which provides
+     clarity on the terminology USAID is using in this realm and the parameters of
+     engagement with technology companies. A demonstration of Front Office support at
+     this event will help get Agency leadership on board, setting the stage for greater uptake
+     of the guidance and institutionalization of IIR work going forward.
+   ● Please describe why the participation of the Administrator in this event would be more
+     effective than the participation of B/IO/M leadership: Since the Information Resilience
+     Council is an Agency-wide initiative, and our efforts to strengthen information integrity
+     and resilience affect the entire Agency, it would be meaningful and inspirational for the
+     workforce across Bureaus/Independent Offices (B/IOs) to hear the Administrator’s views
+     on IIR, particularly given recent sensitivities. This is an opportunity for an informal
+     appearance and for the Administrator to offer her support for the IRC.
+Speaking Role and Audience
+   ● Is the event open to the public? No
+   ● Is the event open to press? No
+   ● Length of Speaking Role: 5 minutes
+   ● Estimated size of the audience: 20–30 people in person and virtually
+   ● Will there be a question-and-answer session with the audience? No, but we can
+       incorporate one should the Administrator wish.
+   ● Will the event be recorded or live-streamed? No
+Participants
+   ● Please identify any suggested USAID staff participants:
+           ○ Bureau for Democracy, Human Rights, and Governance (DRG) Assistant to the
+             Administrator (AtA) Shannon Green
+           ○ Chief Digital Democracy and Rights Officer (CDDRO) Vera Zakem
+           ○ Agency Chief of Staff Rebecca Chalif
+           ○ Bureau for Legislative and Public Affairs’ (LPA) Deputy Assistant Administrator
+             (DAA) Jessica Jennings
+           ○ Office of Security (SEC) Director John Voorhees
+           ○ Bureau for Conflict Prevention and Stabilization Acting AtA Brittany Brown
+           ○ Regional bureau leadership
+           ○ Please see the full list of invitees in attachment 3.
+   ● Please indicate other prominent non-USAID participants: None
+Background
+   ● Administrator Power and DA Coleman helped establish the IRC in 2022 to elevate
+      information integrity and resilience across the Agency and appointed CDDRO Zakem to
+      lead these efforts.
+   ● The IRC meets monthly and holds senior-level meetings bi-monthly. Both meetings have
+      participation from staff and leaders across the Agency.
+
+
+                                                                                               9
+
+===== page 10 [text layer] =====
+Internal SBU
+
+
+   ● However, increased congressional scrutiny regarding this work have caused concern
+     amongst both working-level and senior staff in Washington, D.C. and abroad.
+   ● On the practical side, CDDRO Zakem, IRC leadership, and others in the DRG Bureau are
+     developing documents, including Agency guidance on IIR, to help Missions navigate
+     work in this field. In addition, CDDRO Zakem is working on an institutionalization plan
+     for the IRC at the Agency level.
+   ● An in-person drop by during the IRC leadership meeting would help boost morale and
+     signify that the Agency’s Front Office is continuing to invest in this important topic.
+Additional Information
+   ● CDDRO Zakem initiated the invitation.
+   ● A response is requested by May 27, 2024.
+
+
+
+
+Tab 2 – IIR Agency Guidance
+ES to please combine the PDFs
+
+
+
+Tab 3 – List of Invitees
+   ●   DA Isobel Coleman
+   ●   Counselor Clinton White
+   ●   CoS Rebecca Chalif
+   ●   DCoS Adam Siegel
+   ●   AID/A Rob Berschinski
+
+
+                                                                                           10
+
+===== page 11 [text layer] =====
+Internal SBU
+
+
+   ●   GC: Chioma Ayogu
+   ●   IRC Chair / DRG / CDDRO: Vera Zakem
+   ●   DRG/AtA Shannon Green
+   ●   DRG/DAA Claire Ehmann
+   ●   DRG/GTT Andrea Sawka Fiegl
+   ●   DRG / GTT Bea Reaud
+   ●   AFR/AA Monde Muyangwa
+   ●   AFR/SDAA Peter Duffy
+   ●   AFR/AA Chris Runyan
+   ●   ASIA/AA Michael Schiffer
+   ●   ASIA/TS Dilshika Jayamaha
+   ●   SEC/OD Brian McGill
+   ●   PLR Stephen Vanech
+   ●   LPA/DAA Jessica Jennings
+   ●   LPA / Alex Phelps
+   ●   LPA / Lauren Shaw
+   ●   LPA/ Michelle Trueheart
+   ●   IPI/SDAA Sheryl Stumbras
+   ●   IPI/ITR Chris Burns
+   ●   IPI/ITR Stan Byers
+   ●   PPL/AA Michele Sumilas
+   ●   POL Cindy Huang
+   ●   POL Peter Richards
+   ●   POL: Francisco Bencosme
+   ●   ME/SDAA Andrew Plitt
+   ●   ME/DAA Jeanne Pryor
+   ●   CPS/AA Brittany Brown
+   ●   CPS/OTI Amy Malessa
+   ●   RFS/AtA Dina Esposito
+   ●   E&E/AA Erin McKee
+   ●   E&E/SDAA Lisa Magno
+   ●   E&E/DAA Mark Simakovsky
+   ●   E&E/DAA Alexander Sokolowski
+   ●   BHA/AtA Sonali Korde
+   ●   LAC/AA Michael Camilleri
+   ●   LAC/DAA Mileydi Guilarte
+
+
+
+
+                                             11
+
+===== page 12 [text layer] =====
+Internal SBU
+
+
+Tab 4 – CBS article: Supreme Court rejects challenge to Biden administration's
+contacts with social media companies
+
+By Melissa Quinn
+June 26, 2024
+
+Washington — The Supreme Court on Wednesday rejected a bid from a group of social media
+users and two states to curtail the Biden administration's efforts to pressure social media
+companies to remove content that officials said was misinformation.
+
+The court determined that the users and the states, Louisiana and Missouri, did not have the
+legal right to seek an injunction against the Biden administration over its contacts with the
+platforms. The users had argued that their speech was unconstitutionally stifled when their
+social media posts were removed or suppressed after prodding by administration officials.
+
+The Supreme Court ruled 6-3 in the case known as Murthy v. Missouri, with Justice Amy Coney
+Barrett writing for the majority. She was joined by Chief Justice John Roberts and Justices Sonia
+Sotomayor, Elena Kagan, Brett Kavanaugh and Ketanji Brown Jackson.
+
+The decision by the high court reverses a lower court order that limited the contacts White
+House and administration officials could have with platforms, which the Justice Department
+had argued went too far. That injunction had been on hold while the Supreme Court considered
+the case.
+
+"The plaintiffs rely on allegations of past government censorship as evidence that future
+censorship is likely," Barrett wrote. "But they fail, by and large, to link their past social-media
+restrictions to the defendants' communications with the platforms. Thus, the events of the past
+do little to help any of the plaintiffs establish standing to seek an injunction to prevent future
+harms."
+
+In a dissent joined by Justices Clarence Thomas and Neil Gorsuch, Justice Samuel Alito called
+the case "one of the most important free speech cases to reach this court in years," and
+accused government officials of coercing private entities — the social media companies — to
+suppress speech.
+
+The trio of dissenters criticized the majority for sidestepping the free speech issues raised in the
+case and permitting "the successful campaign of coercion ... to stand as an attractive model for
+future officials who want to control what the people say, hear and think."
+
+
+                                                                                                 12
+
+===== page 13 [text layer] =====
+Internal SBU
+
+
+
+Murthy v. Missouri
+The legal battle centered around the five social media users' claims that the Biden
+administration's communications with platforms violated their First Amendment rights. The
+challengers had accused federal officials of mounting a "sprawling federal 'Censorship
+Enterprise,'" through which they coerced social media companies into censoring or suppressing
+speech they disfavored.
+
+The users and officials from Louisiana and Missouri urged the Supreme Court to limit how far
+the federal government can go in interactions with social media companies, arguing that the
+efforts from the Biden administration crossed the constitutional line from persuasion, which is
+allowed, to coercion, which is not.
+
+The Supreme Court's ruling comes as the federal government prepares to combat
+misinformation online ahead of the November presidential election, while confronting
+sophisticated artificial intelligence tools that are more readily available to the public. White
+House press secretary Karine Jean-Pierre said the ruling from the court helps to ensure that the
+Biden administration can continue its work with tech companies to protect the American
+people.
+
+"This administration engages with social media and other technology companies on critical
+topics, including terrorism threats, foreign malign influence campaigns, online harassment of
+women and children, and mental health of children and adolescents," she said in a statement.
+"The Supreme Court's decision today ensures this work can continue as the country faces
+ongoing threats online."
+
+Jean-Pierre said the White House continues to believe that while social media companies make
+independent decisions about the information presented on their platforms, they have a
+responsibility to take into account the effects their sites have on the public.
+
+The case was one of several before the justices in its current term that stood at the intersection
+of social media and the First Amendment's free speech protections. In this dispute, a federal
+district judge in Louisiana sided with the social media users, finding that White House officials
+and some federal agencies and their employees violated the First Amendment by coercing or
+significantly encouraging social media companies' content-moderation decisions. The judge
+issued a sweeping order restricting the Biden administration's contacts with platforms.
+
+
+
+
+                                                                                               13
+
+===== page 14 [text layer] =====
+Internal SBU
+
+
+A federal appeals court agreed that certain White House officials and the FBI unconstitutionally
+coerced platforms to suppress content related to COVID-19 vaccines and the 2020 election. But
+the court narrowed the scope of the district court judge's order to cover a smaller group of
+federal officials.
+
+The Supreme Court in October agreed to take up the case and consider whether the Biden
+administration impermissibly worked to suppress speech on Facebook, YouTube and X. Justices
+Clarence Thomas, Samuel Alito and Neil Gorsuch dissented from the court's decision to pause
+the lower court's injunction and said they would have maintained the limits on the Biden
+administration's contacts with platforms while the case proceeded.
+
+The Biden administration had argued that they were using the bully pulpit to persuade
+platforms to address content it believed was problematic, especially in the context of its efforts
+to push Americans to get vaccinated during the pandemic. The administration warned that the
+limits put in place by the district court would hamper its ability to address national security
+threats or pass along public-health information.
+
+Lawyers for the challengers, though, had claimed that the Biden administration was using social
+media companies to silence speakers and viewpoints and accused government officials of
+bullying the platforms.
+
+Writing for the majority, Barrett said the 5th Circuit was wrong to affirm the district court's
+sweeping injunction. For some of the individual social media users whose content was targeted,
+she noted the social media restrictions began before Biden administration officials began
+discussions with the platforms.
+
+"[W]ithout proof of an ongoing pressure campaign, it is entirely speculative that the platforms'
+future moderation decisions will be attributable, even in part, to the defendants," Barrett
+wrote.
+
+The majority said that available evidence shows that the platforms have continued to enforce
+their policies against misinformation posted about COVID-19, even as the federal government
+ended the national emergency and unwound response measures.
+
+"Enjoining the government defendants, therefore, is unlikely to affect the platforms' content-
+moderation decisions," the court said.
+
+
+
+
+                                                                                                 14
+
+===== page 15 [text layer] =====
+Internal SBU
+
+
+But Alito disagreed, and said it is "reasonable to infer" that the efforts of federal officials'
+impacted at least some of Facebook's content moderation decisions. Focusing specifically on
+Facebook and the targeting of Hines' posts, he called the Biden administration's efforts "subtle
+and sophisticated," and said some high-ranking officials "browbeat" platforms for months.
+
+Alito rejected the Justice Department's assertions that officials were using the bully pulpit to
+inform the public, and said its contention "stretches the concept beyond breaking point."
+
+"In sum, the officials wielded potent authority. Their communications with Facebook were
+virtual demands. And Facebook's quavering responses to those demands show that it felt a
+strong need to yield," he said.
+
+The dispute involving the Biden administration's contacts with social media companies was one
+of two the Supreme Court heard involving "jawboning," or informal pressure by the
+government on an intermediary to take certain actions that will suppress speech.
+
+In the first case, the court unanimously ruled the NRA "plausibly alleged" that New York's top
+financial regulator violated the First Amendment by coercing regulated entities to end their
+business relationships with the NRA to "punish or suppress" the group's pro-gun rights
+advocacy. The court's ruling revives a lawsuit that the NRA filed against Maria Vullo, the former
+head of the New York State Department of Financial Services.
+
+
+
+
+                                                                                                   15

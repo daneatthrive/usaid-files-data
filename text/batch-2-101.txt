@@ -1,0 +1,307 @@
+===== page 1 [text layer] =====
+SENSITIVE BUT UNCLASSIFIED
+
+===== page 1 [OCR of page image] =====
+PROPA
+GANDA
+
+Information Resilience
+USAID Mission Consultations
+
+Findings, Recommendations and Next Steps
+
+Sensitive but Unclassified
+
+PROPA
+
+===== page 2 [text layer] =====
+Research team
+
+ ●   Meral Karan (Team Leader)
+ ●   Susan Abbott
+ ●   Kris Svingen
+ ●   Keith Mincey
+ ●   Bea Reaud
+
+
+Special thanks to IRC Programming Committee members who joined
+selected interviews: Chris Runyan, Shannon Maguire, Ulvi Ismayil, Adam
+Kaplan, Amy Malessa, Anton Schneider, Kama Garrison.
+
+===== page 3 [text layer] =====
+USAID’s
+Iceberg
+Problem
+Washington is
+aware of intel
+reports, trends
+
+Missions are aware
+of local info
+environment, context
+
+===== page 3 [OCR of page image] =====
+USAID's
+Iceberg
+Problem
+
+Washington is
+aware of intel
+reports, trends
+
+Missions are aware
+of local info
+environment, context
+
+===== page 4 [text layer] =====
+                         Who did we talk with?
+
+E&E          ASIA        AFR      MENA    LAC
+Armenia      Bangladesh Kenya     Iraq    El Salvador
+Azerbaijan   India       Mali     Libya   Peru
+Georgia      Indonesia   Uganda
+Macedonia    Kazakhstan
+Moldova      Philippines
+Serbia       Tajikistan
+Ukraine      Uzbekistan
+
+===== page 4 [OCR of page image] =====
+Who did we talk with?
+
+E&E | ASIA | AFR | MENA | LAC
+Armenia | Bangladesh | Kenya | Iraq | El Salvador
+Azerbaijan | India | Mali | Libya | Peru
+Georgia | Indonesia | Uganda
+Macedonia | Kazakhstan
+Moldova | Philippines
+Serbia | Tajikistan
+Ukraine | Uzbekistan
+
+===== page 5 [text layer] =====
+Mission Consultations Core Questions:
+
+===== page 5 [OCR of page image] =====
+Mission Consultations Core Questions:
+
+Mission Experience
+Programs
+Communications
+Operational Risk Posture
+External Engagement
+
+===== page 6 [text layer] =====
+Contextual Themes
+
+===== page 6 [OCR of page image] =====
+Contextual Themes
+
+Local/State Sponsored
+
+Foreign Malign Influence
+
+Context/Info Ecosystem
+
+Mission Responses
+
+===== page 7 [text layer] =====
+Is Disinformation a Problem in our Missions?
+● Yes but “it depends”
+   ○ 67% Missions viewed as a signiﬁcant concern
+      ■ Ukraine effect - E&E region prioritizes heavily
+      ■ El Salvador, Indonesia, Iraq, Libya, Mali and the Philippines
+
+    ○ 33% Missions viewed disinfo as only a general concern
+      (compared to other problems)
+
+    ○ For some, part of the Mission DNA (Serbia, Iraq, Ukraine,
+      Zimbabwe)
+
+===== page 8 [text layer] =====
+Is Disinformation a Problem in our Missions?
+
+● Different perceptions between Mission and Washington
+  ○ FMI vs. state sponsored
+
+● Localization is key to groundtruth
+
+● History, nationalism, decolonization are critical factors for all
+  Missions
+
+● Context is Everything for Threats and Response
+
+===== page 9 [text layer] =====
+Programming
+●   Over 71 programs working in 38 countries and 3
+    regional missions on information integrity;
+    majority integrated
+
+●   Most Missions want technical support to design
+    new or alter existing programming.
+
+●   Funding and programming is very uneven across
+    missions/regions; heavily dependent on DRG
+    budgets (except health)
+
+●   All are interested in practical tools, information
+    on effective approaches.
+
+===== page 9 [OCR of page image] =====
+Programming
+
+Common and emerging interventions
+Media sector development
+Media and digital regulation/Freedom of expression legislation
+Digital literacy
+Media literacy
+Emerging tech solutions (games, inoculation approaches)
+Civil society campaigns, advocacy, coalitions & hubs
+Strategic communications
+Social behavior change communications
+Election integrity communications and security
+Assistance to human rights defenders; journalists
+Cybersecurity
+
+• Over 71 programs working in 38 countries and 3 regional missions on information integrity; majority integrated
+
+• Most Missions want technical support to design new or alter existing programming.
+
+• Funding and programming is very uneven across missions/regions; heavily dependent on DRG budgets (except health)
+
+• All are interested in practical tools, information on effective approaches.
+
+===== page 10 [text layer] =====
+Some programmatic successes
+
+Libya: BBC Media Action supported “El Kul” network; best bang for the buck–only
+independent news outlet, 25-30% reach on FB, combats disinfo.
+
+Indonesia: Community organizations (MAFINDO) work on “antihoaxes” in
+Indonesia (particularly salient vis-a-vis elections)
+
+Moldova: Media M engaging with other actors, including with other donors, but
+also with social media representatives
+
+Afghanistan: BBC Media Action Women-led radio stations to train female
+journalists and USIP to provide Afghans with independent source of media
+
+===== page 11 [text layer] =====
+                             Kaleidoscope of Approaches
+    IGNITE TALKS: Information Resilience Learning Retreat, January 31, 2023
+
+▪   Zinc Network, USAID Information Integrity Program in         ▪   Carnegie Endowment for International Peace, The
+    Georgia                                                          Best Way for Researchers to Overcome Problems
+▪   Internews, Rooted in Trust, COVID-19 and Health                  and Challenges Of MDM
+    Misinformation                                               ▪   NDI, How NDI Developed a Regional Approach to
+▪   Notre Dame, Department of Computer Science and
+    Engineering, Promoting Media Literacy in Indonesia               Combating Information Disorder Trends in Eurasia
+▪   BBC Media Action, Inoculation Theory and approaches to       ▪   IFES, The Chain of Harm Framework for MDM
+    Building Resilience to MDM                                   ▪   ICFJ, Jan8 x Jan 6 - Brazil and U.S.
+▪   Article 19, Overview of research on state-aligned            ▪   Alliance for Securing Democracy, The
+    information operations and AI
+▪   DT Institute, Approaches to Countering Foreign                   Disinformation Laundromat: How can we deploy
+    Disinformation Narratives and Promoting Positive Attitudes       digital forensic techniques to detect mirror, proxy,
+    Towards Democracy and Democratic Values:                         and other malicious news sites
+▪   University of Maryland, When the Nerds Go Marching In:       ▪   RNW Media, Mali and RNW Media approaches to
+    Opportunities and Challenges for Academics to Address
+                                                                     supporting community driven information resilience
+    MDM
+▪   National Endowment for Democracy, Lessons from Civil         ▪   IREX, Learn to Discern – Reflections and Lessons
+▪
+    Society in Countering Authoritarian Disinformation           ▪   Meedan, Messaging Spaces as the Final Frontier for
+                                                                     MDM
+
+===== page 12 [OCR of page image] =====
+Communications
+
+• DOCS are critical and needed. DOCs coordinate closely with Embassy, Public Affairs, are engaged in info resilience efforts.
+
+• Many Missions lack the status, staff, budgets and remit on communications (vary widely from a few $1000 to several million dollars)
+
+• To Respond or Not to Respond?
+• "Best response is a non-response" based on nuanced local analysis
+• But Missions also engage in self censorship to avoid MDM, particularly state sponsored
+
+• Need resources but control should stay in field for tailored responses (challenged by DC directives that aren't locally resonant)
+
+• Most Missions lack and need media scraping tools.
+
+• GEC products not widely known or used
+
+===== page 13 [text layer] =====
+Operational Risk and Reputation
+ ●   Reputational Risks
+      ○ Varies and responses are Mission driven and
+        localized.
+          ■ More on US Embassy & USAID IPs
+      ○ Strategic self censorship is a mitigation strategy
+      ○ Flexibility in branding to avoid “backﬁre”
+
+ ●   Not new, but preparedness is needed
+       ○ Set system to ﬂag to DC & when is in
+          development
+ ●   Duty of Care: Risk to IPs, local staff
+ ●   IT risk and digital security preparedness - further
+     investigation is needed
+
+===== page 14 [text layer] =====
+    External Engagement
+●   Inter-agency
+     ○ Cooperation and coordination differs widely
+     ○ DOCS work closely with Public Affairs in particular
+     ○ GEC training/ research is underutilized and most missions have
+         little awareness of what GEC offers
+
+●   Big Tech
+     ○ Some (Bangladesh, Philippines, Ukraine, Moldova, El Salvador)
+         have exciting and dynamic partnerships with regional/ local Big
+         Tech oﬃces
+     ○ All interested in engagement with tech companies and social
+         media platforms; seeking a coordinated approach for pursuing
+         these partnerships
+
+●   Donor Coordination
+
+===== page 15 [OCR of page image] =====
+What Missions Want | Current Plans
+USAID Information Resilience Framework | Disinformation Primer Update planned
+More people - especially DOCS - but also technical assistance and surge support | LPA working with BRM; Technical teams scaling up staffing. GAPS will remain.
+Training and upskilling for program design & on new technologies (ChatGPT, Al in general, social media platforms etc) | DRI Evaluation and Program Results Research (launched)
+DRG Partnering with FSI on MDM course
+DRI developing training course FY 24
+Evidence Summit in November (DRG Workshop)
+Bigger budgets | Discussions with Regional Bureaus and BRM to help prioritize; PROINFO
+M&E Standards - indicators, data sources, research design to inform MEL | DRG developing M&E guide with practitioners and academics (starting May 2023)
+Media scraping and other tools | LPA and SEC working to identify
+A repository Info Resilience Program documents and mechanism info | Collecting from Interviews; Establishing repository on Program Net
+Communities of Practice | Planned for 2023
+Research, trends analysis, relevant easy to read reports on disinfo threats | DRI Information Integrity Learning Retreats; Working with GEC to improve actionable research
+
+===== page 16 [text layer] =====
+    Final Reﬂections
+●    “Yes/And” Problem: Threat Actor Aware & Neutral is needed
+
+●    Metrics: What is our goal & how do we know we are achieving it?
+
+●    Need ﬁeld-applicable media analytics and crisis comms/ PR support
+
+●    Guidance on what social media to use and how to mount better social media
+     campaigns
+
+●    Peer to peer support is needed; more regional convening/engagement
+
+●    Mission- Driven is key and requires more TA resources
+●    Unearmarked, ﬂexible funding is important to support wider information ecosystem
+     and also be responsive if an info integrity issues emerge in a new sector.
+
+===== page 17 [text layer] =====
+Next Steps
+
+
+●   Clearing country reports & ﬁnalizing report
+●   Updating IR Council workplan to reﬂect ﬁeld priorities
+●   IR Learning Retreat in May
+●   ProINFO design
+●   Launch Peer to Peer Mission Community of Practice
+
+===== page 18 [OCR of page image] =====
+QUESTONS?

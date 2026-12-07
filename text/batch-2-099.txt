@@ -1,0 +1,138 @@
+===== page 1 [text layer] =====
+Fwd: Information Resilience Council - LPA Budget Request
+mkaran@usaid.gov Meral Karan                                Friday, January 13, 2023 at 5:23:31 PM Eastern Standard Time
+To: rtucci@usaid.gov Rosarie Tucci, lpavlovic@usaid.gov Laura Pavlovic, mbillera@usaid.gov Mark Billera,
+dblack@usaid.gov David Black
+
+ FYI - Looks like BRM is approving OE funding for MDM training, analytics scraping mechanism and travel. Stan Byers
+ has responded explaining better the issue around cybersecurity so perhaps funding around that will also be considered.
+
+ I recommend some engagement by GC and OAA partly as folks have been meeting with a variety of intel related
+ contractors and groups and we really want to be sure USAID is treading cautiously around information analytics tools (not
+ to mention competitive procurement processes). I'm sure they know all that but have raised anyway to be considered.
+
+ Happy to talk more.
+
+ Best
+ Meral
+
+
+ Meral Karan
+
+ Team Lead, Democratic Resilience and Innovation Team
+ Center for Democracy, Human Rights, and Governance
+ US Agency for International Development
+
+ Office:
+
+
+
+
+ ---------- Forwarded message ---------
+ From: Meral Karan <mkaran@usaid.gov>
+ Date: Fri, Jan 13, 2023 at 5:19 PM
+ Subject: Re: Information Resilience Council - LPA Budget Request
+ To: Christopher Runyan <crunyan@usaid.gov>
+ Cc: Vera Zakem <vzakem@usaid.gov>, Stanley Byers <sbyers@usaid.gov>, Philip Czajkowski
+ <pczajkowski@usaid.gov>
+
+
+ This is great. And it gives us a better sense of scale when we are developing training, etc.
+
+ On the OSINT effort - has OAA and GC been brought into this process? I am just not sure how the procurement process
+ has been planned around this but definitely recommend looping them in sooner rather than later to avoid any concerns.
+
+ Meral Karan
+
+ Team Lead, Democratic Resilience and Innovation Team
+ Center for Democracy, Human Rights, and Governance
+ US Agency for International Development
+
+ Office:
+
+
+
+
+ On Fri, Jan 13, 2023 at 11:55 AM Christopher Runyan <crunyan@usaid.gov> wrote:
+
+===== page 2 [text layer] =====
+Good news.
+
+Christopher Runyan
+Senior Coordinator/Senior Advisor, Acting, Bureau for Africa
+U.S. Agency for International Development
+Tel:
+Email:
+
+
+
+       On Jan 13, 2023, at 10:34 AM, Vera Zakem <vzakem@usaid.gov> wrote:
+
+
+       ﻿
+       woohoo!
+
+       ---------- Forwarded message ---------
+       From: Colleen Allen <coallen@usaid.gov>
+       Date: Fri, Jan 13, 2023 at 10:05 AM
+       Subject: Information Resilience Council - LPA Budget Request
+       To: Vera Zakem <vzakem@usaid.gov>
+       Cc: Roman Napoli <rnapoli@usaid.gov>, Amy Paro <aparo@usaid.gov>, Rebecca Chalif
+       <rchalif@usaid.gov>, Rosarie Tucci <rtucci@usaid.gov>, Danielle Roziewski <droziewski@usaid.gov>,
+       Leo Ruth <lruth@usaid.gov>, Lauren Shaw <lshaw@usaid.gov>, Stanley Byers <sbyers@usaid.gov>,
+       Meral Karan <mkaran@usaid.gov>, Christopher Runyan <crunyan@usaid.gov>,
+       <                        >, Justin Datta <jdatta@usaid.gov>
+
+
+       Vera,
+
+       Thank you for sharing the initial request from the Council. Upon review, we find that activities 4, 5, and
+       6 could be funded with Operating Expense funds. Please note that activities 5 and 6 are considered
+       one-time costs and would have to be requested again in the following fiscal year.
+
+
+
+               Activity                                                      Amount    Funding    Comments
+                                                                              ($M)
+
+        1      Public Opinion Polling                                         $3M      Program    GC should
+                                                                                                  be consulted
+
+        2      MDM reputation management and crisis coms capability           $4M      Program
+               (Hire IlPA staff that can be deployed to priority countries
+               to address MDM)
+
+        3      Counter-MDM technology development                             $1M       OE?
+
+        4      Comms Training for USAID Staff                                $1.5M       OE       Recurring
+
+        5      Travel for high level external engagement                     $0.09M      OE       One-Time
+
+        6      OSINT threat analytics, monitoring, detection pilot for 12    $0.450M     OE       One-Time
+               months. (Pilot Program) - Cost of Doing Business
+
+
+       From our analysis, activities 1, and 2 should be funded with program funds. Additionally, for Activity 1,
+       LPA will need to check with GC about USAID’s legal authority and ability to engage in public opinion
+       polling in the countries where we have presence.
+
+       Activity 2, reputation management, is more closely tied to development and humanitarian assistance
+       programs in the field.
+
+===== page 3 [text layer] =====
+Activity 3 is a new technology that seems to be the cost of doing business, however the justification
+does not indicate that our CIO was part of the initial discussion. We would need to see if this is
+supported by the CIO before making a determination on funding.
+
+We will consider Activities 4, 5,and 6 for funding as we develop the OE OYB recommendations for the
+Administrator.
+
+Colleen
+
+
+
+
+--
+Vera Zakem
+Chief Digital Democracy and Rights Officer
+USAID |

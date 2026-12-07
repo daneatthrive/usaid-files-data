@@ -1,0 +1,113 @@
+===== page 1 [text layer] =====
+Objective 1: Investment in cross-sectoral Programming to
+Strengthen Information Integrity and Resilience
+1.1 Expanded evidence-based, responsive programming to strengthen information integrity and
+resilience
+1.1.1 Develop and disseminate programming tools, i.e., tip sheets and training materials
+1.1.2 Support Missions to develop activity components on IIR to existing programs
+1.1.3 Encourage Missions to include IIR objectives in existing CDCS/Results Frameworks
+
+1.2: Improved tracking of results and evidence of what is working / what is not
+1.2.1 Revise F indicators / key issue for Agency performance tracking and feedback
+1.2.2. Develop holistic monitoring and evaluation approach and field tools
+1.2.3 Advance evidence and learning
+
+1.3: Integrate info integrity/coms across all sectors of programming and into contract mechanisms
+1.3.1 Cleared language for OAA programming
+1.3.2 Training and tools for Mission leadership, AOR/CORs
+
+
+
+
+Objective 2: Expand Agency’s Strategic Communications
+to Address Information Manipulation
+2.1: Expand USAID’s ability to communicate “out front” with strategic communications across USAID
+missions AND develop crisis communications response capability in order to counter information
+manipulation
+2.1.1: Conduct public opinion polling in priority countries on impact of USAID brand
+2.1.2: Launch and implement strategic communications campaigns in Solomon Islands, Serbia, and Nepal
+in Q4 2023 - Q1 2024
+
+2.2: Integrate strategic comms across all programming and lines of effort
+2.2.1: Train DOCs in addressing information manipulation
+2.2.2: Hire additional LPA staff Stand up a crisis coms process
+
+2.3: Conduct additional strategic communication campaigns
+
+===== page 2 [text layer] =====
+2.4: Engage with key diaspora in the U.S. as part of engagement and outreach
+
+2.5: Strengthen regular cadence of internal communication to the field with mission leadership and
+USAID staff
+
+
+Objective 3: Through development diplomacy, build
+external partnerships with private sector, foundations,
+bilateral, and multilateral institutions in order to
+strengthen USAID’s capabilities to address information
+manipulation
+3.1: Design Pro-Info programming and build donor coordination architecture
+3.2: Continue to build and institutionalize tech partnerships to address information manipulation
+3.3: Elevate our development diplomacy and influence audiences on information integrity through
+bilateral, multilateral, and foundation partnerships (Pro-Info donor coordination, OECD Ministerial, and
+Dis/Mis Hub, EU TTC, Democracy Delivers foundation/tech pledge/mission engagement
+3.4: Learn and adapt USAID’s approach based on those of peer development actors that have established
+capacity in information resilience (e.g. UK, France, Germany)
+
+
+Objective 4: Influence USG interagency process through
+NSC policy to strengthen IIR
+4.1: Influence the USG interagency process on information integrity through FMI IPC and the FIORG
+4.2: Influence USG decisions on response mechanisms to information manipulation
+4.3: Establish USAID’s influence and needs through the DNI Foreign Malign Influence Interagency process
+4.4 Develop external / internal USAID policy position paper
+
+
+
+
+Objective 5: Reduce Physical, Digital, and Security Risks to
+USAID Missions, Programs, and Partners
+5.1: Develop both active and passive mechanisms to detect information manipulation threats
+5.1.1: Develop Agency-wide standard operating procedures for reporting of threats (Green)
+5.1.2: Pilot 3rd party passive media monitoring service to detect threats at Missions abroad
+(individual country or region) (Yellow)
+
+===== page 3 [text layer] =====
+5.2: Develop operational risk framework to determine impact of Information manipulation
+5.2.1: Identify and characterize variables to assess risk/impact (Green)
+5.2.2: Create algorithm/workflow to automate risk assessment process (Red)
+
+5.3: Develop enterprise knowledge management system to catalog these threats
+5.3.1: Create structured data environment to house threat information for further analysis/
+evaluation (Red)
+5.3.2: Create indications/warning system to identify no-obvious incidents or campaigns (Red)
+
+5.4: Develop training and outreach program to sensitize USAID missions to risk environment and
+procedures for reporting/notification
+5.4.1: Baseline risk environment by country/region (interagency task) (Green)
+5.4.2: Develop on-line training module for USAID personnel on reporting/response procedures
+(Yellow)
+
+5.5: Deploy detection and assessment framework to 3 pilot countries (or region) based on specific
+criteria
+5.5.1: Identify 3 pilot countries or (region) and execute a memorandum of understanding
+(Green)
+5.5.2: Exercise data collection mechanism and automated risk algorithm (Red)
+
+
+Resourcing: Additional staff, funds for OSINT AI company, IT build-out
+Currently Resourced: Limited Response. 1 Analyst ($250k); funding for analysis tool ($450k) = response
+capability 32 hrs / incident (~55 incidents per year))
+Maturity Framework: Program Manager and expanded analysis ($250k); risk detection and monitoring
+
+
+
+
+ Timeline Key
+
+                Achievable in 12-18 mo with existing resources
+ Green
+
+ Yellow         Achievable in 12-18 mo with moderate resource increase
+
+ Red            Achievable in 12-18 mo with significant resource increase

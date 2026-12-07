@@ -1,0 +1,126 @@
+===== page 1 [text layer] =====
+What role does IIR play in gender equity and inclusion?
+
+The Problem: Women in politics and public life have long been the targets of gender-based
+violence, known as violence against women in politics and public life (VAWPP), but new
+technologies have given rise to new forms and manifestations of this violence, such as gendered
+disinformation and AI-generated images and audio. These attacks are occuring at a speed and
+scale not seen before, and they are increasingly difficult to detect.
+
+Autocrats and other anti-democracy actors are increasingly and effectively leveraging harmful
+gender norms and using today’s technology to rapidly and widely spread false information to
+influence political and policy outcomes. These actors often encourage or use technology-
+facilitated gender-based violence (TFGBV), or “a threat or act of violence committed, assisted,
+aggravated, and amplified in part or fully by using information and communication technologies
+or digital media that is disproportionately targeted at women, girls, and gender non-conforming
+individuals,” to silence opposition voices and push women out of the public arena — enabling
+them to divide societies, distract populations, and maintain control. Targets of TFGBV may also
+be named in frivolous or extraneous lawsuits, which typically include false allegations that
+perpetuate the gendered disinformation narratives and can result in financial damage or
+imprisonment.
+
+Such attacks can have a chilling effect, leading fewer women to engage in politics, journalism,
+the defense of human rights, or any other public facing position. When used in electoral
+contexts, gendered disinformation can serve as an early warning of instability and democratic
+backsliding; these attacks can weaken democratic processes by misleading voters, potentially
+convincing them to vote in a specific direction, and by undermining a population’s free and
+equal ability to participate in politics.
+
+TFGBV can also exacerbate VAWPP offline. For example, gendered disinformation about a
+woman journalist could lead to physical threats against her and her family. Because of the real-
+world impacts, women who are victims of TFGBV may discontinue the use of technology in an
+effort to protect their privacy; however, this inhibits a woman’s ability to equitably participate in
+politics and public life, undermining democratic integrity by depriving at least half the
+population of their right to equitably participate.
+
+The effects of TFGBV trickle down to younger generations, as well. A report by Plan
+International found that 20% of girls surveyed reported no longer engaging in politics or current
+affairs because of prevalent gendered disinformation. That same survey found that 20% of girls
+felt physically unsafe because of online disinformation.
+
+===== page 2 [text layer] =====
+The Solution:
+
+In 2022, the Biden-Harris Administration launched the Global Partnership for Action on Gender-
+Based Online Harassment and Abuse to develop solutions to address the impacts of TFGBV,
+including gendered disinformation directed toward women in politics and public life, around the
+world. At a time of unprecedented global challenges to the progress made on the rights of
+women, girls, and LGBTQI+ persons, the Global Partnership is working to elevate the promotion
+and protection of human rights and firmly ground TFGBV as a threat to global peace and
+security, and a contributing factor to democratic backsliding. In concert with 13 other nations so
+far, as well as a multistakeholder advisory group composed of survivors, civil society activists,
+the private sector, and others, the United States is working to promote the meaningful
+participation of women in public life by investing in solutions to tackle the scourge of TFGBV.
+
+USAID is actively investing in programming in the information integrity and resilience space to
+address gendered disinformation.
+
+USAID’s Transform Digital Spaces (Transform) program, for example, will invest up to $6 million
+dollars over three years to fund the implementation of practical, contextualized solutions to
+TFGBV, including gendered disinformation, around the world, with a focus on its impact on
+women in politics and public life. Transform will endeavor to strengthen individuals’ resilience
+to TFGBV, build bridges between institutions and communities, and increase gender expertise
+among the key stakeholders necessary to address this issue, including male-led civic technology
+organizations. The program is being piloted in three countries in 2024 — Kenya, Georgia, and
+Guatemala — as we strive to help strengthen democracy by creating a world in which women,
+in all their diversity, can engage at all levels of public life.
+
+Beyond stand-alone programs, however, USAID should incorporate a gendered lens into its
+broader information integrity and resilience programming to mitigate potential threats to
+women, ensure that all populations have access to factual, trustworthy, and diverse information
+sources, and strengthen our response to authoritarian attempts to use information
+manipulation to control political outcomes
+
+The Promoting Information Integrity Initiative (Pro-Info), for example, aims to address
+information manipulation through diplomatic engagement, donor coordination, and capacity
+building efforts — working to ensure that everyone has access to trusted information. USAID
+will provide up to $16 million to support Pro-Info’s goals of enhancing technical assistance to
+
+===== page 3 [text layer] =====
+local civil society, governments, and media outlets. It will also include efforts to address the
+disproportionate targeting of women and LGBTQI+ leaders, activists, and public figures.
+
+In Kosovo, the Inclusive and Accountable Representation activity works to serve citizens’ needs
+through accountable and effective governance by increasing gender equality in government
+leadership, representation, and responsiveness; strengthening the Kosovo Assembly’s post-
+legislative scrutiny capacity; and strengthening information integrity and societal resilience to
+information manipulation. While the third aspect of this program is focused on promoting
+greater information integrity more broadly, including by strengthening civil society’s capacity to
+detect information manipulation and respond to foreign malign influence, USAID/Kosovo and its
+implementing partners have prioritized work on gendered disinformation.
+
+One USAID/Kosovo sub-grantee, Democracy for Development (D4D), in partnership with Pikasa
+Analytics, conducted an analysis of social media posts and online news articles from January
+2022 to November 2023 to identify the prevalence of gendered information manipulation in the
+Albanian and Serbian languages. D4D found a concerning trend of increased TFGBV targeting
+women politicians in Kosovo, including the use of gendered disinformation. Furthermore, D4D
+assessed that the articles that received the highest number of interactions included false
+pejorative and violent language from male politicians against their female colleagues, which
+then spread across social and traditional media. D4D put forward eight recommendations to
+help counter gendered disinformation and other forms of TFGBV in Kosovo’s politics — ranging
+from improving media’s financial sustainability to partnering with social media influencers —
+which will help guide USAID/Kosovo programming going forward.
+
+By including a gendered lens in our information integrity and resilience programming, USAID
+not only can ensure that women everywhere are fully able to participate in public life but can
+also strengthen our response to authoritarian information manipulation, thus strengthening
+democracy and development outcomes around the world.
+
+
+
+Further reading:
+   ●​ Gendered disinformation and its implications for the right to freedom of expression:
+       Report of the Special Rapporteur on the promotion and protection of the right to
+       freedom of opinion and expression
+   ●​ Monetizing Misogyny: Gendered Disinformation and the Undermining of Women’s
+       Rights and Democracy Globally
+   ●​ Monetizing Misogyny Country Reports
+
+===== page 4 [text layer] =====
+●​ Technology-facilitated gender-based violence as an attack on women’s public
+   participation: Review of global evidence and implications
+●​ Best Practice Forum on Gender and Digital Rights: Exploring the Concept of Gendered
+   Disinformation
+●​ The International Foundation for Electoral Systems’ Violence Against Women in Elections
+   Online tool
+●​ Addressing Online Disinformation and Misogyny, NDI

@@ -1,0 +1,54 @@
+===== page 1 [text layer] =====
+                       DRAFT – Suggested Typology for USAID Counter-MDM Programs
+                                        Developed by NORC 6/16/2023
+I. Media organizational and        II. Improving citizen       III. Understanding and        IV. Strategic Communications
+systemic development               engagement with media       Exposing MDM
+Media Development - Complex        Media Literacy & Public     Research - Undertaken to      Alternative Narratives -
+support to independent media       Education - Practices that understand the prevalence, Communications efforts that
+(includes legal and regulatory,    allow people to access,     networks, dynamics, or        seeks to help audiences find
+newsroom support, safety /         critically evaluate, and    perceptions of information    common ground independently
+security, participation, etc.)     create or manipulate media. disorder, or to independently from fact/counter-fact debates
+                                                               inform MEL of interventions that overwhelm the political
+                                                                                             and social dialogues. These
+                                                                                             programs may aim to foster
+                                                                                             attitudinal change, for
+                                                                                             example around EU accession.
+
+
+Legal and Regulatory - Suport Fact-Checking - corrects        Media-Monitoring -
+to Government or Civil Society to false or misleading claims, analyzes news coverage and
+ensure international and          thereby helping citizens    narratives to understand
+democratic norms and principles discard false claims in favor what citizens are seeing.
+of FoE, FoAssociation, FoAI, and of objectively true          Fact-Checking can fit here if
+HR are respected. Included        information.                it serves a monitoring
+under media development.                                      purpose, creating data for
+                                                              situational awareness or
+                                                              academic purposes.
+
+Support for independent high-
+quality content - Financial
+support for media outlets, the
+provision of audience research,
+or other resources used to
+directly increase the supply of
+high-quality independent
+content. Includes investigative
+journalism.
+
+Platform Accountability -
+Actions to compel social media
+platforms to take responsibility
+and be accountable for their
+own actions to manipulate, rank,
+filter, moderate and take down
+content or user accounts.
+Rarely appeared in NORC's
+analysis.
+
+                               V. Disinformation Hubs - Increase capacity across several areas.
+
+Figure X. Suggested Typology for USAID MDM Programming. The entries in each column are adapted from the previous
+typology, but some activities have been combined or split. For example, support for content creation is both separated from media
+development and combined with investigative journalism, while fact-checking and media-monitoring have been disaggregated.
+“Disinformation hubs” are placed along the bottom of all columns because capacity-building networks are applicable to many
+program areas.

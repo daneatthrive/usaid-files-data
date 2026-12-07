@@ -1,0 +1,220 @@
+===== page 1 [text layer] =====
+AI, Information Integrity, and Threats to Global Development
+
+Artificial intelligence (AI) is revolutionizing the way knowledge is produced and disseminated,
+and not always for the better. AI can impact the information ecosystem in two important ways:
+false or misleading information can be produced at rapid speed using new AI technologies, and
+algorithmic amplification of misleading content can be more easily scaled. AI-powered
+misleading content is particularly concerning in contexts with pre-existing political and social
+tensions, fragile institutions, or limited media and digital literacy.
+
+New AI technologies—such as large language models (LLMs)1 and image/video
+generators—may lower the threshold for scaling persuasive misleading information campaigns,
+allowing even actors with limited funding and resources to wield considerable influence within
+the digital sphere. As these tools become more accessible and sophisticated, the potential for
+malicious actors to manipulate public opinion and undermine democratic processes grows in
+parallel. And in an era of increasing global interconnectedness, the ramifications of AI-enabled
+content extend far beyond the borders of any single nation, threatening to destabilize entire
+regions and hinder progress on critical issues such as public health, economic development,
+and social cohesion. Given the challenge this poses to USAID’s mission and our ability to meet
+the goals in the USAID AI Action Plan, the question is: How can USAID and other development
+actors respond?
+
+Information Integrity in the 21st Century
+
+LLMs have the ability to generate human-like text, which can be used to create convincing
+social media posts or fabricate seemingly credible news articles. While the developers of the
+most widely-used large language models (LLMs) have implemented iterative training methods2
+to discourage the generation of offensive or misleading content, these safeguards are not
+foolproof.
+
+The first reason for this is that these models are inherently probabilistic: they are trained on data
+from across the internet, and using that data they probabilistically produce the next word in a
+string of text. There is a vast amount of misleading or offensive content on the internet, and this
+content can therefore be reflected in the LLMs output.
+
+The other reason LLMs can produce misleading content is that a determined user can employ
+various prompting techniques to manipulate these models into producing false but believable
+information—in other words, circumnavigating the safeguards the developers put in place.
+
+
+
+
+1
+  Large language models (LLMs) are computer programs trained on massive amounts of text data. They can
+generate realistic and coherent text, translate languages, write different kinds of creative content, and answer
+questions when prompted by a user. ChatGPT, Llama, Claude, and Gemini are all examples of LLMs.
+2
+  Developers typically use a technique called “reinforcement learning with human feedback” wherein the model
+makes a prediction about the next text in a sentence, and a human provides a rating based on how the model
+performed. The model uses this rating to improve on subsequent tasks.
+
+===== page 2 [text layer] =====
+The safeguards also vary between models. For example, there are different challenges posed
+by commercial, proprietary models versus open-source AI models. Open-source LLMs (e.g.
+Meta’s Llama) provide varying degrees of transparency and opportunity for collaboration in
+detecting and mitigating false information, but their accessibility also lowers the barrier for bad
+actors to generate convincing misleading content. Proprietary LLMs (e.g. OpenAI’s ChatGPT)
+may offer stricter controls and better detection and mitigation of misleading content, but their
+lack of transparency can make it difficult to assess their effectiveness.
+
+Apart from language generation AI models, there are also AI models that can create images or
+videos. Just as LLMs can produce convincing text, image generators can produce plausible but
+completely fabricated audio, images, or videos of people and events—sometimes called
+“deepfakes.”
+
+In the US, for example, deepfake audio of President Biden was sent to the phones of thousands
+of voters in an attempt to suppress voting in the Presidential primary election. In India,
+AI-generated videos went viral with criticisms of Prime Minister Narendra Modi. In Moldova, a
+deepfake video of Moldovan President Maia Sandu promoting a pro-Russian candidate went
+viral on Facebook, and was seen by more than one million users. Finally, in the days before the
+Presidential election in Slovakia, AI-generated audio was released that purportedly showed one
+of the candidates describing how he would rig the election. Though each of these deepfakes
+were swiftly debunked, they suggest an increase in usage of AI to sow political discord or
+interfere with elections.
+
+Importantly, it’s not clear that deepfakes or other AI-generated information have swayed voters
+in recent elections, or that public opinions were substantially changed. This is possibly because
+of subsequent media coverage and fact-checking, or because voters already have their minds
+made up by the time they show up at the ballot box. And, while these particular deepfakes were
+quickly debunked, there may be other instances where deepfakes go largely unnoticed, or
+where journalists do not have the capacity or expertise to cover the story. As AI generated
+content becomes more realistic (and easier to create), we should expect a notable uptick in
+examples like these—both to harm political rivals and sow discord, or also to portray oneself in
+a favorable light. At the same time, the very existence of deepfakes poses a potential benefit to
+disingenuous political actors: sometimes called the “Liar’s Dividend,” deepfakes could allow
+these political actors to claim that “the AI did it” if a legitimate but unfavorable image or video
+comes into public view.
+
+Text and image generators pose other challenges to the information ecosystem. Social media
+bots have been in use for decades, but they may be more effective at spreading targeted
+messaging in the AI era. By automating the creation and management of fake social media
+accounts with AI-generated pictures and content, misleading information campaigns can reach
+a wider audience with a more convincing set of narratives, making the campaign harder to
+detect and thwart. At the same time, AI could also be used to target individuals who may be
+susceptible to certain political messages. By leveraging vast amounts of personal data and
+employing sophisticated algorithms, malicious actors could micro-target individuals with
+personalized misleading content based on their online behavior, demographics, and
+
+===== page 3 [text layer] =====
+psychographic profiles. While this was always possible on a small scale using human
+investigators, vast swaths of online data and sophisticated AI tools could allow this at scale.
+This tactic may be especially effective in countries where data privacy regulations may be weak
+or non-existent.
+
+Intersecting Vulnerabilities
+
+Several factors converge to leave LMICs exposed to the dangers of AI-fueled misleading
+content. Limited media literacy in some populations creates fertile ground for deception. Where
+media literacy is low, individuals may be less equipped to recognize AI-enabled misleading
+content techniques, or more likely to believe plausible but false content. At the same time,
+under-resourced or politically pressured fact-checking initiatives, investigative journalism, and
+regulatory bodies may limit a nation's ability to mount an effective counteroffensive.
+
+Misleading content of all kinds also finds an easy target in societies with existing social and
+political tensions. Text and image generation systems do not necessarily pose a new threat
+altogether; rather, they increase existing risks due to the speed and scale that misleading
+content could be produced in already fragile environments.
+
+These threats to the information ecosystem can touch on many domains of concern in global
+development. In public health, AI-generated misinformation about vaccines, bogus cures, and
+disease origins directly undermine public health campaigns. Elections, the cornerstone of
+democratic societies, are another primary target for manipulation. The possibility of deepfakes
+discrediting candidates can shake faith in electoral processes, especially in young or fragile
+democracies.
+
+The Role of Tech in Hardening the Information Ecosystem
+
+Used responsibly, AI may itself be a tool for addressing false or misleading content online.
+
+For example, AI algorithms could be trained on large datasets of verified facts and previously
+debunked claims. These tools can then automatically scan online content, compare claims
+against the knowledge base, and flag statements that appear to be false or misleading. For
+example, if an article claims "COVID-19 vaccines contain microchips," the AI could quickly
+check this against a database of known vaccine misinformation and alert human fact-checkers.
+
+AI could also analyze patterns of activity across social media accounts to identify signs of
+coordinated inauthentic behavior online. This could involve techniques like anomaly detection
+(finding accounts that behave differently from genuine users), network analysis (mapping
+connections between accounts to identify coordinated networks), and sentiment analysis
+(detecting inflammatory language or sudden shifts in messaging). However, these techniques
+may prove challenging in low-resource languages and cultural contexts where AI models may
+struggle to understand nuanced meanings and local references. Fact-checking organizations
+like MythDetector in Georgia have begun experimenting with generative AI to detect and
+counter harmful information on digital platforms. Still, even here, human expertise remains
+crucial in verifying and contextualizing flagged content.
+
+===== page 4 [text layer] =====
+Researchers are also investigating how decentralized ledgers (e.g. blockchains) could help
+track the provenance of digital content. For example, when a piece of content is created, a
+unique digital signature could be generated and recorded on a decentralized ledger, along with
+data about the content's authorship, timestamp, and any subsequent modifications. This allows
+the content's provenance to be transparently tracked and verified, making it harder to pass off
+altered or misleading content as authentic. Yet, as with any technological fix, blockchain
+provenance tracking is not a complete solution—it relies on the accuracy of the initial data
+entered, and does not prevent the creation of false or misleading content in the first place.
+Additionally, widespread adoption of blockchain provenance tracking would require significant
+buy-in and coordination across industries.
+
+To combat deepfakes, researchers are developing AI algorithms trained on large datasets of
+real and fake media to identify the subtle artifacts and inconsistencies that are hallmarks of
+deepfakes. For example, deepfake videos or images of humans often have unnatural eye
+blinking patterns, inconsistent skin tones, or flickering around the edges of transposed faces. An
+AI detector could analyze a video frame-by-frame, looking for these anomalies and producing a
+"fakeness" score. However, deepfake creators are constantly improving their methods, so
+detection AI must continually evolve as well.
+
+AI-generated content could also be “watermarked” using techniques that imperceptibly alter the
+data to embed a unique digital signature. This could allow AI-generated text, images, or videos
+to be quickly identified. However, watermarking is not foolproof. Sophisticated actors may be
+able to remove or alter the watermarks. Additionally, watermarking requires buy-in from the AI
+companies creating the models, as well as standards for watermark implementation and
+detection that don't currently exist.
+
+At the same time, technological fixes are unlikely to prove successful without the hard work of
+institution building. Bolstering local institutions like AI forensics, investigative journalism,
+independent media, and fact-checking organizations, particularly those with a regional focus, is
+paramount. Media literacy training should teach citizens how to identify the hallmarks of AI
+manipulation and understand how existing societal biases and division can be exploited. Where
+digital divides persist, alternative information delivery methods like SMS fact-based updates,
+radio broadcasts, and engagement with community leaders remains vital.
+
+Models of regional cooperation, such as Africa Check's collaborative cross-border fact checking
+and Fact Space West Africa (among many others) offer promising approaches for LMICs. By
+facilitating knowledge sharing, resource pooling, and an understanding of how false and
+misleading content transcends borders, these initiatives can help build resilience against it.
+
+While some global tech companies have recently pledged to combat AI-driven election
+interference, the voluntary nature of these commitments underscore the need for more
+comprehensive, multi-stakeholder action. As the world grapples with this evolving information
+landscape, investing in local institutions, fostering regional cooperation, and promoting media
+and digital literacy are all avenues to safeguard against the misuse of AI as a tool for disruption
+and division.
+
+===== page 5 [text layer] =====
+Resources, Illustrative Organizations, and Further Reading
+
+   ●​   Duke Reporters Lab
+   ●​   Google Jigsaw
+   ●​   Truepic
+   ●​   Microsoft Video Authenticator
+   ●​   News Provenance Project
+   ●​   Coalition for Content Provenance and Authenticity
+   ●​   Atlantic Council Digital Forensic Lab
+   ●​   Rest of World 2024 AI Elections Tracker
+   ●​   Africa Check (South Africa)
+   ●​   Chequeado (Argentina)
+   ●​   DataLeads (India)
+   ●​   Tattle (India)
+   ●​   Boom (India)
+   ●​   Verificado (Mexico)
+   ●​   StopFake (Ukraine)
+   ●​   Raskrinkavanje (Eastern and Southern Europe)
+   ●​   New Naratif (Southeast Asia)
+   ●​   Vera Files (Philippines)
+   ●​   Meeden
+   ●​   First Draft News
+   ●​   Internews
+   ●​   International Fact-Checking Network
+   ●​   PesaCheck (Africa)
+   ●​   Global Disinformation Index

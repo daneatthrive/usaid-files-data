@@ -1,0 +1,311 @@
+===== page 1 [text layer] =====
+                                                                                                       1
+
+
+                             The Economics of Dis- and Misinformation
+                                        Michael Wyzan
+                                           DRG/GTT
+                                          May 8, 2024
+
+Within the larger topic of the economics of dis- and misinformation, one can delineate two broad
+strands of work. The first looks at the cost, to either private sector entities or sectors or the public
+sector, of the phenomenon. The second is concerned with the underlying economics of the
+phenomenon itself, along with how policymakers might use such insights to reduce its incidence.
+
+Questions
+
+    1. How expensive is dis- and misinformation for the economy? How reliable are existing
+       estimates of this cost?
+    2. What aspects of current economic arrangements in leading developed economies are
+       conducive to the dissemination of dis- and misinformation? What can and should
+       policymakers do to address this problem?
+
+Costs of Dis- and Misinformation
+Turning to the first question, there have reportedly been large losses to individual losses to
+individual stocks and to market indices arising from either false general/political news items or
+ones about individual company’s financial state or leadership.1 At the overall societal level, one
+can site an estimated tripling of measles cases in the UK (p. 7) attributable to anti-vaxxers’
+postings on social media; in the U.S. vaccine-preventable diseases in adults carry a $9 billion
+price tag.
+
+At the enterprise level, reputation management has become a challenge for many brands, with,
+for example, the Karri Twist Indian restaurant in London having to deal in 2017 with allegations
+on a prank news site that it was serving human meat, leading to a 50 percent drop in revenue;
+Starbucks refuting claims on 4Chan the same year that it was giving out free drinks to
+undocumented immigrants; and Coca-Cola and Nestle having to deny a claim in 2016 in Correio
+do Brasil that they were privatizing a 1.2 million square kilometer aquifer lying beneath Brazil,
+Argentina, Paraguay, and Uruguay.
+
+Ryan et al. (2020) make one of the more comprehensive and thoughtful attempts to look at the
+economic ramifications of “disinformation” on a business sector in their study of genetically
+modified organisms.2 They study the incidence in the GMO domain of what they term “science
+1
+  Among numerous examples of disinformation’s financial consequences for companies, one can cite the
+$4 billion decline in the value of the shares of the Ethereum company that took place in June 2017 when
+the troll site 4Chan falsely reported that Ethereum founder Vitalik Buterin had died in an automobile
+accident.
+2
+  Ryan, Camille D., Andrew J. Schaul, Ryan Butner, and John T. Swarthout, “Monetizing disinformation
+in the attention economy: The case of genetically modified organisms (GMOs),” European Management
+Journal, 38, 1 (February 2020), pp. 7-18. “Disinformation” is in quotation marks here because the authors
+at the timing of writing were all employees of Bayer Crop Science or Monsanto, two companies whose
+interests were harmed by anti-GMO activity. It is not obvious that every story that provides negative
+information about GMOs is false, much less deliberately so.
+
+===== page 2 [text layer] =====
+                                                                                                       2
+
+
+by media [, which] is the use of various online platforms to share non-peer reviewed and to assert
+unsubstantiated claims as scientific facts.” The authors conduct a quantitative analysis of 94,993
+unique online articles between 2009 and 2019. They find that “alternative health and pro-
+conspiracy sites were more active in their publication of content than [conventional] media
+outlets,” and that former had higher median Evergreen Scores (i.e., their impact on public
+perception and coverage lasted longer). Although the authors do not provide an aggregate cost
+estimate on the industry from this “disinformation,”3 they cite the cost in human lives from
+getting vital products to market; shelved or unrealized innovation; loss of important research due
+to vandalization of field trials, and the waste of money, time, and animals in unnecessary testing
+of products already proven to be safe.
+
+Reliable aggregate estimates of the damage that dis- and misinformation cause are difficult to
+find. In 2019, the University of Baltimore and the cybersecurity firm CHEQ produced the most
+comprehensive estimates to date of these costs, coming up with the widely cited figure of an
+annual spend of $78 billion to deal with “fake news.” They derive this figure as the sum of the
+following:
+
+       Stock market losses and volatility--$39 billion
+       Financial misinformation in the U.S. alone--$17 billion
+       Reputation management--$9.54 billion
+       Public health misinformation in the U.S. alone--$9 billion
+       Online platform safety--$3 billion
+       Political spend--$400 million
+       Brand safety--$250 million
+
+Unfortunately, the figures above have such diverse definitions that summing them yields a figure
+that is difficult to interpret. While the first bullet refers to (ephemeral) stock volatility, other
+items on the list pertain to the cost of dealing with a problem (e.g., reputation management or
+brand safety), the practical consequences of false information (e.g., the health costs of having to
+treat non-vaccinated individuals), or the actual amount spent to produce the false information
+(e.g., false election-related political advertising).
+
+Moreover, specific incidents often raise conceptual and measurement issues. Take, for example,
+the $341 billion drop in the S&P 500 that occurred in December 2017 after ABC inaccurately
+reported that National Security Advisor Michael Flynn would testify against President Trump
+about contacts with Russian government officials. The $341 billion loss was entirely on paper
+and was largely reversed the next day. A mistaken story from a reputable news outlet may
+seemingly meet the definition of misinformation. However, it is not clear whether one should
+add the costs associated with dealing with it into aggregate figures aimed at portraying a
+widespread and growing problem.
+
+On the other hand, these estimates are likely to be understated in certain spheres. For example,
+CHEQ notes (p. 6) “if we consider the indirect and secondary costs of fake news…, the price
+paid is likely to be far higher. These costs can contribute to loss of faith in institutions, and costs
+3
+ They cite a cost of 15 million euros for unnecessary studies and reviews under the European Union’s
+GMO Risk Assessment and Communication of Evidence program.
+
+===== page 3 [text layer] =====
+                                                                                                    3
+
+
+required to correct misinformation. In some cases, fake news may even lead to violence, while
+the flow of misleading propaganda drives out positive and constructive news causing damage to
+political decision-making.”
+
+Underlying Economics of Dis- and Misinformation
+
+The economics of information has long been of theoretical interest to economists. An enormous
+economic literature has sprung from George Akerlof’s classic 1970 article, “The market for
+‘lemons’: Quality uncertainty and the market mechanism.”4 The focus of that paper was on
+information asymmetry, whereby one party to a transaction or other arrangement – say, the buyer
+vs. the buyer of a used car, the prospective employee vs. the employer job interviewer – has
+different information from the other(s).
+
+As amply demonstrated recently by Stiglitz and Kosenko (2024a)5, allowing for asymmetric
+information helps explain phenomena, such as advertising and hirers’ preferences for recruits
+with higher levels of and more prestigious educations, that would be inexplicable in a world
+without it. It also explains the existence of several common social problems, such as moral
+hazard and adverse selection. Both problems arise in insurance markets where the insured know
+more about how risky s/he is than the insurer does.
+
+The work cited above refers to information communicated indirectly – i.e., through actions –
+rather than directly among actors; typically, there is insufficient information available to at least
+one of the parties. On the other hand, in recent years, there has been considerable concern about
+a situation where there is too much information, “especially if this information is produced
+strategically or is subject to manipulation, [which] can undermine both markets and democratic
+mechanisms” (Stiglitz and Kosenko, 2024b, p. 2).6
+
+Although theoretical economic research on directly communicated information is rather recent,
+relevant work by Nobel Laureate and Turing Prize winner Herbert Simon published in 19717 is
+worth mentioning. Simon argues the following:
+
+    In an information-rich world, the wealth of information means a dearth of something else: a
+    scarcity of whatever it is that information consumes…It consumes the attention of its
+    recipients. Hence a wealth of information creates a poverty of attention and a need to
+    allocate the attention efficiently among the overabundance of information sources that might
+    consume it.
+
+4
+  Akerlof, George A. “The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism,”
+Quarterly Journal of Economics 84(3):488–500; 1970.
+5
+  Joseph E. Stiglitz and Andrew Kosenko, “The Economics of Information in a World of Disinformation:
+A Survey Part 1 Indirect Communication,” National Bureau for Economic Research, Working Paper
+32049, January 2024.
+6
+  Joseph E. Stiglitz and Andrew Kosenko, “The Economics of Information in a World of Disinformation:
+A Survey Part 2 Direct Communication,” National Bureau for Economic Research, Working Paper 32050,
+January 2024
+7
+  Simon, Herbert A., “Designing Organizations in an Information-Rich World,” in M. Greenberger (ed.),
+Computers, Communication, and the Public Interest. Baltimore: Johns Hopkins Press, 1971, pp. 38-72.
+
+===== page 4 [text layer] =====
+                                                                                                            4
+
+
+Later writers have refined this line of thought to include the concept of the “attention economy”:
+research in several academic fields suggests that humans have limited cognitive resources to use
+at a given time. Human attention is a scarce commodity and the attention economy a competitive
+market with low barriers to entry—sharing something on social media is virtually cost-free.8
+Simon was perhaps the first to recognize explicitly that attention, not the technical capacity of
+production or the availability of physical or human resources, as in other sectors, is the scarce
+resource in information-related transactions. Kelly notes that
+
+        The internet is a copy machine…Every bit of data ever produced on any computer is copied
+        somewhere. The digital economy is run on a river of copies. Unlike the mass-produced
+        reproductions of the machine age [e.g., books or photocopies], these copies are not just
+        cheap, they are free.
+
+Not surprisingly, therefore, social media companies are particularly concerned with the
+“engagement” of the users of their platforms, where engagement is defined as liking, sharing,
+commenting, following, and so on.9 If more sensational and dubious stories are likely to get more
+hits the incentive exists not only for such companies to disregard false or harmful information
+but seemingly even to encourage it. As noted by Anderson, Ceylan, and Wood on phys.org,
+
+        Given the design of social media sites, users form habits to automatically share the
+        most engaging information regardless of its accuracy and potential harm. Offensive
+        statements, attacks on out groups and false news are amplified, and misinformation often
+        spreads further and faster than the truth.10
+
+The importance that advertising plays in those companies’ business models only heightens these
+tendencies. The most obvious manifestation of this phenomenon is cost per click advertising, a
+common payment model that charges advertisers each time someone clicks on their
+advertisement.
+
+An additional factor worth considering is the highly oligopolistic nature of the social media
+market, which is dominated by a few large companies. Admittedly, most of them devote
+considerable attention to content moderation, using algorithms to evaluate content as to its
+relevance (to a user’s needs) and quality (objective and subject properties).11 On the other hand,
+the highly concentrated structure of this market is itself problematic. As noted by Stiglitz and
+Kosenko (2024b, pp. 30-31)
+
+8
+  As noted by Stiglitz and Kosenko (2024b, p. 29), if the cost of the verification of information were zero,
+“false messages would have not impact. But, in practice, there are costs, e.g. of attention diverted from
+elsewhere.”
+9
+  For a detailed definition of how social media companies view engagement, see On Risk Assessment and
+Mitigation for Algorithmic Systems — Integrity Institute, p. 14.
+10
+   The discussion here focuses on social media companies and their role in the “market” for dis- and
+misinformation. Other actors, including ones such as troll farms with explicitly malicious intent (or a
+willingness to further a cause regardless of the legal or ethical implications of the means of doing so), also
+benefit from the nature of engagement.
+11
+     On Risk Assessment and Mitigation for Algorithmic Systems — Integrity Institute, p. 10).
+
+===== page 5 [text layer] =====
+                                                                                                       5
+
+
+         Market power in the media…gives those with the wealth and the desire to control dominant
+         media the power to shape the social narrative…in ways which affect the interpretation of
+         data…And when there is insufficient media diversity, the ability to counter the narrative is
+         limited…But even with media diversity…polarization effects…mean that even if there are
+         outlets providing counter-narratives and “true” facts, their impacts may be limited.
+
+Moreover, licensed radio and television broadcasters were subject to the Fairness Doctrine
+(1949-87), which required them to present fair and balanced coverage of issues and to provide
+equal airtime to opposing candidates for public office. However, Section 230 of the 1996
+Communications Decency Act shields social media platforms from liability for what they transit
+across their platforms.
+
+There is a nascent theoretical economics literature on mis- and disinformation. Several aspects of
+this phenomenon have attracted economists’ attention, including the following:
+
+         the rationality conundrum: if a rational individual would evaluate the accuracy of
+          information and update his/her prior beliefs, and, if information from a source that has
+          repeatedly provided mis- and disinformation would lose credibility, why is the
+          phenomenon so persistent and widespread? As pointed out, for example, by Hoff and
+          Stiglitz, this stereotypical way of thinking among economists ignores how people process
+          information and the evolution of ways of thinking (e.g., from holding racist beliefs to the
+          widespread view that such beliefs are wrong).12
+
+         the market power of the media: market power is different in the media from in other
+          economic sectors: “while most US media industries appear relatively competitive
+          according to standard market-based definitions, this does not translate into individual-
+          level diversity in news consumption: a large share of the electorate get their political
+          information from a small number of news sources, typically television networks.”13
+
+         the market for misinformation: the notion is that there is both a supply and a demand
+          for misinformation; the equilibrium prevalence of misinformation reflects the incentives
+          of both those who generate it and those who consume and pass it on. Paradoxically, if
+          policies reduce the profitability of peddling false information, users’ verification
+          incentives are weakened because news items are now more likely to be truthful, resulting
+          in more misinformation. The implication is that combatting misinformation requires
+          policy measures on both sides of the “market.”14
+
+         the depth and breadth of social networks: scholars have also examined “how people
+          learn as a function of their networks when information is subject to mutation, deliberate
+          manipulation, and transmission failure…Learning depends on the depth and breadth of a
+
+12
+   See Hoff, Karla, and Joseph E. Stiglitz, “Equilibrium Fictions: A Cognitive Approach to Societal
+Rigidity,” American Economic Review 100 (May 2010): 141-146.
+13
+   Andrea Prat, “Media Power,” Journal of Political Economy 126 (4): 1747-83.
+14
+   Gonzalo Cisternas and Jorge Vásquez, “Misinformation in Social Media: The Role of Verification
+Incentives,” Staff Report, Federal Reserve Bank of New York, No, 1028, February 2023. Their argument
+applies directly to misinformation but seems equally applicable to disinformation as well.
+
+===== page 6 [text layer] =====
+                                                                                                               6
+
+
+        person’s social network” Work along these lines has found that “limits on how many
+        times messages can be forwarded or the number of others to whom message can be
+        forwarded increase the number of true versus fake messages circulating in a network.”
+
+Conclusions
+Ways to approach this thorny problem typically call for additional or better government
+regulation. To most authors, this is clearly not a “market” where efficient or socially desirable
+outcomes are likely to emerge on their own from the operation of market forces. Stiglitz and
+Kosenko (2024b, p. 35) note that “what is privately profitable may not be socially desirable,
+governments are engaged in designing rules and regulations,…taking into account how private
+actors will respond, including with respect to actions related to information.”
+
+In practice, the design and implementation of government regulation is unusually challenging in
+this sphere due to both the enormous volume of information flowing continuously through social
+media and other information channels and the rapidly changing nature of technology. It seems
+inevitable that much of the burden of attempting to limit adverse social outcomes will fall on
+social media companies. For example, they are presumably the best placed to restrict the depth
+and breadth of the sharing of messages in the manner recommended by Jackson et al. A given
+technical fix, such as that one, may have desirable effects. However, we have seen that false sensational
+information tends to garner more engagement than verifiable facts and that online advertising is at the
+heart of the sector’s business model. Such sectoral peculiarities suggest that public sector vigilance is in
+order, even in the absence of detailed and evolving government regulation of the sector.
+
+To conclude this section, recall Cisternas and Vásquez’s theoretical demonstration that reducing the
+prevalence of misinformation requires measures on both the supply and demand sides of the market.
+From USAID’s point of view, and especially that of its field missions, the latter seems more directly
+relevant. Training, particularly, for USAID field staff, implementing partners, and selected local
+population groups – say, beneficiaries of programs supporting civil society – on how to identify and deal
+with dis- and misinformation would be beneficial. As noted by Stiglitz and Kosenko (2024b, p. 27), the
+conventional economic notion of (Bayesian) rationality, whereby an actor updates his/her prior view on
+an issue with as new information becomes available, does not apply well to the world of social media and
+(often, non-factual) advertising. Rather, the sphere of behavioral economics, which examines the
+the psychological, cognitive, emotional, cultural and social factors involved in the decisions of
+individuals or institutions, seems more promising in this regard. The design of gaming situations around
+information flows for use at USAID training events is a promising way forward.

@@ -1,0 +1,859 @@
+===== page 1 [text layer] =====
+                                           Google Vault - upcoming meeting with DA Coleman on disinformation
+
+
+upcoming meeting with DA Coleman on disinformation
+vzakem@usaid.gov Vera Zakem                              Thursday, August 18, 2022 at 8:00:00 AM Eastern Daylight Time
+To: aplitt@usaid.gov, ayastishock@usaid.gov, emckee@usaid.gov, dputman@usaid.gov Diana Putman,
+mescobari@usaid.gov Marcela Escobari, mabarry@usaid.gov Maura Barry, kfickenscher@usaid.gov Karl Fickenscher,
+scharles@usaid.gov, agawande@usaid.gov, rjenkins@usaid.gov Robert Jenkins, msumilas@usaid.gov Michele Sumilas,
+jherman@usaid.gov Jodi Herman, jvoorhees@usaid.gov John Voorhees
+Cc: jowalsh@usaid.gov Johnny Walsh, drg.troika@usaid.gov DRG Troika, dblack@usaid.gov David Black,
+emgreen@usaid.gov Emily Green, mkaran@usaid.gov Meral Karan, lakirby@usaid.gov Lauren Kirby, dparzik@usaid.gov
+Diana Parzik
+
+ Dear All,
+
+
+ We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's
+ efforts to address disinformation. By way of background and for those who I have not had a
+ chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for
+ Tech and Democracy to help lead the Agency’s efforts on digital democracy and combating
+ mis/dis/malinformation.
+
+ The purpose of this meeting will be to begin a discussion on how the Agency can better respond to
+ the ever growing threat of disinformation, and share more information about the “Information
+ Resilience Council” we are seeking to stand up. The Administrator has urged us to explore such a
+ Council as quickly as possible, and you will all receive an Action Memo for clearance in the next
+ week or two proposing its basic parameters. After initial introductions and opening remarks from
+ DA Coleman, I will provide an overview of key lines of effort and initiatives we hope this Council will
+ take on and coordinate across the Agency. We will then open the floor to your insights and
+ questions.
+
+ As this process gets underway, we would like to request your input on the following items:
+
+        Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly senior
+        level meetings like this one.
+        Consider who in your Bureau at the technical level who can give a portion of their time
+        to participate in the working group that will carry out much of the Council’s substantive
+        work.
+        Consider what the main challenges to your bureau are related to this issue, and how an
+        optimal Council might meaningfully address them.
+
+
+ Thanks so much, and please let me know if you have any questions!
+
+ Vera
+
+
+kfickenscher@usaid.gov Karl Fickenscher                      Thursday, August 18, 2022 at 9:26:50 AM Eastern Daylight Time
+To: jowalsh@usaid.gov Johnny Brendan Walsh
+
+ Johnny
+
+    Further to Vera’s message below, who are you thinking of as the senior POC for DRG, and would that be the same or
+ an additional person for the rest of DDI? Would Vera be the POC for the former, or you, Ro or someone else?
+
+
+                                                                                                                        1/15
+
+===== page 2 [text layer] =====
+                                       Google Vault - upcoming meeting with DA Coleman on disinformation
+---------- Forwarded message ---------
+From: Vera Zakem <vzakem@usaid.gov>
+Date: Thu, Aug 18, 2022 at 08:00
+Subject: upcoming meeting with DA Coleman on disinformation
+To: <aplitt@usaid.gov>, <ayastishock@usaid.gov>, <emckee@usaid.gov>, Diana Putman <dputman@usaid.gov>,
+Marcela Escobari <mescobari@usaid.gov>, Maura Barry <mabarry@usaid.gov>, Karl Fickenscher
+<kfickenscher@usaid.gov>, <scharles@usaid.gov>, <agawande@usaid.gov>, Robert Jenkins <rjenkins@usaid.gov>,
+Michele Sumilas <msumilas@usaid.gov>, Jodi Herman <jherman@usaid.gov>, John Voorhees <jvoorhees@usaid.gov>
+CC: Johnny Walsh <jowalsh@usaid.gov>, DRG Troika <drg.troika@usaid.gov>, David Black <dblack@usaid.gov>, Emily
+Green <emgreen@usaid.gov>, Meral Karan <mkaran@usaid.gov>, Lauren Kirby <lakirby@usaid.gov>, Diana Parzik
+<dparzik@usaid.gov>
+
+
+Dear All,
+
+
+We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's
+efforts to address disinformation. By way of background and for those who I have not had a
+chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for
+Tech and Democracy to help lead the Agency’s efforts on digital democracy and combating
+mis/dis/malinformation.
+
+The purpose of this meeting will be to begin a discussion on how the Agency can better respond to
+the ever growing threat of disinformation, and share more information about the “Information
+Resilience Council” we are seeking to stand up. The Administrator has urged us to explore such a
+Council as quickly as possible, and you will all receive an Action Memo for clearance in the next
+week or two proposing its basic parameters. After initial introductions and opening remarks from
+DA Coleman, I will provide an overview of key lines of effort and initiatives we hope this Council will
+take on and coordinate across the Agency. We will then open the floor to your insights and
+questions.
+
+As this process gets underway, we would like to request your input on the following items:
+
+       Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly senior
+       level meetings like this one.
+       Consider who in your Bureau at the technical level who can give a portion of their time
+       to participate in the working group that will carry out much of the Council’s substantive
+       work.
+       Consider what the main challenges to your bureau are related to this issue, and how an
+       optimal Council might meaningfully address them.
+
+
+Thanks so much, and please let me know if you have any questions!
+
+
+Vera
+--
+Karl Fickenscher (he/him/his)
+USAID (Acting) Assistant Administrator,
+Bureau for Development, Democracy, and Innovation (DDI)
+(Office)              | (Mobile)                kfickenscher@usaid.gov
+
+
+
+                                                                                                                 2/15
+
+===== page 3 [text layer] =====
+                                              Google Vault - upcoming meeting with DA Coleman on disinformation
+
+
+
+
+jowalsh@usaid.gov Johnny Walsh                                Thursday, August 18, 2022 at 10:01:14 AM Eastern Daylight Time
+To: kfickenscher@usaid.gov Karl Fickenscher
+
+ Vera will be the overall lead on this effort, and DRG will pony up a few others to help staff the Working Group. It would be
+ wonderful if DDI could identify an additional person or two who might want to contribute to the latter - ITR would have
+ obvious areas of overlap, or perhaps someone from PSE might want to help work on disinfo-related outreach to tech
+ companies, or someone from the Education hub might be interested in discussions this group would likely have on
+ digital/media literacy and education, as examples off the top of my head.
+
+ On Thu, Aug 18, 2022 at 9:27 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+  Johnny
+
+        Further to Vera’s message below, who are you thinking of as the senior POC for DRG, and would that be the same
+    or an additional person for the rest of DDI? Would Vera be the POC for the former, or you, Ro or someone else?
+
+    ---------- Forwarded message ---------
+    From: Vera Zakem <vzakem@usaid.gov>
+    Date: Thu, Aug 18, 2022 at 08:00
+    Subject: upcoming meeting with DA Coleman on disinformation
+    To: <aplitt@usaid.gov>, <ayastishock@usaid.gov>, <emckee@usaid.gov>, Diana Putman <dputman@usaid.gov>,
+    Marcela Escobari <mescobari@usaid.gov>, Maura Barry <mabarry@usaid.gov>, Karl Fickenscher
+    <kfickenscher@usaid.gov>, <scharles@usaid.gov>, <agawande@usaid.gov>, Robert Jenkins <rjenkins@usaid.gov>,
+    Michele Sumilas <msumilas@usaid.gov>, Jodi Herman <jherman@usaid.gov>, John Voorhees
+    <jvoorhees@usaid.gov>
+    CC: Johnny Walsh <jowalsh@usaid.gov>, DRG Troika <drg.troika@usaid.gov>, David Black <dblack@usaid.gov>,
+    Emily Green <emgreen@usaid.gov>, Meral Karan <mkaran@usaid.gov>, Lauren Kirby <lakirby@usaid.gov>, Diana
+    Parzik <dparzik@usaid.gov>
+
+
+    Dear All,
+
+
+    We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's
+    efforts to address disinformation. By way of background and for those who I have not had a
+    chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for
+    Tech and Democracy to help lead the Agency’s efforts on digital democracy and combating
+    mis/dis/malinformation.
+
+    The purpose of this meeting will be to begin a discussion on how the Agency can better respond
+    to the ever growing threat of disinformation, and share more information about the “Information
+    Resilience Council” we are seeking to stand up. The Administrator has urged us to explore such
+    a Council as quickly as possible, and you will all receive an Action Memo for clearance in the
+    next week or two proposing its basic parameters. After initial introductions and opening remarks
+    from DA Coleman, I will provide an overview of key lines of effort and initiatives we hope this
+    Council will take on and coordinate across the Agency. We will then open the floor to your
+    insights and questions.
+
+    As this process gets underway, we would like to request your input on the following items:
+
+          Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly senior
+          level meetings like this one.
+          Consider who in your Bureau at the technical level who can give a portion of their
+          time to participate in the working group that will carry out much of the Council’s
+          substantive work.
+                                                                                                                                3/15
+
+===== page 4 [text layer] =====
+                                               Google Vault - upcoming meeting with DA Coleman on disinformation
+
+            Consider what the main challenges to your bureau are related to this issue, and how
+            an optimal Council might meaningfully address them.
+
+
+   Thanks so much, and please let me know if you have any questions!
+
+
+   Vera
+   --
+   Karl Fickenscher (he/him/his)
+   USAID (Acting) Assistant Administrator,
+   Bureau for Development, Democracy, and Innovation (DDI)
+   (Office)                   | (Mobile)                 | kfickenscher@usaid.gov
+
+
+
+
+ --
+ Johnny Walsh
+ Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+ U.S. Agency for International Development
+
+
+                                                                      Thursday, August 18, 2022 at 10:23:41 AM Eastern Daylight
+kfickenscher@usaid.gov Karl Fickenscher
+                                                                                                                         Time
+To: jowalsh@usaid.gov Johnny Walsh
+
+ Thanks!      I assume that this question also will be part of the discussion at tomorrow's meeting on MDM, correct?
+
+ Karl Fickenscher (he/him/his)
+ USAID (Acting) Assistant Administrator,
+ Bureau for Development, Democracy, and Innovation (DDI)
+ (Office)                  | (Mobile)                  | kfickenscher@usaid.gov
+
+
+
+
+ On Thu, Aug 18, 2022 at 10:01 AM Johnny Walsh <jowalsh@usaid.gov> wrote:
+  Vera will be the overall lead on this effort, and DRG will pony up a few others to help staff the Working Group. It would
+  be wonderful if DDI could identify an additional person or two who might want to contribute to the latter - ITR would
+  have obvious areas of overlap, or perhaps someone from PSE might want to help work on disinfo-related outreach to
+  tech companies, or someone from the Education hub might be interested in discussions this group would likely have on
+  digital/media literacy and education, as examples off the top of my head.
+
+   On Thu, Aug 18, 2022 at 9:27 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+    Johnny
+
+          Further to Vera’s message below, who are you thinking of as the senior POC for DRG, and would that be the
+      same or an additional person for the rest of DDI? Would Vera be the POC for the former, or you, Ro or someone
+      else?
+
+      ---------- Forwarded message ---------
+      From: Vera Zakem <vzakem@usaid.gov>
+      Date: Thu, Aug 18, 2022 at 08:00
+      Subject: upcoming meeting with DA Coleman on disinformation
+      To: <aplitt@usaid.gov>, <ayastishock@usaid.gov>, <emckee@usaid.gov>, Diana Putman <dputman@usaid.gov>,
+      Marcela Escobari <mescobari@usaid.gov>, Maura Barry <mabarry@usaid.gov>, Karl Fickenscher
+      <kfickenscher@usaid.gov>, <scharles@usaid.gov>, <agawande@usaid.gov>, Robert Jenkins
+
+                                                                                                                              4/15
+
+===== page 5 [text layer] =====
+                                    Google Vault - upcoming meeting with DA Coleman on disinformation
+ <rjenkins@usaid.gov>, Michele Sumilas <msumilas@usaid.gov>, Jodi Herman <jherman@usaid.gov>, John
+ Voorhees <jvoorhees@usaid.gov>
+ CC: Johnny Walsh <jowalsh@usaid.gov>, DRG Troika <drg.troika@usaid.gov>, David Black <dblack@usaid.gov>,
+ Emily Green <emgreen@usaid.gov>, Meral Karan <mkaran@usaid.gov>, Lauren Kirby <lakirby@usaid.gov>, Diana
+ Parzik <dparzik@usaid.gov>
+
+
+ Dear All,
+
+
+ We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's
+ efforts to address disinformation. By way of background and for those who I have not had a
+ chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for
+ Tech and Democracy to help lead the Agency’s efforts on digital democracy and combating
+ mis/dis/malinformation.
+
+ The purpose of this meeting will be to begin a discussion on how the Agency can better
+ respond to the ever growing threat of disinformation, and share more information about the
+ “Information Resilience Council” we are seeking to stand up. The Administrator has urged us to
+ explore such a Council as quickly as possible, and you will all receive an Action Memo for
+ clearance in the next week or two proposing its basic parameters. After initial introductions and
+ opening remarks from DA Coleman, I will provide an overview of key lines of effort and
+ initiatives we hope this Council will take on and coordinate across the Agency. We will then
+ open the floor to your insights and questions.
+
+ As this process gets underway, we would like to request your input on the following items:
+
+        Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly
+        senior level meetings like this one.
+        Consider who in your Bureau at the technical level who can give a portion of their
+        time to participate in the working group that will carry out much of the Council’s
+        substantive work.
+        Consider what the main challenges to your bureau are related to this issue, and
+        how an optimal Council might meaningfully address them.
+
+
+ Thanks so much, and please let me know if you have any questions!
+
+
+ Vera
+ --
+ Karl Fickenscher (he/him/his)
+ USAID (Acting) Assistant Administrator,
+ Bureau for Development, Democracy, and Innovation (DDI)
+ (Office)              | (Mobile)                | kfickenscher@usaid.gov
+
+
+
+
+--
+Johnny Walsh
+
+                                                                                                            5/15
+
+===== page 6 [text layer] =====
+                                              Google Vault - upcoming meeting with DA Coleman on disinformation
+    Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+    U.S. Agency for International Development
+
+
+jowalsh@usaid.gov Johnny Walsh                                Thursday, August 18, 2022 at 10:39:26 AM Eastern Daylight Time
+To: kfickenscher@usaid.gov Karl Fickenscher
+
+ Yes, I can guarantee we will beg the various bureaus for stuckees.
+
+ On Thu, Aug 18, 2022 at 10:23 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+  Thanks! I assume that this question also will be part of the discussion at tomorrow's meeting on MDM, correct?
+
+    Karl Fickenscher (he/him/his)
+    USAID (Acting) Assistant Administrator,
+    Bureau for Development, Democracy, and Innovation (DDI)
+    (Office)                | (Mobile)                  | kfickenscher@usaid.gov
+
+
+
+
+    On Thu, Aug 18, 2022 at 10:01 AM Johnny Walsh <jowalsh@usaid.gov> wrote:
+     Vera will be the overall lead on this effort, and DRG will pony up a few others to help staff the Working Group. It
+     would be wonderful if DDI could identify an additional person or two who might want to contribute to the latter - ITR
+     would have obvious areas of overlap, or perhaps someone from PSE might want to help work on disinfo-related
+     outreach to tech companies, or someone from the Education hub might be interested in discussions this group would
+     likely have on digital/media literacy and education, as examples off the top of my head.
+
+      On Thu, Aug 18, 2022 at 9:27 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+       Johnny
+
+             Further to Vera’s message below, who are you thinking of as the senior POC for DRG, and would that be the
+         same or an additional person for the rest of DDI? Would Vera be the POC for the former, or you, Ro or someone
+         else?
+
+         ---------- Forwarded message ---------
+         From: Vera Zakem <vzakem@usaid.gov>
+         Date: Thu, Aug 18, 2022 at 08:00
+         Subject: upcoming meeting with DA Coleman on disinformation
+         To: <aplitt@usaid.gov>, <ayastishock@usaid.gov>, <emckee@usaid.gov>, Diana Putman <dputman@usaid.gov>,
+         Marcela Escobari <mescobari@usaid.gov>, Maura Barry <mabarry@usaid.gov>, Karl Fickenscher
+         <kfickenscher@usaid.gov>, <scharles@usaid.gov>, <agawande@usaid.gov>, Robert Jenkins
+         <rjenkins@usaid.gov>, Michele Sumilas <msumilas@usaid.gov>, Jodi Herman <jherman@usaid.gov>, John
+         Voorhees <jvoorhees@usaid.gov>
+         CC: Johnny Walsh <jowalsh@usaid.gov>, DRG Troika <drg.troika@usaid.gov>, David Black <dblack@usaid.gov>,
+         Emily Green <emgreen@usaid.gov>, Meral Karan <mkaran@usaid.gov>, Lauren Kirby <lakirby@usaid.gov>,
+         Diana Parzik <dparzik@usaid.gov>
+
+
+         Dear All,
+
+
+         We look forward to seeing you on Friday with DA Coleman, where we will discuss the
+         Agency's efforts to address disinformation. By way of background and for those who I have
+         not had a chance to meet yet, I joined the DRG Center about three months ago as the Senior
+         Advisor for Tech and Democracy to help lead the Agency’s efforts on digital democracy and
+         combating mis/dis/malinformation.
+
+         The purpose of this meeting will be to begin a discussion on how the Agency can better
+         respond to the ever growing threat of disinformation, and share more information about the
+
+                                                                                                                             6/15
+
+===== page 7 [text layer] =====
+                                            Google Vault - upcoming meeting with DA Coleman on disinformation
+
+        “Information Resilience Council” we are seeking to stand up. The Administrator has urged us
+        to explore such a Council as quickly as possible, and you will all receive an Action Memo for
+        clearance in the next week or two proposing its basic parameters. After initial introductions
+        and opening remarks from DA Coleman, I will provide an overview of key lines of effort and
+        initiatives we hope this Council will take on and coordinate across the Agency. We will then
+        open the floor to your insights and questions.
+
+        As this process gets underway, we would like to request your input on the following items:
+
+               Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly
+               senior level meetings like this one.
+               Consider who in your Bureau at the technical level who can give a portion of their
+               time to participate in the working group that will carry out much of the Council’s
+               substantive work.
+               Consider what the main challenges to your bureau are related to this issue, and
+               how an optimal Council might meaningfully address them.
+
+
+        Thanks so much, and please let me know if you have any questions!
+
+
+        Vera
+        --
+        Karl Fickenscher (he/him/his)
+        USAID (Acting) Assistant Administrator,
+        Bureau for Development, Democracy, and Innovation (DDI)
+        (Office)               | (Mobile)                  | kfickenscher@usaid.gov
+
+
+
+
+      --
+      Johnny Walsh
+      Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+      U.S. Agency for International Development
+
+
+ --
+ Johnny Walsh
+ Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+ U.S. Agency for International Development
+
+
+kfickenscher@usaid.gov Karl Fickenscher                     Thursday, August 18, 2022 at 10:41:32 AM Eastern Daylight Time
+To: jowalsh@usaid.gov Johnny Walsh
+
+ You need not beg if DA Coleman supports. Can I ask you to mention this at Monday's DAA meeting, as part of a read out
+ of the MDM discussion? That way every DAA can hear it first hand.
+
+ Karl Fickenscher (he/him/his)
+ USAID (Acting) Assistant Administrator,
+ Bureau for Development, Democracy, and Innovation (DDI)
+ (Office)               | (Mobile)                  | kfickenscher@usaid.gov
+
+
+
+                                                                                                                         7/15
+
+===== page 8 [text layer] =====
+                                           Google Vault - upcoming meeting with DA Coleman on disinformation
+
+
+
+
+On Thu, Aug 18, 2022 at 10:39 AM Johnny Walsh <jowalsh@usaid.gov> wrote:
+ Yes, I can guarantee we will beg the various bureaus for stuckees.
+
+  On Thu, Aug 18, 2022 at 10:23 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+   Thanks! I assume that this question also will be part of the discussion at tomorrow's meeting on MDM, correct?
+
+    Karl Fickenscher (he/him/his)
+    USAID (Acting) Assistant Administrator,
+    Bureau for Development, Democracy, and Innovation (DDI)
+    (Office)                | (Mobile)                  | kfickenscher@usaid.gov
+
+
+
+
+    On Thu, Aug 18, 2022 at 10:01 AM Johnny Walsh <jowalsh@usaid.gov> wrote:
+     Vera will be the overall lead on this effort, and DRG will pony up a few others to help staff the Working Group. It
+     would be wonderful if DDI could identify an additional person or two who might want to contribute to the latter - ITR
+     would have obvious areas of overlap, or perhaps someone from PSE might want to help work on disinfo-related
+     outreach to tech companies, or someone from the Education hub might be interested in discussions this group
+     would likely have on digital/media literacy and education, as examples off the top of my head.
+
+      On Thu, Aug 18, 2022 at 9:27 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+       Johnny
+
+            Further to Vera’s message below, who are you thinking of as the senior POC for DRG, and would that be the
+         same or an additional person for the rest of DDI? Would Vera be the POC for the former, or you, Ro or
+         someone else?
+
+        ---------- Forwarded message ---------
+        From: Vera Zakem <vzakem@usaid.gov>
+        Date: Thu, Aug 18, 2022 at 08:00
+        Subject: upcoming meeting with DA Coleman on disinformation
+        To: <aplitt@usaid.gov>, <ayastishock@usaid.gov>, <emckee@usaid.gov>, Diana Putman
+        <dputman@usaid.gov>, Marcela Escobari <mescobari@usaid.gov>, Maura Barry <mabarry@usaid.gov>, Karl
+        Fickenscher <kfickenscher@usaid.gov>, <scharles@usaid.gov>, <agawande@usaid.gov>, Robert Jenkins
+        <rjenkins@usaid.gov>, Michele Sumilas <msumilas@usaid.gov>, Jodi Herman <jherman@usaid.gov>, John
+        Voorhees <jvoorhees@usaid.gov>
+        CC: Johnny Walsh <jowalsh@usaid.gov>, DRG Troika <drg.troika@usaid.gov>, David Black
+        <dblack@usaid.gov>, Emily Green <emgreen@usaid.gov>, Meral Karan <mkaran@usaid.gov>, Lauren Kirby
+        <lakirby@usaid.gov>, Diana Parzik <dparzik@usaid.gov>
+
+
+         Dear All,
+
+
+        We look forward to seeing you on Friday with DA Coleman, where we will discuss the
+        Agency's efforts to address disinformation. By way of background and for those who I have
+        not had a chance to meet yet, I joined the DRG Center about three months ago as the
+        Senior Advisor for Tech and Democracy to help lead the Agency’s efforts on digital
+        democracy and combating mis/dis/malinformation.
+
+         The purpose of this meeting will be to begin a discussion on how the Agency can better
+         respond to the ever growing threat of disinformation, and share more information about the
+         “Information Resilience Council” we are seeking to stand up. The Administrator has urged
+         us to explore such a Council as quickly as possible, and you will all receive an Action Memo
+                                                                                                                             8/15
+
+===== page 9 [text layer] =====
+                                               Google Vault - upcoming meeting with DA Coleman on disinformation
+
+           for clearance in the next week or two proposing its basic parameters. After initial
+           introductions and opening remarks from DA Coleman, I will provide an overview of key lines
+           of effort and initiatives we hope this Council will take on and coordinate across the Agency.
+           We will then open the floor to your insights and questions.
+
+           As this process gets underway, we would like to request your input on the following items:
+
+                   Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly
+                   senior level meetings like this one.
+                   Consider who in your Bureau at the technical level who can give a portion of
+                   their time to participate in the working group that will carry out much of the
+                   Council’s substantive work.
+                   Consider what the main challenges to your bureau are related to this issue, and
+                   how an optimal Council might meaningfully address them.
+
+
+           Thanks so much, and please let me know if you have any questions!
+
+
+           Vera
+
+           --
+           Karl Fickenscher (he/him/his)
+           USAID (Acting) Assistant Administrator,
+           Bureau for Development, Democracy, and Innovation (DDI)
+           (Office)               | (Mobile)                     | kfickenscher@usaid.gov
+
+
+
+
+         --
+         Johnny Walsh
+         Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+         U.S. Agency for International Development
+
+
+    --
+    Johnny Walsh
+    Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+    U.S. Agency for International Development
+
+
+jowalsh@usaid.gov Johnny Walsh                                 Thursday, August 18, 2022 at 10:41:52 AM Eastern Daylight Time
+To: kfickenscher@usaid.gov Karl Fickenscher
+
+ Yes, absolutely
+
+ On Thu, Aug 18, 2022 at 10:41 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+  You need not beg if DA Coleman supports. Can I ask you to mention this at Monday's DAA meeting, as part of a read
+  out of the MDM discussion? That way every DAA can hear it first hand.
+
+    Karl Fickenscher (he/him/his)
+    USAID (Acting) Assistant Administrator,
+    Bureau for Development, Democracy, and Innovation (DDI)
+    (Office)               | (Mobile)                    | kfickenscher@usaid.gov
+
+
+
+                                                                                                                           9/15
+
+===== page 10 [text layer] =====
+                                         Google Vault - upcoming meeting with DA Coleman on disinformation
+
+
+
+
+On Thu, Aug 18, 2022 at 10:39 AM Johnny Walsh <jowalsh@usaid.gov> wrote:
+ Yes, I can guarantee we will beg the various bureaus for stuckees.
+
+  On Thu, Aug 18, 2022 at 10:23 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+   Thanks! I assume that this question also will be part of the discussion at tomorrow's meeting on MDM, correct?
+
+    Karl Fickenscher (he/him/his)
+    USAID (Acting) Assistant Administrator,
+    Bureau for Development, Democracy, and Innovation (DDI)
+    (Office)                | (Mobile)                  | kfickenscher@usaid.gov
+
+
+
+
+    On Thu, Aug 18, 2022 at 10:01 AM Johnny Walsh <jowalsh@usaid.gov> wrote:
+     Vera will be the overall lead on this effort, and DRG will pony up a few others to help staff the Working Group. It
+     would be wonderful if DDI could identify an additional person or two who might want to contribute to the latter -
+     ITR would have obvious areas of overlap, or perhaps someone from PSE might want to help work on disinfo-
+     related outreach to tech companies, or someone from the Education hub might be interested in discussions this
+     group would likely have on digital/media literacy and education, as examples off the top of my head.
+
+      On Thu, Aug 18, 2022 at 9:27 AM Karl Fickenscher <kfickenscher@usaid.gov> wrote:
+       Johnny
+
+             Further to Vera’s message below, who are you thinking of as the senior POC for DRG, and would that be
+         the same or an additional person for the rest of DDI? Would Vera be the POC for the former, or you, Ro or
+         someone else?
+
+        ---------- Forwarded message ---------
+        From: Vera Zakem <vzakem@usaid.gov>
+        Date: Thu, Aug 18, 2022 at 08:00
+        Subject: upcoming meeting with DA Coleman on disinformation
+        To: <aplitt@usaid.gov>, <ayastishock@usaid.gov>, <emckee@usaid.gov>, Diana Putman
+        <dputman@usaid.gov>, Marcela Escobari <mescobari@usaid.gov>, Maura Barry <mabarry@usaid.gov>, Karl
+        Fickenscher <kfickenscher@usaid.gov>, <scharles@usaid.gov>, <agawande@usaid.gov>, Robert Jenkins
+        <rjenkins@usaid.gov>, Michele Sumilas <msumilas@usaid.gov>, Jodi Herman <jherman@usaid.gov>, John
+        Voorhees <jvoorhees@usaid.gov>
+        CC: Johnny Walsh <jowalsh@usaid.gov>, DRG Troika <drg.troika@usaid.gov>, David Black
+        <dblack@usaid.gov>, Emily Green <emgreen@usaid.gov>, Meral Karan <mkaran@usaid.gov>, Lauren Kirby
+        <lakirby@usaid.gov>, Diana Parzik <dparzik@usaid.gov>
+
+
+         Dear All,
+
+
+         We look forward to seeing you on Friday with DA Coleman, where we will discuss the
+         Agency's efforts to address disinformation. By way of background and for those who I
+         have not had a chance to meet yet, I joined the DRG Center about three months ago as
+         the Senior Advisor for Tech and Democracy to help lead the Agency’s efforts on digital
+         democracy and combating mis/dis/malinformation.
+
+         The purpose of this meeting will be to begin a discussion on how the Agency can better
+         respond to the ever growing threat of disinformation, and share more information about
+         the “Information Resilience Council” we are seeking to stand up. The Administrator has
+                                                                                                                           10/15
+
+===== page 11 [text layer] =====
+                                             Google Vault - upcoming meeting with DA Coleman on disinformation
+
+            urged us to explore such a Council as quickly as possible, and you will all receive an
+            Action Memo for clearance in the next week or two proposing its basic parameters. After
+            initial introductions and opening remarks from DA Coleman, I will provide an overview of
+            key lines of effort and initiatives we hope this Council will take on and coordinate across
+            the Agency. We will then open the floor to your insights and questions.
+
+            As this process gets underway, we would like to request your input on the following items:
+
+                   Please ID a senior level POC (either you or a DAA) to attend roughly
+                   bimonthly senior level meetings like this one.
+                   Consider who in your Bureau at the technical level who can give a portion of
+                   their time to participate in the working group that will carry out much of the
+                   Council’s substantive work.
+                   Consider what the main challenges to your bureau are related to this issue,
+                   and how an optimal Council might meaningfully address them.
+
+
+            Thanks so much, and please let me know if you have any questions!
+
+
+            Vera
+            --
+            Karl Fickenscher (he/him/his)
+            USAID (Acting) Assistant Administrator,
+            Bureau for Development, Democracy, and Innovation (DDI)
+            (Office)                 | (Mobile)                   | kfickenscher@usaid.gov
+
+
+
+
+          --
+          Johnny Walsh
+          Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+          U.S. Agency for International Development
+
+
+      --
+      Johnny Walsh
+      Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+      U.S. Agency for International Development
+
+
+ --
+ Johnny Walsh
+ Deputy Assistant Administrator for Democracy, Human Rights, and Governance
+ U.S. Agency for International Development
+
+
+vzakem@usaid.gov Vera Zakem                                Thursday, August 18, 2022 at 5:09:07 PM Eastern Daylight Time
+To: jvoorhees@usaid.gov John Voorhees
+Cc: bmcgill@usaid.gov Brian McGill, lruth@usaid.gov Leo Ruth, jowalsh@usaid.gov Johnny Walsh
+
+ Fabulous! One of the things that I want to do is get funding for a really good social media analytics capability, both to
+ address risk and also for programming. I'm going to ask Logically AI to do a demo and Zignal Labs. Both are very good.
+
+ On Thu, Aug 18, 2022 at 4:59 PM John Voorhees <jvoorhees@usaid.gov> wrote:
+
+                                                                                                                             11/15
+
+===== page 12 [OCR of page image] =====
+[REDACTED]
+
+Google Vault - upcoming meeting with DA Coleman on disinformation
+
+Vera -
+
+Brian McGill (Deputy DIR SEC) will be the person to represent SEC in these forums.
+
+Also ... we are in the process of bringing on a specialized contract disinformation Intel analyst to help bring in IC
+products/information into the Agency and help us have a better operational picture of what is occurring.
+
+I hope to do this quickly -- before the end of next month, but OCT at the latest.
+
+R/ John
+
+On Thu, Aug 18, 2022 at 8:00 AM Vera Zakem <vzakem@usaid.gov> wrote:
+Dear All,
+
+We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's
+efforts to address disinformation. By way of background and for those who I have not had a
+chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for
+Tech and Democracy to help lead the Agency's efforts on digital democracy and combating
+mis/dis/malinformation.
+
+The purpose of this meeting will be to begin a discussion on how the Agency can better respond
+to the ever growing threat of disinformation, and share more information about the "Information
+Resilience Council" we are seeking to stand up. The Administrator has urged us to explore such
+a Council as quickly as possible, and you will all receive an Action Memo for clearance in the
+next week or two proposing its basic parameters. After initial introductions and opening remarks
+from DA Coleman, I will provide an overview of key lines of effort and initiatives we hope this
+Council will take on and coordinate across the Agency. We will then open the floor to your
+insights and questions.
+
+As this process gets underway, we would like to request your input on the following items:
+
+* Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly senior
+level meetings like this one.
+* Consider who in your Bureau at the technical level who can give a portion of their
+time to participate in the working group that will carry out much of the Council's
+substantive work.
+* Consider what the main challenges to your bureau are related to this issue, and how
+an optimal Council might meaningfully address them.
+
+Thanks so much, and please let me know if you have any questions!
+
+Vera
+
+--
+John Voorhees
+USAID, Director of Security
+[REDACTED] (ofc)
+(cell)
+jvoorhees@usaid.gov
+
+12/15
+
+===== page 13 [OCR of page image] =====
+[REDACTED]
+Google Vault - upcoming meeting with DA Coleman on disinformation
+jvoorhees@usaid.gov John Voorhees
+Thursday, August 18, 2022 at 6:10:53 PM Eastern Daylight Time
+To: vzakem@usaid.gov Vera Zakem
+Cc: bmcgill@usaid.gov Brian McGill, Iruth@usaid.gov Leo Ruth, jowalsh@usaid.gov Johnny Walsh
+
+Vera, that would be great! We are all in on this effort. John
+
+John Voorhees
+USAID, Director of Security
+[REDACTED] (o)
+[REDACTED] (c)
+jvoorhees@usaid.gov
+
+On Aug 18, 2022, at 5:09 PM, Vera Zakem <vzakem@usaid.gov> wrote:
+
+Fabulous! One of the things that I want to do is get funding for a really good social media analytics capability, both to address risk and also for programming. I'm going to ask Logically Al to do a demo and Zignal Labs. Both are very good.
+
+On Thu, Aug 18, 2022 at 4:59 PM John Voorhees <jvoorhees@usaid.gov> wrote:
+Vera -
+
+Brian McGill (Deputy DIR SEC) will be the person to represent SEC in these forums.
+
+Also ... we are in the process of bringing on a specialized contract disinformation Intel analyst to help bring in IC products/information into the Agency and help us have a better operational picture of what is occurring.
+
+I hope to do this quickly -- before the end of next month, but OCT at the latest.
+
+R/ John
+
+On Thu, Aug 18, 2022 at 8:00 AM Vera Zakem <vzakem@usaid.gov> wrote:
+Dear All,
+
+We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's efforts to address disinformation. By way of background and for those who I have not had a chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for Tech and Democracy to help lead the Agency's efforts on digital democracy and combating mis/dis/malinformation.
+
+The purpose of this meeting will be to begin a discussion on how the Agency can better respond to the ever growing threat of disinformation, and share more information about the "Information Resilience Council" we are seeking to stand up. The Administrator has urged us to explore such a Council as quickly as possible, and you will all receive an Action Memo for clearance in the next week or two proposing its basic parameters. After initial introductions and opening remarks from DA Coleman, I will provide an overview of key lines of effort and initiatives we hope this Council will take on and coordinate across the Agency. We will then open the floor to your insights and questions.
+
+As this process gets underway, we would like to request your input on the following items:
+
+- Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly senior level meetings like this one.
+
+13/15
+
+===== page 14 [OCR of page image] =====
+Google Vault - upcoming meeting with DA Coleman on disinformation
+
+*   Consider who in your Bureau at the technical level who can give a portion of their time to participate in the working group that will carry out much of the Council's substantive work.
+*   Consider what the main challenges to your bureau are related to this issue, and how an optimal Council might meaningfully address them.
+
+Thanks so much, and please let me know if you have any questions!
+
+Vera
+
+--
+John Voorhees
+USAID, Director of Security
+[REDACTED] (ofc)
+[REDACTED] (cell)
+jvoorhees@usaid.gov
+
+vzakem@usaid.gov Vera Zakem
+Monday, August 22, 2022 at 6:25:32 PM Eastern Daylight Time
+To: rjenkins@usaid.gov Robert Jenkins
+Cc: nshelat@usaid.gov Neilesh Shelat, akaplan@usaid.gov Adam Kaplan, jdrude@usaid.gov Julia Drude, jowalsh@usaid.gov Johnny Walsh
+
+Hi Rob,
+
+Great! Thank you so much.
+
+The AM will be reaching you soon, so more to follow!
+
+Warmly, Vera
+
+On Mon, Aug 22, 2022 at 12:46 PM Robert Jenkins <rjenkins@usaid.gov> wrote:
+Vera, Thank you for Friday's productive meeting. DAA Neilesh Shelat will be our senior lever POC and OTI's Adam Kaplan will be our technical rep.
+
+Have a fantastic afternoon.
+
+Regards, Rob
+
+On Thu, Aug 18, 2022 at 8:00 AM Vera Zakem <vzakem@usaid.gov> wrote:
+Dear All,
+
+We look forward to seeing you on Friday with DA Coleman, where we will discuss the Agency's efforts to address disinformation. By way of background and for those who I have not had a chance to meet yet, I joined the DRG Center about three months ago as the Senior Advisor for Tech and Democracy to help lead the Agency's efforts on digital democracy and combating mis/dis/malinformation.
+
+The purpose of this meeting will be to begin a discussion on how the Agency can better respond to the ever growing threat of disinformation, and share more information about the "Information Resilience Council" we are seeking to stand up. The Administrator has urged us to explore such a Council as quickly as possible, and you will all receive an Action Memo for clearance in the next week or two proposing its basic parameters. After initial introductions and opening remarks
+
+14/15
+
+===== page 15 [text layer] =====
+                                                   Google Vault - upcoming meeting with DA Coleman on disinformation
+
+     from DA Coleman, I will provide an overview of key lines of effort and initiatives we hope this
+     Council will take on and coordinate across the Agency. We will then open the floor to your
+     insights and questions.
+
+     As this process gets underway, we would like to request your input on the following items:
+
+            Please ID a senior level POC (either you or a DAA) to attend roughly bimonthly senior
+            level meetings like this one.
+            Consider who in your Bureau at the technical level who can give a portion of their
+            time to participate in the working group that will carry out much of the Council’s
+            substantive work.
+            Consider what the main challenges to your bureau are related to this issue, and how
+            an optimal Council might meaningfully address them.
+
+
+     Thanks so much, and please let me know if you have any questions!
+
+     Vera
+
+
+--
+
+
+
+
+Robert W. Jenkins
+Assistant to the Administrator
+Bureau for Conflict Prevention and Stabilization
+U.S. Agency for International Development
+
+
+
+
+                                                                                                                       15/15

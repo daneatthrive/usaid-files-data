@@ -1,0 +1,1000 @@
+===== page 1 [text layer] =====
+                                  FOR OFFICIAL USE ONLY
+
+INFORMATION MEMO FOR ADMINISTRATOR POWER
+
+Date:          June 8, 2023
+
+From:          Vera Zakem, Chief Digital Democracy and Rights Officer (CDDRO)
+
+Through:       Shannon N. Green, Executive Director, Anti-Corruption Task Force
+
+Subject:       Digital Democracy and Information Resilience Progress Report (June 2023)
+
+KEY TAKEAWAYS:
+   ● The Center for Democracy, Human Rights, and Governance (DRG) and USAID the
+      Information Resilience Council (IRC) have made significant progress in strengthening
+      digital democracy and information integrity center internally, in the interagency, and
+      internationally. This memo provides an update on key initiatives to date.
+
+BACKGROUND:
+USAID’s efforts to elevate digital democracy and information resilience have focused on two
+overarching objectives:
+   1. Responding to rapidly evolving digital challenges including digital repression,
+       tech-facilitated gender-based violence, and information manipulation in USAID partner
+       countries through multi-stakeholder coalitions and development interventions that
+       advance an affirmative vision for digital democracy and information resilience.
+   2. As part of the “Progress Beyond Programs” agenda, bolstering USAID’s capability to
+       strengthen information resilience and integrity in our programs and communications;
+       addressing physical and digital risk to our programs, Missions, partners, and the citizens
+       they serve; and building partnerships to meet this rapidly evolving and complex
+       challenge.
+
+Status of Second Summit for Democracy (S4D2) Deliverables
+   ● At S4D2, USAID partnered with the State Department and White House to showcase our
+       burgeoning digital democracy agenda. Specifically, USAID participated and led a number
+       of S4D2 events on building multi-stakeholder partnerships to support digital democracy
+       and strengthen information resilience, advancing donor coordination within the
+       Freedom Online Coalition (FOC), and addressing technology-facilitated gender-based
+       violence (TFGBV).
+   ● During S4D1, USAID announced its Advancing Digital Democracy Initiative (ADD) and
+       launched two pilot efforts in Serbia and Zambia that built successful multi-stakeholder
+       partnerships to address data governance and privacy. DRG is now designing a five-year,
+       $165 million mechanism anticipated to start in March 2024. A Request for Information
+       issued in March of this year provided helpful feedback on the project design and
+       identified new potential partners in the NGO and private-sector community. USAID’s
+       decision to use a contract as the main mechanism for ADD has caused concern among
+
+
+                                                                                     6/10/2023 1
+
+===== page 1 [OCR of page image] =====
+USAID
+FROM THE AMERICAN PEOPLE
+
+FOR OFFICIAL USE ONLY
+
+INFORMATION MEMO FOR ADMINISTRATOR POWER
+
+Date: June 8, 2023
+
+From: Vera Zakem, Chief Digital Democracy and Rights Officer (CDDRO)
+
+Through: Shannon N. Green, Executive Director, Anti-Corruption Task Force
+
+Subject: Digital Democracy and Information Resilience Progress Report (June 2023)
+
+KEY TAKEAWAYS:
+● The Center for Democracy, Human Rights, and Governance (DRG) and USAID the Information Resilience Council (IRC) have made significant progress in strengthening digital democracy and information integrity center internally, in the interagency, and internationally. This memo provides an update on key initiatives to date.
+
+BACKGROUND:
+USAID's efforts to elevate digital democracy and information resilience have focused on two overarching objectives:
+1. Responding to rapidly evolving digital challenges including digital repression, tech-facilitated gender-based violence, and information manipulation in USAID partner countries through multi-stakeholder coalitions and development interventions that advance an affirmative vision for digital democracy and information resilience.
+2. As part of the “Progress Beyond Programs” agenda, bolstering USAID’s capability to strengthen information resilience and integrity in our programs and communications; addressing physical and digital risk to our programs, Missions, partners, and the citizens they serve; and building partnerships to meet this rapidly evolving and complex challenge.
+
+Status of Second Summit for Democracy (S4D2) Deliverables
+● At S4D2, USAID partnered with the State Department and White House to showcase our burgeoning digital democracy agenda. Specifically, USAID participated and led a number of S4D2 events on building multi-stakeholder partnerships to support digital democracy and strengthen information resilience, advancing donor coordination within the Freedom Online Coalition (FOC), and addressing technology-facilitated gender-based violence (TFGBV).
+● During S4D1, USAID announced its Advancing Digital Democracy Initiative (ADD) and launched two pilot efforts in Serbia and Zambia that built successful multi-stakeholder partnerships to address data governance and privacy. DRG is now designing a five-year, $165 million mechanism anticipated to start in March 2024. A Request for Information issued in March of this year provided helpful feedback on the project design and identified new potential partners in the NGO and private-sector community. USAID’s decision to use a contract as the main mechanism for ADD has caused concern among
+
+6/10/2023 1
+
+===== page 2 [text layer] =====
+       some implementing partners who normally don’t bid on contracts. We will be sending
+       up a separate memo on this shortly.
+   ●   In addition, DRG is exploring new private-sector partnerships for ADD and has recently
+       discussed a potential partnership for the ADD Zambia pilot with Cloudflare, an internet
+       service provider, which could install additional infrastructure to increase internet speed
+       in the country as a way to counter the People’s Republic of China (PRC). DRG also helped
+       USAID/Zambia obtain $6 million in Counter PRC Influence Fund (CPIF) funding that aims
+       to attract up to $100 million of additional private-sector telecommunications investment
+       in the country by de-risking investments. We expect ADD to create similar linkages in
+       other ADD countries in an effort to illustrate the economic benefits of rights-respecting
+       digital governance that also mitigates the risks of digital repression.
+   ●   During S4D2, we announced the Promoting Information Integrity and Resilience
+       (Pro-Info) initiative that we are co-leading with State. USAID plans to allocate up to $16
+       million in FY 2023 and FY 2024 funds. Pro-Info will expand existing efforts to strengthen
+       information integrity and resilience globally by advancing private-public-civic
+       partnerships and elevating leadership in the Organisation for Economic Co-operation and
+       Development(OECD) and other multilateral fora; strengthening donor coordination
+       among likeminded countries, foundations, and private sector to maximize investments
+       to address information manipulation; and expanding USAID’s programming efforts to
+       strengthen information resilience. Pro-Info programming is expected to launch in 2024.
+   ●   USAID also announced a plan for Donor Principles for the Digital Age, to be developed
+       with other members of the FOC and announced at the Internet Governance Forum in
+       Kyoto in October 2023. These voluntary, nonbinding principles seek to advance human
+       rights, democratic principles, and safeguards for donor-supported programs. USAID will
+       work with the multi-stakeholder community to develop these principles and harmonize
+       them with the Principles for Digital Development.
+   ●   USAID has also begun to implement “Transform Digital Spaces to Reflect Feminist
+       Democratic Principles” (Transform), a $6 million, five-year activity to address TFGBV
+       targeting women in politics and public life. Through Transform, USAID will pilot practical,
+       on-the-ground approaches to prevent, mitigate, and respond to TFGBV. The Transform
+       team has selected Georgia, Guatemala, and Kenya as the three initial countries in which
+       to pilot activities.
+
+Information Resilience Council
+Since the IRC’s launch in fall 2022, it has grown to include members from key regional and
+functional Bureaus, including DDI, CPS, SEC, LPA, GH, and BHA. The IRC includes four working
+groups to drive our efforts based on USAID priorities: Programming, Operational Risk,
+Communications, and External Engagement.
+    ● Programming: The programming working group is focused on: 1) identifying the needs
+        of USAID Missions; 2) improving evidence and learning on what does and does not work;
+        3) developing tools for Missions designing new programs; and 4) sharing information
+        across the interagency and other partners, including academia, media, implementing
+        partners, foundations, and the private sector. To date, DRG has conducted a stocktaking
+        identifying more than 70 USAID programs operating globally that include efforts to
+        address information manipulation and resilience. We found that the majority of current
+
+                                 SENSITIVE BUT UNCLASSIFIED
+                                                                                                 2
+
+===== page 3 [text layer] =====
+  programming seeks to strengthen independent media, digital literacy, and pre-bunking
+  and de-bunking and uses emerging technologies to detect information manipulation.
+  DRG also commissioned two studies (concluding next month) to better understand the
+  impact of our programmatic efforts to address information manipulation and build a
+  stronger evidence base for development approaches. This includes an evaluation of 20
+  USAID programs and a review of more than 100 studies to understand which approaches
+  are most effective in our efforts to address information manipulation.
+● Operational Risk: Information manipulation can pose physical and digital risk to USAID
+  programs, Missions, implementing partners, and beneficiaries. Currently SEC, DDI, and
+  PPL are developing a risk framework that will identify criteria and thresholds USAID can
+  use in responses to physical and digital security threats from information manipulation.
+  At the moment, Missions can report disinformation-related threats to SEC via
+  mdmreporting@usaid.gov. As part of the framework, we are also seeking to partner
+  with an AI company that can help USAID detect information manipulation from foreign
+  malign or local actors in countries where we operate and assess the impact these
+  campaigns have on USAID operations and the marginalized populations we support.
+● Communicating Out Front: The IRC has already prioritized and recommended
+  improvements to USAID’s communications capabilities. Affirmative, evidence-based
+  strategic communication campaigns and enhanced training for our communication
+  professionals are central to confronting reputational risk from information manipulation.
+  Following the success of the Kenya digital ad pilot campaign, we are launching similar ad
+  buy campaigns in Serbia, the Kyrgyz Republic, and the Solomon Islands to reach
+  audiences across multiple channels. We are also expanding training to our Development
+  Outreach and Communications (DOCs) professionals in the Missions on information
+  manipulation and strategic communications. Finally, CDDRO is working with DA
+  Coleman, BRM, and LPA to secure additional funding and find a mechanism for strategic
+  communications to institutionalize this work, as well as to respond rapidly to crises
+  caused by information manipulation as they arise.
+● Policy Engagement: USAID is actively engaged with the interagency, likeminded donors,
+  the private sector, and multilateral institutions to forge partnerships and elevate our
+  digital democracy and information resilience agenda. Within the interagency, USAID is
+  actively engaged in policy conversations with
+
+                               TFGBV, and digital repression and inclusion through the
+   FOC, and how to respond to foreign information manipulation. Given the fall out of the
+   interagency process to come up with a USG strategy to address information
+   manipulation in February 2022 over domestic sensitivities, the
+
+
+                                                 USAID contributes, though we have
+  explained              that many of the disinformation campaigns that USAID sees are a
+  combination of local and foreign actors.
+● Public Outreach and Partnerships: USAID is also building private-public-civic partnerships
+  on digital democracy and information resilience. The CDDRO recently met with Meta’s
+  head for Central and Eastern Europe to discuss information manipulation challenges in
+
+                             SENSITIVE BUT UNCLASSIFIED
+                                                                                            3
+
+===== page 4 [text layer] =====
+       Moldova and Slovakia ahead of elections. We are also in discussions with Zoom,
+       Cloudflare, Meta, Microsoft, and Google to support ADD. On her recent trip to the
+       Middle East and North Africa, the CDDRO saw firsthand the impact that emerging tech
+       solutions have in addressing these challenges. We are also participating in a number of
+       multilateral fora to elevate our position on these issues, including the Freedom Online
+       Coalition, OECD, and EU’s Trade and Technology Council (TTC) in partnership with the
+       State Department. Specifically, the CCDRO has engaged with the EU's European Union
+       External Action Service (EEAS) on how we can work together to address Russian
+       disinformation in Latin America and Africa, a priority for the TTC. Finally, DRG is leading
+       on bringing the multi-stakeholder community together by conducting learning retreats
+       on information resilience. So far, we have conducted two of these retreats, including one
+       on creating better monitoring and evaluation frameworks. The next one in fall 2023 will
+       focus on the legal and regulatory environment.
+
+NEXT STEPS
+In the next three months, USAID has a number of key events and activities coming up. These
+include:
+    ● The CDDRO is leading a process to outline USAID’s objectives and key results on digital
+        democracy and information resilience. The focus of this effort will be to identify
+        priorities to pursue, as well as resources needed to execute and institutionalize this work
+        through the end of this term.
+    ● Alongside colleagues from DRG, LAC, and ITR, the CDDRO is participating in Rights Con,
+        the annual global convening that brings together civil society, governments, and the
+        private sector on digital democracy and information resilience issues. In addition to
+        serving on panels, she is holding bilats with a number of private-sector, foundation, and
+        bilateral partners, including WhatsApp, Microsoft, Skoll Foundation, Denmark, Canada,
+        Estonia, and the Netherlands.
+    ● The IRC will “red team” a risk framework to see how we can apply it to select Missions in
+        order to mitigate risk from disinformation.
+    ● Upon receiving FY 2022 funding for ADD, DRG will provide $12 million in field allowances
+        for Regional Development Mission for Asia, Colombia, Dominican Republic, Kenya, North
+        Macedonia, Serbia, Gambia, and Zambia.
+
+POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT
+   ● In December 2022 the CDDRO submitted a resource request for program and OE funds
+     to support the critical work of the IRC, (tab 3). The Front Office’s continued engagement
+     and support will be crucial, as the CDDRO works with BRM and M Bureau to identify
+     resources to support this Agency priority.
+   ● Once the evaluations of our efforts on information resilience are complete, the research
+     team will be ready to brief the Front Office on the results.
+
+
+
+
+                                  SENSITIVE BUT UNCLASSIFIED
+                                                                                                 4
+
+===== page 5 [text layer] =====
+Attachments:
+      Tab 1 - Information Integrity Consultations: What USAID Missions are Experiencing and
+      Need (March 2023)
+      Tab 2 - Information Resilience Learning Retreat (January 2023 Notes)
+      Tab 3 - IRC December 2022 Program and OE Resource Asks
+
+
+
+
+                                SENSITIVE BUT UNCLASSIFIED
+                                                                                              5
+
+===== page 6 [text layer] =====
+SENSITIVE BUT UNCLASSIFIED
+                             6
+
+===== page 6 [OCR of page image] =====
+[REDACTED]
+
+SENSITIVE BUT UNCLASSIFIED
+
+6
+
+===== page 7 [text layer] =====
+Tab 1
+
+
+
+
+        SENSITIVE BUT UNCLASSIFIED
+
+===== page 7 [OCR of page image] =====
+Tab 1
+
+PROPA
+GAMDA
+
+Information Resilience
+USAID Mission Consultations
+
+Findings, Recommendations and Next Steps
+
+Sensitive but Unclassified
+
+[REDACTED]
+
+PROPA
+
+===== page 8 [text layer] =====
+Research team
+
+ ●   Meral Karan (Team Leader)
+ ●   Susan Abbott
+ ●   Kris Svingen
+ ●   Keith Mincey
+ ●   Bea Reaud
+
+
+Special thanks to IRC Programming Committee members who joined
+selected interviews: Chris Runyan, Shannon Maguire, Ulvi Ismayil, Adam
+Kaplan, Amy Malessa, Anton Schneider, Kama Garrison.
+
+===== page 9 [text layer] =====
+USAID’s
+Iceberg
+Problem
+Washington is
+aware of intel
+reports, trends
+
+Missions are aware
+of local info
+environment, context
+
+===== page 9 [OCR of page image] =====
+USAID's
+Iceberg
+Problem
+
+Washington is
+aware of intel
+reports, trends
+
+Missions are aware
+of local info
+environment, context
+
+===== page 10 [text layer] =====
+                         Who did we talk with?
+
+E&E          ASIA        AFR      MENA    LAC
+Armenia      Bangladesh Kenya     Iraq    El Salvador
+Azerbaijan   India       Mali     Libya   Peru
+Georgia      Indonesia   Uganda
+Macedonia    Kazakhstan
+Moldova      Philippines
+Serbia       Tajikistan
+Ukraine      Uzbekistan
+
+===== page 10 [OCR of page image] =====
+Who did we talk with?
+
+E&E | ASIA | AFR | MENA | LAC
+Armenia | Bangladesh | Kenya | Iraq | El Salvador
+Azerbaijan | India | Mali | Libya | Peru
+Georgia | Indonesia | Uganda
+Macedonia | Kazakhstan
+Moldova | Philippines
+Serbia | Tajikistan
+Ukraine | Uzbekistan
+
+===== page 11 [text layer] =====
+Mission Consultations Core Questions:
+
+===== page 11 [OCR of page image] =====
+Mission Consultations Core Questions:
+
+Mission Experience
+
+Programs
+
+Communications
+
+Operational Risk Posture
+
+External Engagement
+
+===== page 12 [text layer] =====
+Contextual Themes
+
+===== page 12 [OCR of page image] =====
+Contextual Themes
+
+Local/State Sponsored
+Foreign Malign Influence
+Context/Info Ecosystem
+
+Mission Responses
+
+===== page 13 [text layer] =====
+Is Disinformation a Problem in our Missions?
+● Yes but “it depends”
+   ○ 67% Missions viewed as a signiﬁcant concern
+      ■ Ukraine effect - E&E region prioritizes heavily
+      ■ El Salvador, Indonesia, Iraq, Libya, Mali and the Philippines
+
+    ○ 33% Missions viewed disinfo as only a general concern
+      (compared to other problems)
+
+    ○ For some, part of the Mission DNA (Serbia, Iraq, Ukraine,
+      Zimbabwe)
+
+===== page 14 [text layer] =====
+Is Disinformation a Problem in our Missions?
+
+● Different perceptions between Mission and Washington
+  ○ FMI vs. state sponsored
+
+● Localization is key to groundtruth
+
+● History, nationalism, decolonization are critical factors for all
+  Missions
+
+● Context is Everything for Threats and Response
+
+===== page 15 [text layer] =====
+Programming
+●   Over 71 programs working in 38 countries and 3
+    regional missions on information integrity;
+    majority integrated
+
+●   Most Missions want technical support to design
+    new or alter existing programming.
+
+●   Funding and programming is very uneven across
+    missions/regions; heavily dependent on DRG
+    budgets (except health)
+
+●   All are interested in practical tools, information
+    on effective approaches.
+
+===== page 15 [OCR of page image] =====
+Programming
+
+Common and emerging interventions
+Media sector development
+Media and digital regulation/Freedom of expression legislation
+Digital literacy
+Media literacy
+Emerging tech solutions (games, inoculation approaches)
+Civil society campaigns, advocacy, coalitions & hubs
+Strategic communications
+Social behavior change communications
+Election integrity communications and security
+Assistance to human rights defenders; journalists
+Cybersecurity
+
+* Over 71 programs working in 38 countries and 3 regional missions on information integrity; majority integrated
+
+* Most Missions want technical support to design new or alter existing programming.
+
+* Funding and programming is very uneven across missions/regions; heavily dependent on DRG budgets (except health)
+
+* All are interested in practical tools, information on effective approaches.
+
+===== page 16 [text layer] =====
+Some programmatic successes
+
+Libya: BBC Media Action supported “El Kul” network; best bang for the buck–only
+independent news outlet, 25-30% reach on FB, combats disinfo.
+
+Indonesia: Community organizations (MAFINDO) work on “antihoaxes” in
+Indonesia (particularly salient vis-a-vis elections)
+
+Moldova: Media M engaging with other actors, including with other donors, but
+also with social media representatives
+
+Afghanistan: BBC Media Action Women-led radio stations to train female
+journalists and USIP to provide Afghans with independent source of media
+
+===== page 17 [text layer] =====
+                             Kaleidoscope of Approaches
+    IGNITE TALKS: Information Resilience Learning Retreat, January 31, 2023
+
+▪   Zinc Network, USAID Information Integrity Program in         ▪   Carnegie Endowment for International Peace, The
+    Georgia                                                          Best Way for Researchers to Overcome Problems
+▪   Internews, Rooted in Trust, COVID-19 and Health                  and Challenges Of MDM
+    Misinformation                                               ▪   NDI, How NDI Developed a Regional Approach to
+▪   Notre Dame, Department of Computer Science and
+    Engineering, Promoting Media Literacy in Indonesia               Combating Information Disorder Trends in Eurasia
+▪   BBC Media Action, Inoculation Theory and approaches to       ▪   IFES, The Chain of Harm Framework for MDM
+    Building Resilience to MDM                                   ▪   ICFJ, Jan8 x Jan 6 - Brazil and U.S.
+▪   Article 19, Overview of research on state-aligned            ▪   Alliance for Securing Democracy, The
+    information operations and AI
+▪   DT Institute, Approaches to Countering Foreign                   Disinformation Laundromat: How can we deploy
+    Disinformation Narratives and Promoting Positive Attitudes       digital forensic techniques to detect mirror, proxy,
+    Towards Democracy and Democratic Values:                         and other malicious news sites
+▪   University of Maryland, When the Nerds Go Marching In:       ▪   RNW Media, Mali and RNW Media approaches to
+    Opportunities and Challenges for Academics to Address
+                                                                     supporting community driven information resilience
+    MDM
+▪   National Endowment for Democracy, Lessons from Civil         ▪   IREX, Learn to Discern – Reflections and Lessons
+▪
+    Society in Countering Authoritarian Disinformation           ▪   Meedan, Messaging Spaces as the Final Frontier for
+                                                                     MDM
+
+===== page 18 [OCR of page image] =====
+Communications
+
+• DOCS are critical and needed. DOCs coordinate closely with Embassy, Public Affairs, are engaged in info resilience efforts.
+
+• Many Missions lack the status, staff, budgets and remit on communications (vary widely from a few $1000 to several million dollars)
+
+• To Respond or Not to Respond?
+• "Best response is a non-response" based on nuanced local analysis
+• But Missions also engage in self censorship to avoid MDM, particularly state sponsored
+
+• Need resources but control should stay in field for tailored responses (challenged by DC directives that aren't locally resonant)
+
+• Most Missions lack and need media scraping tools.
+
+• GEC products not widely known or used
+
+===== page 19 [text layer] =====
+Operational Risk and Reputation
+ ●   Reputational Risks
+      ○ Varies and responses are Mission driven and
+        localized.
+          ■ More on US Embassy & USAID IPs
+      ○ Strategic self censorship is a mitigation strategy
+      ○ Flexibility in branding to avoid “backﬁre”
+
+ ● Not new, but preparedness is needed
+     ○ Set system to ﬂag to DC & when is in
+        development
+ ● Duty of Care: Risk to IPs, local staff
+ ● IT risk and digital security preparedness - further
+   investigation is needed
+
+===== page 20 [text layer] =====
+    External Engagement
+●   Inter-agency
+     ○ Cooperation and coordination differs widely
+     ○ DOCS work closely with Public Affairs in particular
+     ○ GEC training/ research is underutilized and most missions have
+         little awareness of what GEC offers
+
+●   Big Tech
+     ○ Some (Bangladesh, Philippines, Ukraine, Moldova, El Salvador)
+         have exciting and dynamic partnerships with regional/ local Big
+         Tech oﬃces
+     ○ All interested in engagement with tech companies and social
+         media platforms; seeking a coordinated approach for pursuing
+         these partnerships
+
+●   Donor Coordination
+
+===== page 21 [OCR of page image] =====
+What Missions Want | Current Plans
+USAID Information Resilience Framework | Disinformation Primer Update planned
+More people – especially DOCs - but also technical assistance and surge support | LPA working with BRM; Technical teams scaling up staffing. GAPS will remain.
+Training and upskilling for program design & on new technologies (ChatGPT, AI in general, social media platforms etc) | DRI Evaluation and Program Results Research (launched)
+DRG Partnering with FSI on MDM course
+DRI developing training course FY 24
+Evidence Summit in November (DRG Workshop)
+Bigger budgets | Discussions with Regional Bureaus and BRM to help prioritize; PROINFO
+M&E Standards – indicators, data sources, research design to inform MEL | DRG developing M&E guide with practitioners and academics (starting May 2023)
+Media scraping and other tools | LPA and SEC working to identify
+A repository Info Resilience Program documents and mechanism info | Collecting from Interviews; Establishing repository on Program Net
+Communities of Practice | Planned for 2023
+Research, trends analysis, relevant easy to read reports on disinfo threats | DRI Information Integrity Learning Retreats; Working with GEC to improve actionable research
+
+===== page 22 [text layer] =====
+    Final Reﬂections
+●    “Yes/And” Problem: Threat Actor Aware & Neutral is needed
+
+●    Metrics: What is our goal & how do we know we are achieving it?
+
+●    Need ﬁeld-applicable media analytics and crisis comms/ PR support
+
+●    Guidance on what social media to use and how to mount better social media
+     campaigns
+
+●    Peer to peer support is needed; more regional convening/engagement
+
+●    Mission- Driven is key and requires more TA resources
+●    Unearmarked, ﬂexible funding is important to support wider information ecosystem
+     and also be responsive if an info integrity issues emerge in a new sector.
+
+===== page 23 [text layer] =====
+Next Steps
+
+
+●   Clearing country reports & ﬁnalizing report
+●   Updating IR Council workplan to reﬂect ﬁeld priorities
+●   IR Learning Retreat in May
+●   ProINFO design
+●   Launch Peer to Peer Mission Community of Practice
+
+===== page 24 [OCR of page image] =====
+QUESTONS?
+
+===== page 25 [text layer] =====
+Tab 2
+
+
+
+
+                                          INTERNAL FOR USAID ONLY
+
+                              Information Resilience Learning Retreat – Readout
+
+        As part of USAID’s Agency-wide effort to strengthen information resilience, on January 31, the
+        DRG Center’s Democratic Resilience and Innovation Team hosted a Learning Retreat at OpenGov
+        Hub attended by more than 60 leading practitioners, academics, civil society, private
+        foundations and US government agencies working on the topic. The gathering brought together
+        top minds to unpack what success looks like (and how to know when we are getting there),
+        approaches currently being tried, and how to build a more cohesive approach across disciplines.
+        Participants hailed the opportunity to brainstorm and build a collaborative working group
+        where experts could share honest reflections on addressing this wicked problem. The positive
+        reaction from attendees signaled clear demand for future such collaborative learning
+        opportunities and the DRI Team is looking to develop this into a community of practice.
+        (*Panelists’ names/affiliations withheld per Chatham House rules*)
+
+        Why did we gather everyone?: Over the past five years the information disorder space for DRG
+        and other development sectors has been a growing field. Stakeholders involved in supporting,
+        implementing and designing information integrity and resilience programs have struggled to
+        ascertain what’s working, what’s not, and why. The information disorder space has amassed a
+        wide range of efforts that have better unpacked the problem of disinformation or information
+        disorder and its many variants, but there’s little agreed upon understanding of how to best
+        measure and account for how efforts to counter disinformation or build information resilience,
+        i.e., what indicators should be used, what’s the change that is supposed to happen in society as
+        a result of information resilience programming, and how do information resilience interventions
+        contribute to USAID’s DRG and overall development agenda.
+
+        The following overview summarizes the Retreat’s key sessions, core observations and opinions,
+        and next steps.
+
+        The first session, “What is the Problem We Are Actually Trying to Solve and How Do We
+        Measure It?,” sought to jumpstart a discussion around “what does success look like?” Retreat
+        participants considered the questions of what do we need to know and learn in order to move
+
+===== page 26 [text layer] =====
+us in that direction, how can we (re)frame the discussion around measurement and impact to
+better correspond with the realities of information disorder, and what are the benchmarks of
+success and what evidence can we use to show this? What is the end state we are trying to
+reach?
+
+One of the discussants nicely framed the issues and key points of consideration in the following
+way: First, the idea of “Faster, farther, deeper.” As an MIT Lab study in 2018 showed, new digital
+technologies across social media platforms in particular allow false information to reach more
+people, penetrate more deeply into social networks, and spread much faster than ever. Second,
+the idea of “computational propaganda”. Digital repression has taken the form of online
+censorship, automated surveillance, and coordinated disinformation campaigns. In 2020,
+organized social media manipulation campaigns operated in 81 countries. Since 2009, those
+countries have spent nearly $60 million on firms that use bots and other amplification strategies
+to create the impression of trending political messaging. Third, “digital dictatorships”: as Andrea
+Kendall-Taylor notes in an article last year for Foreign Affairs, between 1946 and 2000, the
+typical dictatorship ruled for ten years, however since 2000, when digital tools became more
+prevalent, this number more than doubled to nearly 25 years. Finally, against the backdrop of
+financial pressure for media outlets, changes in media consumption habits and advertising
+spend, and captured information environments by political and financial elites, is the lack of
+understanding by the social media platforms of the local operating environment.
+
+Some of the other key considerations related to the information disorder challenge shared by
+participants during the first session:
+   ● A need for greater coordination such as a Marshall plan-type initiative to tackle
+        information disorder and propaganda to create a data/research collective, and break
+        down silos.
+   ● This massive scale of disinformation is made worse because disinformation is cheap to
+        produce and distribute. For example, Russian (government) budget outlays alone in
+        support of state media tripled in size in 2022 ($1.5 billion). Given that the U.S. spends
+        much less than that (probably), the speakers pondered how to tackle this global
+        problem with limited resources.
+   ● Need for greater commitment to building on and understanding local need and demand
+        and making space for non-western approaches.
+   ● Advice related to how to measure the success of information resilience related
+        programming: the suggestion of looking at the micro, meso, and macro levels. At the
+        micro level, this includes measurements like audience reach and engagement, coalition
+        building and network strengthening of information integrity groups, media literacy and
+        critical thinking skills, and awareness of and ability to detect disinformation. At the meso
+
+===== page 27 [text layer] =====
+       and macro levels, we end up using proxy indicators or surveys, such as NDI and IRI
+       surveys, or indices.
+
+A breakout session led to the following key takeaways from the discussion on “What problem
+are we trying to solve?”:
+
+   ● Information disorder is not a solvable problem, but it is manageable. How do we
+     mitigate harms to an acceptable range? What is realistic to expect? How can we better
+     engage with key stakeholders?
+   ● Localization – understanding local, trusted interlocutors. Deliverer of information has to
+     be a trusted source. Work in local languages.
+   ● We need a “mega-platform” that can help with coordination and collaboration of
+     multi-level stakeholders.
+
+The second session of the Information Resilience Learning Retreat probed more deeply on
+what exactly do we mean by “Information Resilience?” Key takeaways from the session
+included:
+    ● A need for an aspirational future based on today’s and tomorrow’s technologies as well
+       as positive aspiration as opposed to counter disinformation.
+    ● The need to embrace that information resilience is more a demand side question (e.g.
+       why do people gravitate to sources, authors, etc.?).
+    ● There is a dearth of rigorous literature or evidence base for substantiating the questions
+       of ‘what works and why’.
+    ● The importance of developing better and more context specific impact models, ie the Six
+       Models of Impact: Transformative, Proactive, Opportunistic, Stabilizing, Preventative,
+       Palliative
+    ● The importance of framing responses and understandings around information resilience
+       in terms of: Resilience (ability to adapt) v. Robustness (ability to withstand)
+
+Ignite Talks: A Kaleidoscope of Information Resilience Programming
+
+The Information Resilience Learning Retreat also provided ample space for USAID’s
+implementing partners - including NGOs, think tanks, universities, and independent researchers
+to share their thoughts on innovative approaches to addressing the information disorder
+challenge through “Ignite style” talks. The below summarizes five of the presentations. Please
+find all 17 ignite talks here. Please see attachment for the full list of speakers and ignite talk
+program, which summarizes each talk.
+
+===== page 28 [text layer] =====
+                 University of Notre Dame - Media Literacy Pilots in Indonesia
+This media literary pilot, Literata.id, is a website that features instructional media literacy
+resources developed with partners at Internews and Moonshot and includes TikTok influencers
+to promote educational materials to test different ways of reaching their audience through
+micro learning and digital games. A simulated WhatsApp environment included prompts that
+encouraged users to do deeper verification. Indonesian participants were 64 percent less likely
+to report sharing false headlines after engaging with the Literara website. The "Advancing
+Media LIteracy" activity in Indonesia, implemented by Notre Dame University and partners, just
+won a bronze Webby award for the online media literacy game "Gali Fakta" (which you can play
+here:                                  brush up on your Bahasa).
+
+                                   Internews - Rooted in Trust
+“Rooted in Trust” collects rumors/misinformation related to Covid-19, other viruses/diseases
+and is working across South America, Africa, and the Middle East. The idea was to embrace and
+learn from rumors/misinformation. Users mentioned information gaps, misunderstandings,
+early warning, fears, but also hopes, aspirations, etc. Internews is working with humanitarian
+health actors, media influencers, community stakeholders - anyone who is trusted. Key
+takeaway: trust matters more than facts.
+
+                             BBC Media Action - Inoculation Theory
+This talk focused on a program that funds nation-wide quantitative and qualitative research
+and involved working on inoculation theory with University of Cambridge, featuring a pilot in
+Tunisia. The pilot included a local production team to help with localization. They published a
+report with the University of Cambridge, BBC Media Action and Jigsaw. The program will
+expand work from Tunisia to Libya.
+
+The day wrapped up with a Fireside Chat about Getting Used to Co-Existing With
+Disinformation. Is Information Disorder the New Normal and What does that Mean?
+
+This session featured a moderated discussion that expanded on the idea shared earlier in the
+Retreat that information disorder is a problem to be managed rather than solved. If
+co-existence of disinformation is the reality we all need to live with, then what are the
+challenges we face? During the session, the speakers noted that the information disorder space
+is obsessed with definitional work and creating solutions to problems that don’t exist. From a
+causal perspective, viewing information disorder as a symptom is problematic. It is critical to
+take social norms and values into consideration in what we do so people believe what we are
+doing. Speakers also noted that policy should take practitioners into consideration to help
+identify the problem set and what solutions mean for the broader good. Additionally, this
+
+===== page 29 [text layer] =====
+session highlighted concerns over norms and legal requirements associated with information
+disorder. There is a lag between the solutions we create and the problem as it continues to
+evolve. The session underscored the importance of context and tailoring solutions to the local
+environment – no one legal system or society has this issue figured out.
+
+Next Steps: As part of the DRI team is planning additional retreats, including with thought
+leaders in Global South, to delve deeper into topics such as building a monitoring and
+evaluation framework, legal and regulatory reform considerations, and coordinating
+programmatic approaches that address core priorities and mitigate harms. Participant feedback
+highlighted the need for: creating a community of practice on information integrity & resilience,
+mapping out problems and theories of change, identify gaps, learning on area; joint research on
+M&E framework (create better network around this), holding topic specific convenings (Topic
+specific convenings, e.g. health, gender, elections, war), sharing lessons learned / a “fail fest”,
+and forecasting new tech solutions, including a broader discussion on trends, futurecasting and
+imagining what information disorder will look like in the future.
+
+Attachments:
+Agenda
+Participant List
+Ignite Program
+Ignite Talks
+
+===== page 30 [text layer] =====
+                          Internal USAID Only - For Discussion Purposes
+Tab 3
+
+        Information Resilience Council Preliminary Discussion Document to Address MDM
+
+
+    EXECUTIVE SUMMARY
+
+    With misinformation, disinformation, and malinformation (MDM) becoming more ubiquitous,
+    USAID leadership has tasked the Information Resilience Council Working Group with
+    developing an agency-wide approach to address this growing threat quickly and nimbly. Clearly
+    delivering our message and telling our story gets us ahead of the false narratives and
+    misleading stories that tarnish the Agency’s reputation. To achieve this and related MDM core
+    functions for USAID, the Information Resilience Council Working Group recommends a strategic
+    approach that elevates communications, is informed by data and analytics, and provides
+    learning opportunities for staff.
+
+    Based on our initial presentation to Deputy Administrator CoLPAleman, below are preliminary
+    budget requests for DC-based staff and resources to respond immediately to MDM. Obtaining
+    some resources sooner also responds to DA Coleman’s principal concern with our nascent
+    MDM efforts - the imperative to speed up USAID response capacity now.
+
+
+        Description                                                               Amount
+
+        LPA-led global public opinion polling to understand USAID’s               $3 million
+        reputation vis-a-vis malign actors (to begin and repeat annually)
+        (PROG)
+
+        LPA-led reputation management and crisis communications staffing          $4 million
+        (contract mechanism that hires three permanent, full-time
+        communications professionals in LPA to help identify MDM trends,
+        execute corporate campaigns, and manage additional surge capacity
+        staff to Missions with severe MDM issues, and add additional DOCs
+        where needed) (PROG)
+
+        LPA-led communications training for all USAID staff on addressing         $1.5 million
+        disinformation (OE)
+
+        Travel support for senior external engagement (bilateral, multilateral,   $90,000 (OE)
+        missions, private sector, etc.) for CDDRO + direct hire staff (OE) /
+        separate from DRG or other B/IO OE requests.
+
+        Counter-MDM technology development (OE)                                   $1 million
+
+        OSINT analytics pilot (12 months) (OE)                                    $450,000
+
+        TOTAL                                                                     $10,040,000
+
+
+
+
+                                                                                                  1
+
+===== page 31 [text layer] =====
+                       Internal USAID Only - For Discussion Purposes
+
+
+These initial requests are also included in each individual Bureau’s budget submissions and are
+not meant to be duplicative; rather, we want to show how collectively they will help us address
+urgent Agency-wide MDM issues as a part of the Council’s broader MDM efforts. We will also
+coordinate with the Department of State so our strategies are aligned and work closely with
+State and other parts of the interagency to tackle MDM.
+
+
+REQUEST JUSTIFICATION
+
+1. LPA-led global public opinion polling (to begin and repeat annually)
+Conduct global public opinion polling to understand USAID’s reputation vis-a-vis malign actors
+($3 million).
+
+Data is critical to developing strategic responses grounded in evidence. Missions need baseline
+data to understand the local perception of U.S. development efforts so they can make educated
+decisions about their communications strategy and to address threats. In addition to
+understanding where USAID stacks up in relation to malign actors, polling allows us to measure
+if and how our development efforts are making an impact.
+
+Conducting our own public perception polling allows USAID to ask questions and obtain data
+that is tailored to what our communicators need to inform their work. USAID will coordinate with
+State/INR and others doing polling initiatives to shape it when possible and do not duplicate
+other USG investments. At present, this USAID investment is justified and does not overlap with
+other efforts since polling would be specific to USAID, development agencies, and perceptions
+of aid.
+
+Based on preliminary research, this level of funding would allow us to conduct baseline public
+perception research in 60-70 countries with an adequate (statistically significant) sample size of
+1,000 people in each country.
+
+
+2. LPA-led reputation management and crisis communications staffing ($4 million)
+
+LPA’s mechanism will house and centralize expertise in tackling reputation management,
+information resilience, and MDM as it relates to public affairs and public perception.
+Through this contract mechanism, LPA will hire three permanent, full-time, Washington-based
+agency experts in MDM and communications to execute important tasks related to MDM for the
+Agency, including communications threat monitoring, global trend identification, crisis
+communications, and implementing proactive reputation-building solutions. They will conduct
+real-time public threat assessments via media monitoring, social listening, and sentiment
+analysis to quickly identify and provide recommended solutions to address the threat via LPA
+communications channels.
+
+These experts will also work with other offices within LPA to craft and direct communications
+
+
+
+                                                                                                 2
+
+===== page 32 [text layer] =====
+                       Internal USAID Only - For Discussion Purposes
+
+
+campaigns that showcase USAID’s work, help advance American values and expose adversary
+propaganda and disinformation while offering powerful, on-the-ground alternatives. This LPA
+team will test and run campaigns that counter malign and anti-democratic messages and
+replicate learnings through continuous iteration. They will also work with LPA’s Public
+Engagement team to identify trusted partners who can amplify credible local voices that
+advance alternatives to violent and anti-democratic messages.
+
+In addition, when a potential MDM threat emerges that could impact our work in a country; we
+need to respond swiftly and nimbly. Like a DART team, this mechanism will also provide surge
+support and expertise in crisis communications required to meet the threat head-on and fill in
+funding and personnel gaps as they arise at Missions.
+
+3. LPA-led communications training for all USAID staff ($1.5 million)
+
+Every USAID staff member is responsible for upholding the USAID brand and its reputation. To
+do this, everyone at the Agency needs to be trained on foundational communications skills --
+specifically, developing messages that clearly articulate USAID’s impact.
+
+Despite frequent requests from the USAID workforce at all levels, there is no funding for training
+non-DOC staff on communications tactics and priorities, so this funding will allow LPA to set up
+a structure, develop a training curriculum, offer regular recurring in-person training, and make
+the training available online to everyone.
+
+Broad communications training will create a stronger workforce ready to tackle MDM globally. It
+makes raising awareness of USAID’s impact a shared responsibility and, as a result, amplifies
+our message. Communications training will show staff how to reinforce priority messages that
+demonstrate our values as an Agency so that we can weather MDM issues when they arise. By
+giving technical teams the tools to tell stories of impact that resonate with local audiences,
+USAID effectively makes all employees brand ambassadors, reinforcing the strength,
+consistency, and trustworthiness of USAID’s brand.
+
+4. Fund travel for TDYs for senior-level external engagement with peer development
+organizations, interagency partners, and field missions for direct hires (OE funded staff)
+($90,000)
+
+External engagement is one of the principal components of the USAID MDM effort, and one of
+the four working groups under the Information Resilience Council. In-person engagement is
+periodically necessary for this. Regular bureau OE travel budgets are extremely tight and in
+some cases already planned against existing priorities.
+
+USAID needs to develop and deepen relationships and be informed by engagement with other
+development organizations and field work. An example is a pending request from the European
+Union to engage in-person in a MDM retreat as peer donors. We have received similar requests
+by other multilateral organizations. In 2023, we intend to participate extensively in external
+
+
+
+                                                                                                 3
+
+===== page 33 [text layer] =====
+                       Internal USAID Only - For Discussion Purposes
+
+
+meetings, ministerials, and conferences to coordinate, share information, and rally donors on
+MDM.
+
+Travel funding will be used for senior, OE funded direct hires to:
+   ● Engage peer donors at bilateral and multilateral development organizations also tackling
+        MDM;
+   ● Collaborate with the interagency outside Washington (e.g. combatant commands);
+   ● Coordinate with foundations and think tanks working on MDM domestically and globally;
+   ● Visit field missions/countries where USAID is engaged in piloting MDM response;
+   ● Connect with domestic private sector technology companies critical to USAID’s MDM
+        response, and;
+   ● Attend MDM conferences USAID is invited to in FY23.
+
+5. Counter-MDM technology development ($1 million)
+
+Responding effectively and nimbly to MDM requires USAID to develop new capabilities and
+tools, including deployable cutting-edge technologies which can multiply the effectiveness of our
+more conventional communication approaches. The Agency has a unique opportunity to partner
+with MIT Lincoln Lab (MITLL), a world-leading technology lab that works in support of U.S.
+government agencies, through an Interagency Agreement currently being finalized by the ITR
+Cybersecurity Team. MITLL has offered to create custom counter-MDM solutions and to offer
+critically needed technical reach-back capacity for USAID on related issues.
+
+This could include technology to:
+   ● Automate the fact-checking of social media posts pertaining to USAID
+   ● Ensure data integrity and improve threat detection through data provenance analyses
+   ● Automate the generation of counter narratives to combat the spread of disinformation
+       and extremism
+
+BHA is already working with MITLL to improve the logistics of humanitarian aid delivery and has
+expressed strong satisfaction with the collaboration. Funding to initiate counter-MDM technology
+development through this IAA would allow USAID to build new partnerships, modernize our
+capabilities and approach, and improve our overall effectiveness. SEC is in agreement with this
+proposal and the Cybersecurity Team will work with them and other relevant offices on this pilot
+effort to strengthen USAID’s technology and cyber capacities to mitigate MDM risks.
+
+6. Subcontract to an appropriate vendor for a pilot program to monitor, report on, and/or mitigate
+MDM challenges facing USAID in key regions and globally ($450,000)
+
+USAID is seeking an open source intelligence capability to monitor, understand, and detect
+MDM threats in countries where USAID operates. These capabilities include the ability to:
+  ● Conduct monitoring across main stream and social media channels for MDM threats
+      (threat actor agnostic);
+  ● Conduct social listening, perception, and sentiment analysis,
+
+
+
+                                                                                                 4
+
+===== page 34 [text layer] =====
+                       Internal USAID Only - For Discussion Purposes
+
+
+   ●   Understand the impact of MDM campaigns on diverse segments of the population and
+       conduct audience segmentation;
+   ●   Produce open source investigations as needed;
+   ●   Access regional and local media networks (main stream and social media), and;
+   ●   Report risks as they arise to the private sector and governments where USAID operates
+       overseas.
+
+
+ADDENDUM
+
+The budget requests outlined above are initial prioritized requests from the Information
+Resilience Council Working Group. As we build out our approach and conduct further
+consultations with stakeholders including Agency leadership, external partners, and field staff,
+we will put together a more complete strategy and budget. Based on the work the Council has
+undertaken thus far, some of the additional asks will include:
+
+   ●   Increase communications capacity at Missions
+           ○ Establish a precedent for a minimum of four DOCs at Missions
+           ○ Professionalize communications roles by creating an official backstop
+           ○ Establish Regional Mission hubs for MDM monitoring and reputation
+               management
+   ●   Establish a minimum level of communications activity-specific funding at all Missions
+       (1-3% of the total program budget)
+   ●   Implement proactive reputation management and crisis communications campaigns
+
+
+
+
+                                                                                                   5

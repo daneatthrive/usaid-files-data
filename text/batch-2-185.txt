@@ -1,0 +1,53 @@
+===== page 1 [text layer] =====
+                                                IRC MDM Monitoring tool
+                                                   Comparison Matrix
+
+Group Requirements:
+   ● Strat Comms Requirements
+   ● SEC/MCIO Requirements
+   ● Program Requirements
+   ● Contracting Requirements
+         ○ FEDRAMP?
+         ○ GSA schedule?
+   ● Vera’s requirements
+         ○ Social listening to understand who disinformation is affecting?
+         ○ Who is being mentioned? Who is at risk?
+         ○ Ability to report back to government actors?
+   ● Global vendor vs. local solutions
+         ○ In-house algorithm that assess risk per country
+         ○ That risk would then be communicated to comms/risk
+   ● We need to come up the threat flow chart first - where are the authorities and decision making process
+         ○ authorities : sec vs rso in the field
+         ○ How will it empower us in our work
+         ○ Comms: docs, LPA
+         ○ Programs: DRG and field
+         ○ Scope in washington/or in the field
+         ○ From our perspective: what is the most immediate issue that we want to solve
+                ■ Physical safety/Protect our people - reporting is currently working/haven’t missed a threat yet
+                ■ System risk
+                ■ Communications needs
+                ■ Programming - not mission critical
+         ○ What are the various resource levels - bare minimum, medium term, ideal resource
+         ○ Whiteboarding - integrated framework
+                ■ Field, sec, risk, comms, programs, CIO
+                ■ OAA
+
+===== page 2 [text layer] =====
+                                       Two Six Tech -   Logically      Zygnal
+                                       Pulse Platform   Intelligence
+
+Pros - Program WG
+
+Pros - Comms WG
+
+Pros - Inst. Risk WG
+
+Cons - Program WG
+
+Cons - Comms WG
+
+Cons - Inst. Risk WG
+
+Outstanding questions
+
+Estimated Cost (x users, x outcomes)

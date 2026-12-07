@@ -1,0 +1,35 @@
+===== page 1 [text layer] =====
+SECTION                                                                                                  AUTHORS/POCS                             FIRST DRAFT    REVIEWED?   REVIEW POC   BEA REVIEW?   ANDREA REVIEW?   VERA REVIEW?   GC REVIEW?   DAA CLEARANCE?   GROWTH?   JUSTIN? (content transfer online)   NEXT STEP(S)   Who has to clear?
+Introduction                                                                                             Susan Abbott                             Received       No          Kris
+What is IIR and why does it matter?                                                                      Susan Abbott                             Received       No          Kris
+    IIR Concepts                                                                                         Susan Abbott                             Received       No
+    Types and sources of disinformation                                                                  Susan Abbott                             Received       No
+    The impact of disinformation on individuals and society                                              Susan Abbott                                            No
+    4 streams of IIR work                                                                                Susan Abbott                             Received       No
+    Localization and context as key to IIR programming                                                   Susan Abbott                             Not Received   No
+    IIR is a cross-cutting issue, not just a DRG issue                                                   Susan Abbott                             Received       No
+    Spotting information manipulation                                                                    Susan Abbott                             Not Received   No
+    Recognizing common information manipulation tactics                                                  Susan Abbott, Kayla Goodson              Not Received   No
+    Identifying manipulated content                                                                      Susan Abbott                             Not Received   No
+    Detecting deepfakes and manipulated information                                                      Susan Abbott                             Not Received   No
+The toolbox: "classic" approaches                                                                        Shannon Maguire, Dru Menaker             Received       No
+New topics and emerging trends
+    AI: How is information integrity and resilience affected by AI?                                      Craig Jolley, Andrew Merluzzi            Received       Yes         Kayla
+    Gender: What role does IIR play in gender equity and inclusion?                                      Kayla Goodson                            Received       No          Justin
+    Strategic communications, narratives, story-telling and SBC                                          Bea Reaud, Levi Adelman, Kama Garrison   Received       Yes         Kayla
+    Civil society and social cohesion: What role do social cohesion approaches play in supporting IIR?   Chris White                              Received       Yes         Kayla
+    Elections: what roles does IIR play in elections?                                                    Michael McNulty, David Kuennen           Received       Yes         Kayla
+    Closing civic spaces: How can we strengthen IIR in closing civic spaces?                             Dru Menaker                              In Progress    No          Justin
+    Digital safety and security                                                                          Ulvi Ismayil                             Received       Yes         Kayla
+    Economy of disinformation                                                                            Michael Wyzan                            Received       No          Justin
+    Trust and safety                                                                                     Jason Swantek                            Received       Yes         Kayla
+MERL: Tracking our work
+    M&E                                                                                                  Susan Abbott                             In Progress    No
+    Information ecosystem assessment/IIR diagnostic                                                      Susan Abbott, Bea Reaud, Justin Temple   Not Received   No
+    Regional best practices                                                                              Kris Svingen                             Received       No          Kris
+Communications and Outreach                                                                              Michelle Trueheart, Lauren Shaw          In Progress    No          Kayla
+IIR Regional Mapping Research                                                                            Susan Abbott, Justin Temple              In Progress    No
+Appendices
+    Glossary of terms                                                                                    Justin Temple                            In Progress    No
+    External resources                                                                                                                                           No
+    List of funding mechanisms?                                                                                                                                  No

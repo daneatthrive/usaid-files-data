@@ -1,0 +1,625 @@
+===== page 1 [text layer] =====
+    AA Schiffer’s Participation in an internal USAID webinar on:
+   “Building Resilience Against Disinformation as Foreign Malign
+                           Influence (FMI):
+                      Focus on E&E and Asia”
+                      March 27, 10-11:00 a.m.
+                             Link to Zoom
+
+Context:
+This meeting is an internal webinar to (1) explore the nature of the
+disinformation environment in E&E and Asia, including the primary
+instigators, the strategies they utilize, and the impact and (2) detail USAID
+approaches to addressing disinformation in both regions and beyond. It is
+done in partnership by E&E with the Asia Bureau and the Information
+Resilience Council in the Democracy, Human Rights, and Governance Center.
+This is the second Agency webinar organized by E&E with key AID/W
+stakeholders to explore elements of FMI in the countries where USAID works.
+The first such webinar was in November 2022 with ACTF and the Africa
+Bureau on FMI and corruption. During these FMI webinars, E&E also shares
+analysis from its new Malign Influence Resilience Index (MIRI).
+
+Desired Outcomes:
+  ● Explore the nature, including similarities and differences, of the
+     disinformation environment in E&E and Asia, including the actors,
+     behaviors, and impact.
+  ● Share with webinar participants from AID/W and the Missions, best
+     practices on addressing efforts to address disinformation. E&E, Asia
+     Bureau, and the Chair of the Information Resilience Council (IRC)
+     convey lessons and best practices that could be applied in settings
+     where USAID operates.
+
+Run-of-Show
+  ● Opening/ Welcome by USAID/Moldova’s Roman Purici, moderator (3
+     minutes)
+  ● Discussion with AA/Asia Michael Schiffer, AA/E&E Erin McKee, and DDI’s
+     Chief Digital Democracy and Rights Officer Vera Zakem the
+     disinformation landscape (10 Minutes)
+  ● Panelists’ discussion on how USAID is addressing MDM (10 minutes)
+  ● Discussion of examples of USAID innovations to address MDM (20
+     minutes)
+  ● Q&A Session (15 minutes, moderated by Roman Purici)
+  ● Wrap-up (1 minute, led by Roman Purici)
+
+
+
+Participants
+
+
+                                                                            1
+
+===== page 2 [text layer] =====
+                                 DRAFT
+
+
+
+USAID/E&E Assistant Administrator Erin E. McKee
+USAID/Asia Assistant Administrator Michael Schiffer
+USAID/DDI Chief Digital Democracy and Rights Officer Vera Zakem
+USAID/E&E Program Analyst, Stephen Devine
+USAID/Moldova Program Management Specialist, Democracy and
+Governance, Roman Purici
+
+
+
+
+                                                                  2
+
+===== page 3 [text layer] =====
+                               DRAFT
+
+
+
+Talking Points
+First Round of questions (3 mins per panelist):
+  ● Main Guiding Question: What are we seeing transpire
+     in the region?
+       ○ What is the difference between dis/mal/and mis-
+         information (MDM), and what is new about this
+         problem–hasn’t MDM always been around in some
+         form?
+       ○ What shape does disinformation take in your region?
+         How much of it is driven by internal versus foreign
+         actors?
+
+The use of manipulated information for political ends is not a
+recent phenomenon in Asia and the Pacific. It has existed
+throughout history and prior to the rise of the internet and social
+media: from pre-colonial political leaders, to foreign colonial
+powers, newly-minted democratic governments post-WWII, and
+global powers during the Cold War.
+
+Today, the challenge we face in Asia is one of both acceleration
+and diffusion of the information environment. The scope of
+information manipulation is broader and deeper today than ever
+before, and in recent decades, “information disorder” has
+democratized outward and downward; there is a growing number
+of “influence entrepreneurs” who are not affiliated with
+governments.
+
+The current manipulation of information in Asia, and indeed
+around the world, seems to be particularly effective in
+destabilizing democracies and shoring up authoritarian political
+systems. The explosion of cheap mobile technology across Asia
+and decline of traditional and local media allows one person – or
+a small number of individuals – to reach countless people with
+distorted information.
+
+From Central Asia to the Pacific Islands and beyond, we see this
+translate into backlashes against liberalism and progressive
+
+
+
+                                                                      3
+
+===== page 4 [text layer] =====
+                              DRAFT
+
+
+
+politics, undermining transparent democracy and curtailing the
+free flow of factual information.
+
+For instance, there has been a surge in malicious ethnically-
+targeted misinformation in a number of countries to include India,
+Burma, the Kyrgyz Republic, and Thailand. Lives have been lost in
+this process.
+
+A major concern in Asia is the government of the People’s
+Republic of China (PRC)’s proliferation of misinformation
+narratives to consolidate power at home and project power
+overseas. The U.S. needs to continue to focus our efforts to
+address the Chinese Communist Party’s approach to information,
+a challenging situation that is continuing and accelerating on the
+international stage.
+
+ For instance, we did not see the PRC sharing timely and accurate
+data leading up to and during the COVID-19 pandemic. This sort
+of behavior resulted in tangible consequences for the
+international community, and for the Chinese people themselves -
+and minimizes opportunities to prepare for the next pandemic.
+
+The CCP is of course also destroying the cultural vitality of
+its minority communities, the Uyghur and Tibetan communities
+in particular. In the case of the Uyghur genocide, the CCP simply
+denies the truth on the ground: that CCP policy is to curtail the
+birthrate among Uyghur women and erase Uyghur culture,
+denying Uyghurs the right to exist both physically and culturally.
+
+The CCP is swaying key international institutions to spread
+disinformation and curtail its culpability for COVID-19 and its
+crimes against humanity in Xinjiang by coercing institutions like
+the WHO into following its party line.
+
+A salient example of PRC propaganda is the CCP’s attempts to
+coopt the very idea of democracy for its own ends. In 2021,
+China’s State Council Information Office released a white paper
+entitled “China: Democracy That Works” and offered its
+authoritarianism as a model of ‘democracy’ to the developing
+
+
+                                                                     4
+
+===== page 5 [text layer] =====
+                               DRAFT
+
+
+
+world.
+
+Russia also influences the media environment in Asia. For the
+Kremlin, its invasion of Ukraine has led to both an increase of its
+efforts to manipulate the narrative to its advantage and in some
+cases, to fight harder to maintain the advantage. Russia’s malign
+influence is most pronounced in the former soviet states of
+Central Asia, though China’s MDM efforts also reinforce the
+Russian narrative about the war in Ukraine throughout Asia.
+
+The deep historical, linguistic, and economic ties between the
+former Soviet states of Central Asia and the Kremlin provide
+significant levers and pressure points to manipulate public opinion
+in all these states with the exception of Turkmenistan. All the
+post-Soviet states in Central Asia have taken an official position of
+neutrality in the Russian war in Ukraine.
+
+For example, the extreme reliance of the Kyrgyz economy on
+remittances from its citizens working in Russia under a visa-free
+regime makes it difficult for the government to undertake any
+direct actions against the Kremlin’s interests.
+Second round of questions (3 minutes each)
+Main Guiding Question: How are we addressing the
+challenge?
+  ● What does effective disinformation programming look
+     like in your region? Can it be effective when foreign
+     malign actors have access to vastly more resources?
+  ● What about non-programmatic approaches, including
+     leveraging interagency tools, that can yield success?
+  ● How do we measure and assess success?
+
+The Asia Bureau and missions across the region are designing and
+implementing activities that are tailored to myriad - and often
+locally-specific challenges as the trend toward authoritarianism in
+the region reaches a tipping point.
+
+We are also taking a regional and sub-regional approach to build
+and strengthen transnational networks bringing together and
+
+
+                                                                      5
+
+===== page 6 [text layer] =====
+                               DRAFT
+
+
+
+empowering champions of more democratic, inclusive, and
+accountable governance across Asia.
+
+In the data we’ve collected thus far, we’ve found that there is no
+“one-size fits all” approach to addressing misinformation in the
+region. Broadly speaking, we are seeing early successes in our
+work with the interagency and private sector to increase focus on
+media literacy, fact-checking, educating civil society and the
+media.
+
+One of USAID’s strategic advantages is our ability to form key
+relationships with the line ministries and sub-national governing
+institutions in our partner countries. This provides us with an
+opportunity to advocate for policies that promote and protect
+transparency and access to fact-based narratives and
+information. We can assert our democratic ideals attached to
+transparency and fact-based communication.
+
+For example, in the Solomon Islands, we are seeing a targeted
+mis-information campaign on the ground pertaining to one of our
+premiere livelihoods programs. Though we operate in a fairly
+constricted space, we find that our ability to model our
+democratic values in our relationships with key line ministries
+secures new opportunities for us to advocate for transparency.
+
+A recent Freedom House Report found that efforts to undermine
+are best curtailed by institutions in the Indo-Pacific region that
+promote the resilience of independent media, civil society
+activity, and local laws protecting press freedom. This calls for a
+robust MEL regime that analyzes the health and resilience (or
+conversely, vulnerability) of democratic institutions that
+encourage transparency and civic engagement.
+
+
+
+
+                                                                      6
+
+===== page 7 [text layer] =====
+DRAFT
+
+
+
+
+        7
+
+===== page 7 [OCR of page image] =====
+DRAFT
+
+7
+
+===== page 8 [text layer] =====
+                               DRAFT
+
+
+
+Innovations/Examples (5 mins each)
+
+Erin, you may be pleased that we view some of our work in
+Indonesia as the leading edge around our dis/mis-information
+work in Asia.
+
+According to the newest We Are Social report, the average
+Indonesian spends nearly 8 hours a day using the internet
+(Indonesia places 11th globally for most time spent online daily).
+Over 3 hours of this total is spent on social media (Indonesia
+places 10th globally for most time spent on social media daily).
+But its digital literacy remains only moderate, increasing the risk
+of mis/mal/disinformation being spread and consumed online.
+
+Our work in Indonesia is designed to equip millions of digital
+media users to exercise discernment and skepticism when
+encountering new stories.
+
+Our Media Literacy for New Digital Arrivals addresses four primary
+areas:
+
+
+   1. Assessing the Online and Social Media Landscape.
+      The project will develop and deliver a state of the art AI
+      system, the Misinformation Early Warning System (MEWS)
+      to identify altered and manipulated social media content
+      and disinformation, and determine how it is being spread.
+      Examples of disinformation tactics may include deepfakes
+      and social astroturfing, in which users are paid to like or
+      promote malicious content.
+   2. Adapting and Deploy Media Literacy Curricula for
+      Online and Social Media Systems. The project is
+      continuously developing education videos that feature local
+      Indonesian media literacy experts who unpack various
+      concepts related to disinformation. This content is made
+      available all over social media systems. In addition to this
+
+
+                                                                      8
+
+===== page 9 [text layer] =====
+                               DRAFT
+
+
+
+      content, the team has developed a game in which players
+      are tasked with identifying and calling-out misinformation in
+      a simulated family WhatsApp group.
+   3. Identifying and Delivering Media Literacy to New
+      Digital Arrivals. The project delivers the digitized media
+      literacy content to a selected group of social media users
+      and evaluates its performance. Scientific results show that
+      participants are nearly 50% less likely to share
+      misinformation compared to a control group.
+        o (Resource) Pilot study suggests online media literacy
+          programming reduces belief in false news in Indonesia |
+          First Monday
+   4. Engage and Equip Organizations to Counter Malign
+      Influences Online. The project seeks to develop closer
+      relationships with Indonesian- based organizations and
+      USAID partners to evolve and share best practices for
+      countering malign influences and facilitate the local
+      adoption of MEWS.
+
+In Southeast Asia more broadly, which features among the
+highest social media usage globally, we are working with ASEAN
+partners to equip educators with skills and tools to teach digital
+media literacy to counter disinformation.
+   ● We are building on this momentum with a regional project
+     that covenes participants from the media, civil society
+     organizations, and academia with experience or an interest
+     in conducting investigations into disinformation in Southeast
+     Asia. Participants are collaborating to strengthen their ability
+     to identify and respond to coordinated disinformation
+     campaigns.
+   ● The program is also delving into Platform Accountability
+     Journalism to enable participants to understand how bad
+     actors exploit social media platform architecture and what
+     kind of content and behavior is prohibited on different
+     platforms.
+
+
+                                                                    9
+
+===== page 10 [text layer] =====
+                                   DRAFT
+
+
+
+   ● Participants will be able to more effectively report on
+     platform content moderation failures as well as on significant
+     enforcement events such as Coordinated Inauthentic
+     Behavior (CIB) network takedowns.
+   ● A key goal of the program is to improve the overall standard
+     of reporting on mis- and disinformation issues in Southeast
+     Asia, particularly as it relates to democracy, human rights,
+     and governance.
+   ● This program is part of a broader USAID effort to build and
+     strengthen transnational networks bringing together and
+     empowering champions of more democratic, inclusive, and
+     accountable governance across Asia.
+
+
+
+
+Red Flags
+   ● N/A
+
+Background
+
+The Information Resilience Council:
+In October 2022, the DRG Center stood up the internal Information Resilience
+Council, which comprises experts from various geographic and functional
+bureaus focusing on how MDM affects their and the Agency’s work. The
+Council has four working groups, including on external engagement,
+reputational/operational risk, strategic communications, and programs. The
+Council was stood up after a strategic planning workshop in May 2022, to
+gather feedback on how USAID approaches MDM. Participants in the
+workshop concluded that the Agency is not well equipped to deal with MDM
+from a bureaucratic, operational, or programmatic perspective. Internally,
+USAID needs to take a more strategic approach, including through
+programming, sharing information through more formal channels and
+structures, and clarifying staff roles/leads. Externally, USAID needs to
+establish more strategic and meaningful partnerships with interagency leads
+on MDM, the technology sector, and academia, among others.
+
+The Information Resilience Council is the first step in responding to these
+needs and challenges. In the coming months, the Council will prepare
+
+
+                                                                              10
+
+===== page 11 [text layer] =====
+                                  DRAFT
+
+
+
+additional learning and programmatic resources, and host learning
+workshops with outside partners as well as internally.
+
+First FMI Webinar on Corruption:
+Our first FMI webinar was held in November 2022. For that event, E&E
+partnered with AFR, and the ACTF to hold an agency-wide webinar attended
+by 450 staff to discuss the nexus between foreign malign influence and
+endemic corruption. The panelists and audience shared feedback on
+strategies, best practices, and knowledge gaps relevant to USAID
+programming on these complex and cross-cutting issues. Additionally, the
+panelists highlighted several recent USAID endeavors aimed at better
+understanding these challenges, and helping our partners implement
+targeted programming in response, including E&E’s Malign Influence
+Resilience Index (MIRI) and associated FY 2022 Country Profiles and ACTF’s
+publishing of the Dekleptification Guide and the Guide to Countering
+Corruption Across Sectors. AFR also provided corruption perception
+highlights from the latest Afrobarometer survey focused on the USG Africa
+Strategy and African Leaders Summit.
+
+
+
+
+Attachments:
+    TAB 1: Possible Q&A
+    TAB 2: Concept Paper for Event
+    TAB 3: Agency Invitation for the Event
+    TAB 4: Malign Influence Resilience Index
+    TAB 5: Asia MDM/Information Environment Program Examples
+    TAB 6: E&E Programmatic Examples Working on MDM
+
+
+
+
+                                                                         11
+
+===== page 12 [text layer] =====
+DRAFT
+
+
+
+
+        12
+
+===== page 12 [OCR of page image] =====
+DRAFT
+
+[REDACTED]
+
+12
+
+===== page 13 [text layer] =====
+                                    DRAFT
+
+
+
+      Tab 1 - Possible Q&A
+
+      Q: How has the rise of domestic MDM influenced USAID’s
+      activities abroad?
+         ● A: It’s hard to draw a direct correlation between the two
+            trends, but USAID activity planners are aware of the growth
+            in MDM domestically and are adopting similar practices to
+            address the problem. This includes outreach to pvt sector
+            like FB and others.
+
+      Q: As you’ve described the problem with information disorder and
+      dis/misinformation stemming from state and non-state actors at
+      scale, do we realistically have the resources or capacity to
+      meaningfully address such an asymmetrical problem set?
+
+         ● A: Yes, USAID can make a meaningful contribution, working
+           together with other agencies, donors, and local partners.
+           USAID has long worked to improve access to information and
+           strengthen independent local media organizations. This
+           work remains as a core part of the solution. And over recent
+           years we have begun to understand the full scope of the
+           information disorders/MDM problem. We are now beginning
+           to design and implement programs to address its complex
+           nature.
+
+
+Q: How is USAID supporting independent media and countering
+      increased Russian and PRC disinformation?
+
+         ● A: U.S. assistance works to strengthen independent media,
+           increase access to unbiased information, and combat
+           disinformation, particularly from Russia and the PRC. USAID
+           is improving the media's capacity to provide balanced,
+           informed and unbiased reporting on key policy and public
+           interest issues; increasing media and information literacy
+           among youth and adults so that they will be more critical
+           consumers and producers of information; and improving the
+           legal enabling environment for the media.
+
+
+                                                                          13
+
+===== page 14 [text layer] =====
+                              DRAFT
+
+
+
+  ● Example: In Tajikistan, USAID partnered with a prominent
+    local civil society organization and the Bureau of Human
+    Rights and Rule of Law to conduct a workshop for lawyers
+    across the country, covering international best practices on
+    defamation law and skills and research techniques, to
+    develop effective defense strategies and protect journalists
+    against defamation lawsuits. As a result, participants noted
+    that they would be more comfortable defending the media in
+    defamation cases.
+
+
+
+Q: What role does the U.S. private sector play in achieving our
+objectives toward greater transparency and veracity of
+information accessible to the public?
+
+  ● A: US Technology and media companies have a large role to
+    play in improving the information environment and access to
+    information. In many countries Facebook, for example, is
+    the main access point for the internet. Through their user
+    and moderation policies and processes such as tracking and
+    addressing disinformation campaigns, addressing online
+    harassment they can greatly improve the information
+    environment.
+
+
+
+Q: How do you navigate exceptionally closed spaces? Some of our
+partner countries, for example, wouldn’t even allow us to
+acknowledge the presence of COVID-19 - which served as a major
+inhibitor to our implementing partners.
+
+  ● A: Access to information is just one of many problems in
+    closed spaces that are part of a larger problem. Developing
+    and sustaining effective approaches to democracy
+    assistance in countries with severe restrictions on civil
+    liberties and political rights is one of the most difficult
+
+
+                                                                  14
+
+===== page 15 [text layer] =====
+                             DRAFT
+
+
+
+    challenges USAID and implementers face. Though they may
+    welcome assistance in other development sectors,
+    governments in these countries are often resistant to
+    democracy assistance including transparency of
+    information. In these contexts a long term perspective is
+    needed to engage and work with civil society, and diaspora
+    and regional actors in improving information access.
+    Example activities to achieve this include building networks
+    among regional civil society, media organizations and
+    journalists, and providing training and technical support to
+    journalists and civil society.
+
+Additional Examples from Central Asia
+
+  ● Additional Uzbekistan example:
+
+      ○ In 2021, USAID’s Central Asia Regional Mission issued
+         content production fellowships to Uzbekistani
+         journalists and bloggers that resulted in 300 pieces of
+         multimedia content that were viewed over 2.7 million
+         times and served to increase the supply of fact-based
+         information as an alternative to Russian propaganda.
+  ● Additional Kyrgyz Republic example:
+      ○ In the Kyrgyz Republic, social media campaigns
+         mitigating pervasive mis- and disinformation reached
+         2.3 million views, which is equivalent to an estimated
+         70 percent of internet users in the Kyrgyz Republic.
+         Public service announcements on 25 major TV
+         channels, with an estimated overall coverage of 97
+         percent of the country’s population.
+
+       ○ In 2021, the Kyrgyz Republic’s vibrant independent
+         media faced sharp revenue shortages from the
+         pandemic-related economic downturn and repeated
+         threats to journalists and press freedoms during the
+         political crisis. To support the sector through these
+
+
+                                                                   15
+
+===== page 16 [text layer] =====
+                            DRAFT
+
+
+
+       hardships, USAID provided grants to 13 media outlets
+       and partnered closely with five key, independent
+       outlets there, which have been able to broadcast about
+       65% more local content and increased their advertising
+       revenues by about 54% despite the pandemic.
+
+● On June 9-10, the USAID’s Central Asia Media Program
+  (MediaCAMP) hosted its first International Media Literacy
+  Conference in Almaty, Kazakhstan, gathering 42 media
+  literacy experts from Central Asia and beyond to discuss the
+  development of comprehensive country-level Media and
+  Information Literacy strategies. The event involved Central
+  Asian government ministries, including the Ministries of
+  Education from Tajikistan and Uzbekistan, as well as the
+  Ministry of Information and Social Development of
+  Kazakhstan. The participants discussed trends in promoting
+  media literacy, society’s resilience to disinformation in times
+  of crisis, new standards for media literacy education, and the
+  specific challenges of disinformation in Central Asia along
+  with ways to address them.
+
+
+
+
+                                                               16
