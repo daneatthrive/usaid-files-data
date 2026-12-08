@@ -77,6 +77,38 @@
   .section-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
   .section-controls label { font-size: 12px; color: var(--text-dim); display: flex; gap: 5px; align-items: center; }
   code { background: #1a1f27; padding: 1px 4px; border-radius: 3px; font-size: 12px; }
+  /* finer-detail drill-throughs: a mini composition bar next to any rolled-up count, and a flash to show where a click landed */
+  .mini-bar { display: inline-flex; width: 56px; height: 8px; border-radius: 2px; overflow: hidden; vertical-align: middle; background: #1a1f27; margin-left: 6px; }
+  .mini-seg { height: 100%; }
+  .mini-seg.funded { background: var(--funded); }
+  .mini-seg.done { background: var(--done); }
+  .mini-seg.proposed { background: var(--proposed); }
+  .mini-seg.discussed { background: var(--discussed); }
+  @keyframes flashBg { from { background: #1b2a44; } to { background: transparent; } }
+  .flash-target { animation: flashBg 1000ms ease; border-radius: 6px; }
+  .drill-link { font-size: 11px; }
+  #place-breakdown { margin: 4px 0 0; }
+  html { color-scheme: dark; }
+  /* Same-page page-text viewer: explicit dark colors so forced-theme inversion cannot make the words white-on-white. */
+  #text-viewer {
+    position: fixed; inset: 0; z-index: 40;
+    background: #0f1216; color: #d8dee6;
+    display: flex; flex-direction: column;
+  }
+  #text-viewer[hidden] { display: none; }
+  .tv-bar {
+    position: sticky; top: 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    padding: 10px 16px; background: #161b22; border-bottom: 1px solid #2a313c; color: #d8dee6;
+  }
+  .tv-bar .note { color: #8b96a5; }
+  #tv-pre {
+    flex: 1; margin: 0; padding: 24px 28px 64px;
+    white-space: pre-wrap; word-break: break-word;
+    font: 14px/1.6 ui-monospace, Menlo, Consolas, monospace;
+    color: #d8dee6; background: #0f1216;
+  }
+  #tv-pre mark { background: #ffe066; color: #111; padding: 1px 0; }
+  body.tv-open { overflow: hidden; }
 </style>
 </head>
 <body>
@@ -96,6 +128,16 @@
     end dates is the 34 awards matched to USAspending.gov; each figure shown is that <b>whole award</b>, not the slice described
     in the passage that cites it, and figures are never added across awards.
   </div>
+  <p class="note">
+    Drilling in: click a bar segment or a place to filter sections 3 and 4 (the page jumps to the matching rows and briefly
+    highlights them); every document and award is a disclosure you can open for its rows, with a small bar showing its own
+    mix of evidence grades before you open it; every row's <b>text</b> link opens that page's own full text on this page
+    with the exact words behind the quotation highlighted (dark background, light text, yellow mark — the browser's own
+    <code>.txt</code> viewer can invert to white-on-white). Extra spaces a scanned page's text sometimes carries are
+    allowed for; it always opens the right document and page even on the rare page where it cannot pinpoint the exact words.
+    Hold Ctrl or Cmd and click <b>text</b> for the raw file instead. Documents stay closed until you open them, so the
+    first screen is the chart rather than 4,491 quotations.
+  </p>
 
   <h2>1. Rows by activity, stacked by evidence grade</h2>
   <div class="section-controls">
@@ -120,8 +162,9 @@
     <select id="place-select"><option value="">— filter by place —</option></select>
     <span class="note" id="place-note"></span>
   </div>
+  <p class="note" id="place-breakdown"></p>
 
-  <h2>3. Documents and the exact quotation</h2>
+  <h2 id="doc-section-anchor">3. Documents and the exact quotation</h2>
   <div class="section-controls">
     <span class="note" id="filter-summary"></span>
     <button id="clear-all">clear all filters</button>
@@ -160,6 +203,14 @@
     <a href="../index/by_country.md">rows by place</a> · <a href="../QUERY.md">worked SQL questions</a>.
   </p>
 </main>
+<div id="text-viewer" hidden>
+  <div class="tv-bar">
+    <button type="button" id="tv-close">close</button>
+    <span class="note" id="tv-note"></span>
+    <a id="tv-raw" href="#">raw .txt</a>
+  </div>
+  <pre id="tv-pre"></pre>
+</div>
 
 <script>
 "use strict";
@@ -214,6 +265,11 @@ const els = {
   awardAxis: document.getElementById("award-axis"),
   awardList: document.getElementById("award-list"),
   unmatchedList: document.getElementById("unmatched-list"),
+  textViewer: document.getElementById("text-viewer"),
+  tvClose: document.getElementById("tv-close"),
+  tvNote: document.getElementById("tv-note"),
+  tvRaw: document.getElementById("tv-raw"),
+  tvPre: document.getElementById("tv-pre"),
 };
 
 // ---------------------------------------------------------------- state, kept in the URL query string
@@ -294,6 +350,8 @@ let ROW_PLACES = new Map(); // uid -> [place,...] (NO_PLACE if none)
 let ROW_AWARD_IDS = new Map(); // uid -> [award_id,...] matched
 let ACTIVITY_TOTALS = []; // [{code, funded, done, proposed, discussed, total}]
 let PLACE_COUNTS = new Map(); // place -> row count (mentions)
+let ROW_BY_UID = new Map();
+let DOC_LIST_ROWS = new Map(); // doc_id -> matching rows for the current filters (filled when a disclosure is opened)
 
 function splitPlaces(country) {
   const c = (country || "").trim();
@@ -307,7 +365,9 @@ function build() {
   for (const code of Object.keys(ACTIVITY_MEANINGS)) byActivity.set(code, { code, funded: 0, done: 0, proposed: 0, discussed: 0 });
   const awardIdsNormalized = new Map(AWARDS.map((a) => [normalizeAwardToken(a.award_id), a.award_id]));
 
+  ROW_BY_UID = new Map();
   for (const r of ROWS) {
+    ROW_BY_UID.set(r.uid, r);
     const bucket = byActivity.get(r.activity);
     if (bucket) {
       const g = GRADE_BY_KEY[r.grade];
@@ -362,6 +422,7 @@ function renderActivityChart() {
       state.activity = state.activity === a.code && !state.grade ? "" : a.code;
       state.grade = "";
       onFilterChange();
+      if (state.activity) drillTo(document.getElementById("doc-section-anchor"));
     });
     if (state.activity === a.code) label.style.color = "#fff";
     const track = document.createElement("div");
@@ -382,6 +443,7 @@ function renderActivityChart() {
         state.activity = same ? "" : a.code;
         state.grade = same ? "" : g.key;
         onFilterChange();
+        if (state.activity) drillTo(document.getElementById("doc-section-anchor"));
       });
       track.appendChild(seg);
     }
@@ -410,6 +472,21 @@ function renderPlaceSelect() {
   els.placeNote.textContent = `${(ROWS.length - noPlaceN).toLocaleString("en-US")} rows name a place (${(PLACE_COUNTS.size - 1).toLocaleString("en-US")} distinct places, ${mentions.toLocaleString("en-US")} mentions, since a row can name several); ${noPlaceN.toLocaleString("en-US")} name none.`;
 }
 
+// A place's own evidence-grade breakdown, independent of the activity/grade filters above — finer detail on the place
+// itself before committing to it as a filter.
+function renderPlaceBreakdown() {
+  const el = document.getElementById("place-breakdown");
+  if (!state.place) {
+    el.innerHTML = "";
+    return;
+  }
+  const rows = ROWS.filter((r) => ROW_PLACES.get(r.uid).map((p) => p.toLowerCase()).includes(state.place));
+  const label = window.PLACE_LABEL.get(state.place) || state.place;
+  const counts = gradeCounts(rows);
+  el.innerHTML = `${escapeHTML(label)}: ${rows.length.toLocaleString("en-US")} rows name this place (any activity) — `
+    + GRADES.map((g) => `${counts[g.short]} ${g.word}`).join(" · ") + miniGradeBarHTML(rows);
+}
+
 // ---------------------------------------------------------------- row/document filtering, shared by sections 3 and 4
 function rowMatchesEvidenceFilters(r) {
   if (state.activity && r.activity !== state.activity) return false;
@@ -430,6 +507,123 @@ function gradeChipHTML(gradeKey) {
   return `<span class="grade-chip ${g.short}">${g.word}</span>`;
 }
 
+// A small composition bar: the finer detail (grade mix) behind a rolled-up count, without opening it.
+function gradeCounts(rows) {
+  const counts = { funded: 0, done: 0, proposed: 0, discussed: 0 };
+  for (const r of rows) {
+    const g = GRADE_BY_KEY[r.grade];
+    if (g) counts[g.short]++;
+  }
+  return counts;
+}
+function miniGradeBarHTML(rows) {
+  if (!rows.length) return "";
+  const counts = gradeCounts(rows);
+  const total = rows.length;
+  const title = GRADES.map((g) => `${g.word}: ${counts[g.short]}`).join(" · ");
+  const segs = GRADES.filter((g) => counts[g.short]).map(
+    (g) => `<span class="mini-seg ${g.short}" style="width:${(counts[g.short] / total) * 100}%"></span>`
+  ).join("");
+  return `<span class="mini-bar" title="${escapeHTML(title)}">${segs}</span>`;
+}
+
+// The stored quotes are the clean reading of a page; the page's own text (text/*.txt) can carry extraction artifacts
+// (a stray space inside a word, from OCR or a column layout). Find the quote allowing extra whitespace anywhere,
+// scoped to the row's own page where the file marks pages.
+const DOC_TEXT_CACHE = new Map();
+function fetchDocText(docId) {
+  if (!DOC_TEXT_CACHE.has(docId)) {
+    DOC_TEXT_CACHE.set(docId, fetchText(`../text/${docId}.txt`).catch(() => null));
+  }
+  return DOC_TEXT_CACHE.get(docId);
+}
+function sliceForPage(fullText, page) {
+  const markerRe = /^===== page (\d+) \[[^\]]*\] =====$/gm;
+  const markers = [];
+  let m;
+  while ((m = markerRe.exec(fullText))) markers.push({ page: Number(m[1]), start: m.index, headerEnd: markerRe.lastIndex });
+  if (!markers.length) return fullText;
+  let out = "";
+  for (let i = 0; i < markers.length; i++) {
+    if (markers[i].page !== page) continue;
+    const end = i + 1 < markers.length ? markers[i + 1].start : fullText.length;
+    out += fullText.slice(markers[i].headerEnd, end) + "\n";
+  }
+  return out || fullText;
+}
+function fuzzyQuoteRegex(quote) {
+  const body = [...quote.trim()].map((c) => (/\s/.test(c) ? "\\s+" : c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*")).join("");
+  return new RegExp(body);
+}
+function findContext(fullText, page, quote) {
+  const scoped = sliceForPage(fullText, page) || fullText;
+  if (quote && quote.trim()) {
+    const re = fuzzyQuoteRegex(quote);
+    let m = scoped.match(re), within = scoped;
+    if (!m) { m = fullText.match(re); within = fullText; }
+    if (m) return { text: within, matchStart: m.index, matchLen: m[0].length };
+  }
+  return { text: scoped, matchStart: -1, matchLen: 0 };
+}
+function closeTextViewer() {
+  els.textViewer.hidden = true;
+  document.body.classList.remove("tv-open");
+  els.tvPre.replaceChildren();
+}
+function renderTextViewer(docId, page, quote) {
+  const rawHref = `../text/${encodeURIComponent(docId)}.txt`;
+  els.tvRaw.href = rawHref;
+  els.tvNote.textContent = `${docId} · page ${page} · loading…`;
+  els.tvPre.textContent = "";
+  els.textViewer.hidden = false;
+  document.body.classList.add("tv-open");
+  els.tvClose.focus();
+  fetchDocText(docId).then((text) => {
+    if (els.textViewer.hidden) return;
+    if (!text) {
+      els.tvNote.textContent = `${docId} · page ${page} · could not load the page text (try raw .txt)`;
+      return;
+    }
+    const ctx = findContext(text, Number(page), quote);
+    els.tvPre.replaceChildren();
+    if (ctx.matchStart >= 0) {
+      els.tvPre.append(ctx.text.slice(0, ctx.matchStart));
+      const mark = document.createElement("mark");
+      mark.id = "tv-mark";
+      mark.textContent = ctx.text.slice(ctx.matchStart, ctx.matchStart + ctx.matchLen);
+      els.tvPre.append(mark);
+      els.tvPre.append(ctx.text.slice(ctx.matchStart + ctx.matchLen));
+      els.tvNote.textContent = `${docId} · page ${page} · highlighted: the words behind the quotation, found allowing for the page's own extraction spacing`;
+      mark.scrollIntoView({ block: "center" });
+    } else {
+      els.tvPre.textContent = ctx.text;
+      els.tvNote.textContent = `${docId} · page ${page} · could not pinpoint the exact words; showing the page (or the whole file if pages are not marked)`;
+    }
+  });
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a.drill-text-link");
+  if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const r = ROW_BY_UID.get(a.dataset.uid);
+  if (!r) return;
+  const which = a.dataset.which;
+  const quote = which === "quote2" ? r.quote2 : r.quote;
+  const page = which === "quote2" ? r.quote2_page : r.page;
+  renderTextViewer(r.doc_id, page, quote);
+});
+
+// Scroll to and briefly highlight a section, so a click on a chart or a place visibly lands on its finer detail.
+function drillTo(el) {
+  if (!el) return;
+  el.scrollIntoView({ behavior: "smooth", block: "start" });
+  el.classList.remove("flash-target");
+  requestAnimationFrame(() => {
+    el.classList.add("flash-target");
+    setTimeout(() => el.classList.remove("flash-target"), 1000);
+  });
+}
+
 function escapeHTML(s) {
   return (s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
@@ -441,16 +635,20 @@ function rowCardHTML(r, doc) {
   const printedBits = [];
   if (r.amount_printed) printedBits.push(`<span>amount printed: <b>${escapeHTML(r.amount_printed)}</b></span>`);
   if (r.period_printed) printedBits.push(`<span>period printed: <b>${escapeHTML(r.period_printed)}</b></span>`);
-  const quote2 = r.quote2 && r.quote2.trim()
-    ? `<blockquote>&ldquo;${escapeHTML(r.quote2)}&rdquo; <span class="note">(page ${r.quote2_page})</span></blockquote>`
+  const textBase = doc ? `../text/${encodeURIComponent(doc.id)}.txt` : "";
+  const textLinkAttrs = (which) => doc
+    ? `href="${textBase}" class="drill-link drill-text-link" data-uid="${escapeHTML(r.uid)}" data-which="${which}"`
     : "";
-  const textLink = doc ? `../text/${encodeURIComponent(doc.id)}.txt` : "";
+  const quote2 = r.quote2 && r.quote2.trim()
+    ? `<blockquote>&ldquo;${escapeHTML(r.quote2)}&rdquo; <span class="note">(page ${r.quote2_page}
+        · <a ${textLinkAttrs("quote2")}>find in page text</a>)</span></blockquote>`
+    : "";
   const cardLink = doc ? `../index/doc/${encodeURIComponent(doc.id)}.md` : "";
   return `
     <div class="row-card" id="row-${r.uid}">
       <div class="meta">
         <code>${r.uid}</code> ${gradeChipHTML(r.grade)} <span>page ${r.page}</span> <span>${r.activity}</span>
-        ${doc ? `<a href="${cardLink}">card</a> <a href="${textLink}">text</a> ${doc.address_on_usaid_gov ? `<a href="${escapeHTML(doc.address_on_usaid_gov)}">usaid.gov</a>` : ""}` : ""}
+        ${doc ? `<a href="${cardLink}">card</a> <a ${textLinkAttrs("quote")}>text</a> ${doc.address_on_usaid_gov ? `<a href="${escapeHTML(doc.address_on_usaid_gov)}">usaid.gov</a>` : ""}` : ""}
       </div>
       <div>${escapeHTML(r.what)}</div>
       <blockquote>&ldquo;${escapeHTML(r.quote)}&rdquo;</blockquote>
@@ -487,13 +685,28 @@ function renderDocList() {
     });
     const title = doc ? doc.title_on_usaid_gov : docId;
     parts.push(`
-      <details class="doc">
+      <details class="doc" data-doc-id="${escapeHTML(docId)}">
         <summary><span>${escapeHTML(title)} <span class="note">(${escapeHTML(docId)}${doc ? ", " + escapeHTML(doc.type_on_usaid_gov) : ""})</span></span>
-        <span class="n">${rows.length} of ${doc ? doc.rows : "?"} rows</span></summary>
-        ${rows.map((r) => rowCardHTML(r, doc)).join("")}
+        <span class="n">${rows.length} of ${doc ? doc.rows : "?"} rows${miniGradeBarHTML(rows)}</span></summary>
+        <div class="doc-body"></div>
       </details>`);
   }
+  DOC_LIST_ROWS = byDoc;
   els.docList.innerHTML = parts.join("");
+  for (const details of els.docList.querySelectorAll("details.doc")) {
+    details.addEventListener("toggle", () => {
+      if (!details.open || details.dataset.filled) return;
+      details.dataset.filled = "1";
+      const id = details.dataset.docId;
+      const rows = DOC_LIST_ROWS.get(id) || [];
+      const doc = DOCS.get(id);
+      details.querySelector(".doc-body").innerHTML = rows.map((r) => rowCardHTML(r, doc)).join("");
+    });
+  }
+  if (anyEvidenceFilterActive()) {
+    const first = els.docList.querySelector("details.doc");
+    if (first) first.open = true;
+  }
 }
 
 function renderFilterSummary() {
@@ -583,7 +796,7 @@ function renderAwardList() {
           <div>
             <div>${escapeHTML(a.recipient)} <span class="note">· ${escapeHTML(a.type)}</span></div>
             <div class="award-timeline-track"><div class="award-timeline-fill" style="left:${left}%;width:${width}%"></div></div>
-            <div class="note">${a.start} &ndash; ${a.end} · <code>${escapeHTML(a.award_id)}</code> · ${citing.length} citing row${citing.length === 1 ? "" : "s"}</div>
+            <div class="note">${a.start} &ndash; ${a.end} · <code>${escapeHTML(a.award_id)}</code> · ${citing.length} citing row${citing.length === 1 ? "" : "s"}${miniGradeBarHTML(citing)}</div>
           </div>
           <div class="award-dollars">Obligated <b>${fmtMoney(+a.total_obligation)}</b><br>Paid out <b>${fmtMoney(+a.total_outlay)}</b></div>
           <div><a href="https://www.usaspending.gov/award/${encodeURIComponent(a.unique_key)}" target="_blank" rel="noopener">USAspending ↗</a></div>
@@ -650,6 +863,8 @@ function wireControls() {
   els.placeSelect.addEventListener("change", () => {
     state.place = els.placeSelect.value;
     onFilterChange();
+    renderPlaceBreakdown();
+    if (state.place) drillTo(document.getElementById("doc-section-anchor"));
   });
   els.clearAll.addEventListener("click", () => {
     state = { activity: "", grade: "", place: "", recipient: "", endMin: "", startMax: "", hideInternal: state.hideInternal };
@@ -658,6 +873,7 @@ function wireControls() {
     els.awardEndMin.value = "";
     els.awardStartMax.value = "";
     onFilterChange();
+    renderPlaceBreakdown();
   });
   els.copyLink.addEventListener("click", async () => {
     try {
@@ -692,6 +908,10 @@ function wireControls() {
     writeState();
     renderAwardList();
   });
+  els.tvClose.addEventListener("click", closeTextViewer);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !els.textViewer.hidden) closeTextViewer();
+  });
 }
 
 async function main() {
@@ -711,6 +931,7 @@ async function main() {
     wireControls();
     renderActivityChart();
     renderPlaceSelect();
+    renderPlaceBreakdown();
     renderFilterSummary();
     renderDocList();
     renderAwardAxis();

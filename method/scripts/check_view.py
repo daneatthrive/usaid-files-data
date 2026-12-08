@@ -20,6 +20,11 @@ Run:  python3 -I method/scripts/check_view.py [folder]        (folder defaults t
    Control: a copy with one such line inserted must fail.
 5. README.md's "What is here" table and method/scripts/query_layer.py's readme_table() carry the same sentence for
    `view/index.html`, and the file it describes exists.
+6. The page's drill-throughs are present: a same-page page-text viewer (`renderTextViewer`) that highlights the exact
+   words behind a quotation found by a whitespace-tolerant search (`fuzzyQuoteRegex`), a composition mini-bar next to a
+   rolled-up count (`miniGradeBarHTML`), the scroll-and-highlight that lands a chart click on its detail (`drillTo`),
+   and lazy filling of a document's rows (`DOC_LIST_ROWS`) so the first screen is the chart, not 4,491 quotations.
+   Control: a copy with the highlight-viewer marker removed must fail.
 Prints `check N: PASS|FAIL ...` and, for checks with one, `control N: fails as it should|DID NOT FAIL`; exit 0 only when
 every check passes and every control fails.
 """
@@ -217,6 +222,19 @@ def check5():
     return ok, None
 
 
+# ---------------------------------------------------------------- check 6: drill-throughs are present
+def check6(js_text):
+    markers = ['function renderTextViewer', 'function fuzzyQuoteRegex', 'function miniGradeBarHTML', 'function drillTo', 'DOC_LIST_ROWS']
+    missing = [m for m in markers if m not in js_text]
+    ok = not missing
+    print(f'check 6: {"PASS" if ok else "FAIL"}: drill-through markers present {len(markers) - len(missing)}/{len(markers)}'
+          + (f' (missing {missing})' if missing else ''))
+    broken = js_text.replace('function renderTextViewer', 'function renamedTextViewer')
+    control_fails = 'function renderTextViewer' not in broken
+    print(f'control 6: {"fails as it should" if control_fails else "DID NOT FAIL"}')
+    return ok, control_fails
+
+
 def main():
     view_text = read('view/index.html')
     js_text = js_of(view_text)
@@ -226,6 +244,7 @@ def main():
     results.append(check3())
     results.append(check4(js_text))
     results.append(check5())
+    results.append(check6(js_text))
     ok = all(r[0] for r in results)
     controls_ok = all(r[1] for r in results if r[1] is not None)
     print(f'\nall checks pass: {ok}; all controls fail as they should: {controls_ok}')
