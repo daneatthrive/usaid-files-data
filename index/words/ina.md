@@ -1,7 +1,7 @@
 # Words beginning with "ina"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ina.md (links below are relative to it).
-A word beginning with "ina" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ina" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ina: 1 page in 1 document: [batch-2-057](../doc/batch-2-057.md) p. 3
 - inability: 17 pages in 11 documents: [batch-2-089](../doc/batch-2-089.md) p. 3, 6; [batch-2-116](../doc/batch-2-116.md) p. 4, 7; [batch-2-127](../doc/batch-2-127.md) p. 3; [batch-2-190](../doc/batch-2-190.md) p. 3; [publication-001](../doc/publication-001.md) p. 5; [publication-018](../doc/publication-018.md) p. 50; [publication-054](../doc/publication-054.md) p. 72, 73, 105, 116; [publication-088](../doc/publication-088.md) p. 4; [publication-095](../doc/publication-095.md) p. 3, 5; [publication-193](../doc/publication-193.md) p. 3; [publication-251](../doc/publication-251.md) p. 2

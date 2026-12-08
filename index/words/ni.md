@@ -1,7 +1,7 @@
 # Words beginning with "ni"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ni.md (links below are relative to it).
-A word beginning with "ni" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ni" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - niarchos: 1 page in 1 document: [publication-035](../doc/publication-035.md) p. 1
 - nias: 1 page in 1 document: [publication-026](../doc/publication-026.md) p. 15

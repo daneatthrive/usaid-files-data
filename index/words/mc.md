@@ -1,7 +1,7 @@
 # Words beginning with "mc"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mc.md (links below are relative to it).
-A word beginning with "mc" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mc" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - mc2: 1 page in 1 document: [batch-2-030](../doc/batch-2-030.md) p. 8
 - mcamilleri: 10 pages in 8 documents: [batch-2-059](../doc/batch-2-059.md) p. 1; [publication-101](../doc/publication-101.md) p. 1; [publication-111](../doc/publication-111.md) p. 1; [publication-113](../doc/publication-113.md) p. 2, 3; [publication-156](../doc/publication-156.md) p. 1; [publication-171](../doc/publication-171.md) p. 1, 2; [publication-199](../doc/publication-199.md) p. 1; [publication-201](../doc/publication-201.md) p. 2

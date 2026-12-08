@@ -1,7 +1,7 @@
 # Words beginning with "enc"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/enc.md (links below are relative to it).
-A word beginning with "enc" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "enc" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - encapsulates: 3 pages in 3 documents: [batch-2-030](../doc/batch-2-030.md) p. 4; [publication-003](../doc/publication-003.md) p. 128; [publication-049](../doc/publication-049.md) p. 61
 - ence: 1 page in 1 document: [publication-198](../doc/publication-198.md) p. 1

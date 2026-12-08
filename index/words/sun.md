@@ -1,7 +1,7 @@
 # Words beginning with "sun"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sun.md (links below are relative to it).
-A word beginning with "sun" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sun" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - sun: 19 pages in 15 documents: [batch-2-002](../doc/batch-2-002.md) p. 1; [batch-2-056](../doc/batch-2-056.md) p. 3; [batch-2-060](../doc/batch-2-060.md) p. 1; [batch-2-091](../doc/batch-2-091.md) p. 1; [batch-2-108](../doc/batch-2-108.md) p. 2; [batch-2-187](../doc/batch-2-187.md) p. 5, 10; [publication-046](../doc/publication-046.md) p. 3, 4, 5; [publication-070](../doc/publication-070.md) p. 1; [publication-072](../doc/publication-072.md) p. 1; [publication-075](../doc/publication-075.md) p. 2; [publication-165](../doc/publication-165.md) p. 1; [publication-184](../doc/publication-184.md) p. 3, 4; [publication-203](../doc/publication-203.md) p. 1; [publication-226](../doc/publication-226.md) p. 1; [publication-229](../doc/publication-229.md) p. 1
 - sunda: 1 page in 1 document: [publication-026](../doc/publication-026.md) p. 15

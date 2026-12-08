@@ -1,7 +1,7 @@
 # Words beginning with "pav"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pav.md (links below are relative to it).
-A word beginning with "pav" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pav" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pave: 2 pages in 2 documents: [publication-002](../doc/publication-002.md) p. 13; [publication-010](../doc/publication-010.md) p. 3
 - paved: 2 pages in 2 documents: [publication-054](../doc/publication-054.md) p. 79; [publication-083](../doc/publication-083.md) p. 13

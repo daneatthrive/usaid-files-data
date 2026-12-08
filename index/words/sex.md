@@ -1,7 +1,7 @@
 # Words beginning with "sex"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sex.md (links below are relative to it).
-A word beginning with "sex" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sex" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - sex: 5 pages in 5 documents: [publication-003](../doc/publication-003.md) p. 136; [publication-049](../doc/publication-049.md) p. 68; [publication-064](../doc/publication-064.md) p. 6; [publication-121](../doc/publication-121.md) p. 4; [publication-130](../doc/publication-130.md) p. 2
 - sexism: 1 page in 1 document: [publication-121](../doc/publication-121.md) p. 8

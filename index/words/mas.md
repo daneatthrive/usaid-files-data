@@ -1,7 +1,7 @@
 # Words beginning with "mas"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mas.md (links below are relative to it).
-A word beginning with "mas" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mas" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - mas: 3 pages in 2 documents: [publication-199](../doc/publication-199.md) p. 2, 3; [publication-217](../doc/publication-217.md) p. 1
 - masha: 8 pages in 2 documents: [publication-046](../doc/publication-046.md) p. 7, 15, 22, 30, 37, 45, 53; [publication-202](../doc/publication-202.md) p. 3

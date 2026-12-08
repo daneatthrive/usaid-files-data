@@ -1,7 +1,7 @@
 # Words beginning with "leg"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/leg.md (links below are relative to it).
-A word beginning with "leg" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "leg" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - leg: 2 pages in 2 documents: [batch-2-148](../doc/batch-2-148.md) p. 3; [publication-237](../doc/publication-237.md) p. 2
 - legacies: 32 pages in 1 document: [publication-054](../doc/publication-054.md) p. 9, 21, 22, 23, 25, 27, 30, 33, 35, 39, 41, 43, 47, 51, 52, 53, 56, 60, 62, 64, 68, 70, 72, 76, 79, 82, 85, 89, 101, 110, 111, 113

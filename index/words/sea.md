@@ -1,7 +1,7 @@
 # Words beginning with "sea"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sea.md (links below are relative to it).
-A word beginning with "sea" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sea" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - sea: 25 pages in 14 documents: [publication-003](../doc/publication-003.md) p. 19, 29; [publication-014](../doc/publication-014.md) p. 46; [publication-018](../doc/publication-018.md) p. 59; [publication-022](../doc/publication-022.md) p. 108; [publication-026](../doc/publication-026.md) p. 15; [publication-031](../doc/publication-031.md) p. 2, 4, 6; [publication-041](../doc/publication-041.md) p. 43; [publication-054](../doc/publication-054.md) p. 47, 55, 56, 60, 82, 85; [publication-059](../doc/publication-059.md) p. 27; [publication-115](../doc/publication-115.md) p. 2; [publication-122](../doc/publication-122.md) p. 1, 2, 3, 4; [publication-196](../doc/publication-196.md) p. 5; [publication-197](../doc/publication-197.md) p. 4; [publication-229](../doc/publication-229.md) p. 1
 - seafood: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 84

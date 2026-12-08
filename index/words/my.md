@@ -1,7 +1,7 @@
 # Words beginning with "my"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/my.md (links below are relative to it).
-A word beginning with "my" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "my" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - myanmar: 34 pages in 15 documents: [batch-2-066](../doc/batch-2-066.md) p. 15; [batch-2-068](../doc/batch-2-068.md) p. 1; [batch-2-171](../doc/batch-2-171.md) p. 2; [publication-002](../doc/publication-002.md) p. 19; [publication-003](../doc/publication-003.md) p. 76, 79, 80, 105, 112, 154, 160; [publication-014](../doc/publication-014.md) p. 49; [publication-015](../doc/publication-015.md) p. 7, 8; [publication-020](../doc/publication-020.md) p. 3; [publication-031](../doc/publication-031.md) p. 1, 2, 5, 7; [publication-047](../doc/publication-047.md) p. 1, 3; [publication-049](../doc/publication-049.md) p. 9, 12, 13, 37, 43, 83, 87; [publication-054](../doc/publication-054.md) p. 16, 94, 97; [publication-066](../doc/publication-066.md) p. 6; [publication-088](../doc/publication-088.md) p. 9; [publication-130](../doc/publication-130.md) p. 5
 - myers: 3 pages in 3 documents: [publication-022](../doc/publication-022.md) p. 17; [publication-112](../doc/publication-112.md) p. 1; [publication-256](../doc/publication-256.md) p. 1

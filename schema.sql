@@ -40,11 +40,11 @@ CREATE TABLE documents (
   sha256 TEXT,
   -- how the file was shown to be usaid.gov's (proof/verification.tsv)
   proof_of_copy TEXT,
-  -- pages of the document (for a video: ten-minute segments of its transcript)
+  -- pages of the document; empty for a video (its ten-minute transcript segments are lines of `pages`)
   pages INTEGER,
-  -- pages with a usable text layer
+  -- pages whose text layer is long enough to use (the rule: FIELDS.md, documents.tsv)
   pages_with_text_layer INTEGER,
-  -- pages with no usable text layer, read by OCR of the page image
+  -- the other pages (`pages` minus `pages_with_text_layer`), whose text layer is too short to use; not every one has an OCR line in `pages` (FIELDS.md, documents.tsv, gives the counts)
   pages_read_by_ocr INTEGER,
   -- a few words on what the document is, written by the first reader
   what_the_document_is TEXT,
@@ -57,7 +57,7 @@ CREATE TABLE documents (
 );
 
 CREATE TABLE rows (
-  -- the row's id: `x1_..` first reader, `x2_..` added by the audit, `r1_..` third reading
+  -- the row's id, by the reader that wrote it: `x1_..` first reader; `x2_..` second reader; `x2b_..` second reader (a re-run of the audit); `r1_..` third reader
   uid TEXT PRIMARY KEY,
   -- the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt`
   doc_id TEXT,
@@ -73,13 +73,13 @@ CREATE TABLE rows (
   what TEXT,
   -- `usaid`, `usaid_funded` (a party the document says USAID funds acts), `usaid_with_usg`
   actor TEXT,
-  -- as the document prints them
+  -- as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 495 of the 2882 rows with a `usaid_unit` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks
   usaid_unit TEXT,
-  -- as the document prints them
+  -- as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 67 of the 2085 rows with a `counterpart` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks
   counterpart TEXT,
-  -- as the document prints them
+  -- the kind of counterpart: a category the reader chose from the contract's fixed list, not words of the document; the values found in this table: `implementer_or_grantee`, `platform_company`, `us_agency`, `other`, `research_or_university`, `multilateral_or_donor`, `foreign_government`, `media_outlet`, or empty (no category given)
   counterpart_type TEXT,
-  -- as the document prints them
+  -- as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 59 of the 2146 rows with a `country` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks
   country TEXT,
   -- one activity code (list in the contract)
   activity TEXT,
@@ -93,11 +93,11 @@ CREATE TABLE rows (
   period_printed TEXT,
   -- `final`, `draft`, `unknown`
   doc_status TEXT,
-  -- which reader wrote the row
+  -- which reader wrote the row: `first reader`, `second reader`, `third reader`
   origin TEXT,
-  -- how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...)
+  -- how the row was settled: `confirmed by the second reader`, `accepted by the third reader`, `corrected at the final check`, `corrected by the third reader`, `rejected by the third reader`, `accepted at the third reading`, `upheld by the third reader`, `accepted by the supervisor`, `withdrawn at the final check`
   status TEXT,
-  -- how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...)
+  -- who settled the row: `x2_..`, a lane of the second reader; `x2b_..`, a re-run of such a lane; `x3_..`, a lane of the referee; `r1a, r2`, the two auditors of the third reading; `supervisor`, the compiler
   settled_by TEXT
 );
 
@@ -109,7 +109,7 @@ CREATE TABLE row_countries (
 );
 
 CREATE TABLE rows_excluded (
-  -- the row's id: `x1_..` first reader, `x2_..` added by the audit, `r1_..` third reading
+  -- the row's id, by the reader that wrote it: `x1_..` first reader; `x2_..` second reader; `x2b_..` second reader (a re-run of the audit); `r1_..` third reader
   uid TEXT,
   -- the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt`
   doc_id TEXT,
@@ -125,13 +125,13 @@ CREATE TABLE rows_excluded (
   what TEXT,
   -- `usaid`, `usaid_funded` (a party the document says USAID funds acts), `usaid_with_usg`
   actor TEXT,
-  -- as the document prints them
+  -- as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 2 of the 41 rows with a `usaid_unit` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks
   usaid_unit TEXT,
-  -- as the document prints them
+  -- as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 0 of the 20 rows with a `counterpart` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks
   counterpart TEXT,
-  -- as the document prints them
+  -- the kind of counterpart: a category the reader chose from the contract's fixed list, not words of the document; the values found in this table: `implementer_or_grantee`, `platform_company`, `us_agency`, `other`, `foreign_government`, `media_outlet`, or empty (no category given; then the row names no counterpart either)
   counterpart_type TEXT,
-  -- as the document prints them
+  -- as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 0 of the 27 rows with a `country` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks
   country TEXT,
   -- one activity code (list in the contract)
   activity TEXT,
@@ -145,11 +145,11 @@ CREATE TABLE rows_excluded (
   period_printed TEXT,
   -- `final`, `draft`, `unknown`
   doc_status TEXT,
-  -- which reader wrote the row
+  -- which reader wrote the row: `first reader`, `second reader`, `third reader`
   origin TEXT,
-  -- how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...)
+  -- how the row was settled: `confirmed by the second reader`, `accepted by the third reader`, `corrected at the final check`, `corrected by the third reader`, `rejected by the third reader`, `accepted at the third reading`, `upheld by the third reader`, `accepted by the supervisor`, `withdrawn at the final check`
   status TEXT,
-  -- how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...)
+  -- who settled the row: `x2_..`, a lane of the second reader; `x2b_..`, a re-run of such a lane; `x3_..`, a lane of the referee; `r1a, r2`, the two auditors of the third reading; `supervisor`, the compiler
   settled_by TEXT
 );
 
@@ -167,7 +167,7 @@ CREATE TABLE pages (
 CREATE TABLE awards (
   -- an award or contract number as the documents print it
   award_id TEXT,
-  -- how many rows print it
+  -- how many rows print it in `award_printed` as a whole word, hyphens ignored; a number printed with a suffix (such as -03) is not counted, and the cell is empty when no row prints it so
   rows_citing_it INTEGER,
   -- recipient on USAspending.gov
   recipient TEXT,

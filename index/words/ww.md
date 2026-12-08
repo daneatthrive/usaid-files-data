@@ -1,7 +1,7 @@
 # Words beginning with "ww"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ww.md (links below are relative to it).
-A word beginning with "ww" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ww" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - wwc: 35 pages in 15 documents: [batch-2-007](../doc/batch-2-007.md) p. 4; [batch-2-010](../doc/batch-2-010.md) p. 1; [batch-2-052](../doc/batch-2-052.md) p. 1; [batch-2-056](../doc/batch-2-056.md) p. 3; [batch-2-077](../doc/batch-2-077.md) p. 2; [batch-2-078](../doc/batch-2-078.md) p. 1, 2, 3, 4, 5, 7; [batch-2-082](../doc/batch-2-082.md) p. 2; [batch-2-093](../doc/batch-2-093.md) p. 1, 2; [batch-2-097](../doc/batch-2-097.md) p. 4, 5, 6; [batch-2-108](../doc/batch-2-108.md) p. 6, 7, 8; [batch-2-136](../doc/batch-2-136.md) p. 1; [batch-2-178](../doc/batch-2-178.md) p. 1; [publication-009](../doc/publication-009.md) p. 5, 6, 8, 14, 16, 17; [publication-051](../doc/publication-051.md) p. 1, 3, 4, 5, 7, 8; [publication-117](../doc/publication-117.md) p. 1
 - wwcglobal: 11 pages in 5 documents: [batch-2-077](../doc/batch-2-077.md) p. 2; [batch-2-078](../doc/batch-2-078.md) p. 1, 2, 3, 4, 5, 7; [batch-2-085](../doc/batch-2-085.md) p. 1; [batch-2-093](../doc/batch-2-093.md) p. 1, 2; [publication-117](../doc/publication-117.md) p. 1

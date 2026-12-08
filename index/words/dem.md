@@ -1,7 +1,7 @@
 # Words beginning with "dem"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/dem.md (links below are relative to it).
-A word beginning with "dem" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "dem" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 Too common to list (on more than 400 pages): democracy (1052 pages), democratic (596 pages).
 

@@ -1,7 +1,7 @@
 # Words beginning with "uns"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/uns.md (links below are relative to it).
-A word beginning with "uns" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "uns" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - unsafe: 4 pages in 4 documents: [batch-2-068](../doc/batch-2-068.md) p. 1; [batch-2-076](../doc/batch-2-076.md) p. 1; [publication-001](../doc/publication-001.md) p. 2; [publication-012](../doc/publication-012.md) p. 4
 - unsatisfactory: 1 page in 1 document: [publication-205](../doc/publication-205.md) p. 1

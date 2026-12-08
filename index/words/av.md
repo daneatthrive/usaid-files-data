@@ -1,7 +1,7 @@
 # Words beginning with "av"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/av.md (links below are relative to it).
-A word beginning with "av" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "av" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ava: 3 pages in 3 documents: [batch-2-090](../doc/batch-2-090.md) p. 1; [publication-107](../doc/publication-107.md) p. 17; [publication-142](../doc/publication-142.md) p. 1
 - avail: 1 page in 1 document: [publication-022](../doc/publication-022.md) p. 37

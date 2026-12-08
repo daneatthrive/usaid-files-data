@@ -1,7 +1,7 @@
 # Words beginning with "as"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/as.md (links below are relative to it).
-A word beginning with "as" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "as" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - asah: 1 page in 1 document: [publication-250](../doc/publication-250.md) p. 1
 - asap: 25 pages in 16 documents: [batch-2-093](../doc/batch-2-093.md) p. 2; [batch-2-097](../doc/batch-2-097.md) p. 1; [batch-2-108](../doc/batch-2-108.md) p. 3; [batch-2-176](../doc/batch-2-176.md) p. 1; [publication-028](../doc/publication-028.md) p. 1, 2, 3, 4; [publication-036](../doc/publication-036.md) p. 3, 5; [publication-051](../doc/publication-051.md) p. 1, 2, 3, 5, 6, 7; [publication-079](../doc/publication-079.md) p. 1; [publication-117](../doc/publication-117.md) p. 2; [publication-190](../doc/publication-190.md) p. 2; [publication-215](../doc/publication-215.md) p. 1; [publication-228](../doc/publication-228.md) p. 1; [publication-233](../doc/publication-233.md) p. 1; [publication-246](../doc/publication-246.md) p. 2; [publication-247](../doc/publication-247.md) p. 3; [publication-257](../doc/publication-257.md) p. 2

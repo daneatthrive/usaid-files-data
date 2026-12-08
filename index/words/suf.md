@@ -1,7 +1,7 @@
 # Words beginning with "suf"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/suf.md (links below are relative to it).
-A word beginning with "suf" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "suf" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - suffer: 10 pages in 7 documents: [batch-2-166](../doc/batch-2-166.md) p. 18; [publication-002](../doc/publication-002.md) p. 22; [publication-003](../doc/publication-003.md) p. 120; [publication-015](../doc/publication-015.md) p. 14; [publication-049](../doc/publication-049.md) p. 52; [publication-052](../doc/publication-052.md) p. 47; [publication-054](../doc/publication-054.md) p. 40, 44, 58, 112
 - suffered: 7 pages in 4 documents: [batch-2-014](../doc/batch-2-014.md) p. 6, 7; [publication-003](../doc/publication-003.md) p. 41, 45; [publication-018](../doc/publication-018.md) p. 75, 76; [publication-054](../doc/publication-054.md) p. 112

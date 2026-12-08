@@ -1,7 +1,7 @@
 # Words beginning with "ib"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ib.md (links below are relative to it).
-A word beginning with "ib" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ib" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - iba: 1 page in 1 document: [publication-087](../doc/publication-087.md) p. 2
 - ibc: 1 page in 1 document: [batch-2-122](../doc/batch-2-122.md) p. 20

@@ -8,6 +8,16 @@ text/*.txt, awards/*.tsv, VERSION, the licence lines of README.md, the rows tabl
 method/contracts/COMMON_extract_v1.md. Deterministic: inserts in sorted order, no clock or machine path in any file, so the same
 inputs give the same bytes.
 
+2026-12-08 (second README check, lane rc2_01; old copy query_layer.v4-20261208.py.txt): the word-index sentence of llms.txt is the fixed
+WORDS_SENTENCE (a two-letter file can point on; the supervisor's ruling 5), the example names the whole chain of files, and the notes of
+documents.pages, pages_with_text_layer, pages_read_by_ocr and awards.rows_citing_it say what the columns hold.
+2026-12-08 (third README check, lane rc3_01; old copy query_layer.v5-20261208.py.txt; docs/waves/README_FIX3_BRIEF.md, rulings 7 and 8):
+the last sentence of WORDS_SENTENCE names the two kinds of word the index does not list (shorter than 3 characters; too common, named
+with its count) and the build stops unless the index lists words of 3 or more; the same claim in index/words.md and at the head of each
+word file says the same. The notes of `counterpart_type` and of `usaid_unit`, `counterpart`, `country` in the SQLite tables `rows` and
+`rows_excluded` give the values found, and the names not in the document's text, counted for that table (table_notes; FIELDS.md's rows
+table gives the same for both files).
+
 Used by scripts/build_release.py --part data (build(D, D, want=...) before MANIFEST.sha256 is written) and by
 scripts/check_query_layer.py (build(draft, scratch) twice, to show that two builds give identical bytes). Not run on its own.
 """
@@ -26,6 +36,15 @@ MIN_WORD = 3                  # word index: shortest word listed (4 if the index
 WORD_INDEX_MAX = 12_000_000
 COMMON = 400                  # a word on more than this many pages is named in the word index's hub, not listed
 TOPIC_SENTENCES = ("For a topic rather than a single word (for example polling about USAID's reputation), open the list of the kind of activity that fits (index/by_kind.md): its pages give every row with its exact quotation. Or look up two or three words of the topic in the word index and open the cards of the documents that have them all.")      # fixed text (supervisor, round 3)
+WORDS_SENTENCE = ("To find where a word or a name appears: open index/words/<first two letters>.md and look the word up. That file either "
+                  "lists the word or points on to a file named by the word's first three letters (and that one, for some words, to a file of its "
+                  "first four), which lists it. If a word of 3 or more letters or digits is neither listed in them nor named in one of them as too "
+                  "common to list, it does not appear in the text of any page.")      # fixed text
+# (round 3; corrected after the second README check, llms.txt #15: a two-letter file can point on; the supervisor's ruling 5, 2026-12-08;
+# its last sentence corrected after the third README check, llms.txt #16: words under 3 characters and too-common words are not listed;
+# ruling 8 of docs/waves/README_FIX3_BRIEF.md. WORDS_MIN is the "3" it says: the build stops when the index lists from another length)
+WORDS_MIN = 3
+MAX_PREFIX = 4                # the word index may split a file down to this many first letters; WORDS_SENTENCE says "three or four"
 WORD_RE = re.compile(r'[^\W_]+')
 WINDOWS_RESERVED = {'con', 'prn', 'aux', 'nul'} | {f'{d}{i}' for d in ('com', 'lpt') for i in range(10)}
 csv.field_size_limit(1 << 30)
@@ -63,9 +82,9 @@ DOC_NOTES = {
     'bytes': 'size of the file',
     'sha256': 'SHA-256 of the file',
     'proof_of_copy': 'how the file was shown to be usaid.gov\'s (proof/verification.tsv)',
-    'pages': 'pages of the document (for a video: ten-minute segments of its transcript)',
-    'pages_with_text_layer': 'pages with a usable text layer',
-    'pages_read_by_ocr': 'pages with no usable text layer, read by OCR of the page image',
+    'pages': 'pages of the document; empty for a video (its ten-minute transcript segments are lines of `pages`)',
+    'pages_with_text_layer': 'pages whose text layer is long enough to use (the rule: FIELDS.md, documents.tsv)',
+    'pages_read_by_ocr': 'the other pages (`pages` minus `pages_with_text_layer`), whose text layer is too short to use; not every one has an OCR line in `pages` (FIELDS.md, documents.tsv, gives the counts)',
     'what_the_document_is': 'a few words on what the document is, written by the first reader',
     'rows': 'how many rows of `rows` the document has',
     'file_in_this_repository': 'path of the file in this repository; empty for the videos (over the size limit) or where originals were not included',
@@ -73,7 +92,7 @@ DOC_NOTES = {
 }
 AWARD_NOTES = {
     'award_id': 'an award or contract number as the documents print it',
-    'rows_citing_it': 'how many rows print it',
+    'rows_citing_it': 'how many rows print it in `award_printed` as a whole word, hyphens ignored; a number printed with a suffix (such as -03) is not counted, and the cell is empty when no row prints it so',
     'recipient': 'recipient on USAspending.gov',
     'type': 'kind of award on USAspending.gov',
     'start': 'start of the award on USAspending.gov',
@@ -135,6 +154,73 @@ def row_notes(fields_md):
     return notes
 
 
+CT_SPLIT = '; the values found'          # where the counterpart_type note of FIELDS.md's rows table turns to its counted values
+NAMES_SPLIT = '; in `rows.jsonl`'         # where the note of usaid_unit, counterpart, country turns to its counts
+NAME_FIELDS = ('usaid_unit', 'counterpart', 'country')
+
+
+def norm_name(s):
+    """A name or a document's text as compared when asking whether the document prints the name: NFKC, lower case, white space
+    collapsed (a name broken over two lines is found)."""
+    return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', s or '').lower()).strip()
+
+
+def names_not_in_text(rows, texts, field):
+    """(rows with a value in `field`, of those the rows with a name, a part between `;`, that the text of the row's document does
+    not contain). `texts`: {doc_id: norm_name(text of the document)}. Used for FIELDS.md (scripts/build_release.py) and the notes here."""
+    have = miss = 0
+    for r in rows:
+        parts = [norm_name(p) for p in str(r.get(field) or '').split(';') if p.strip()]
+        if not parts:
+            continue
+        have += 1
+        t = texts.get(r['doc_id'], '')
+        miss += any(p not in t for p in parts)
+    return have, miss
+
+
+def ct_values(rows):
+    """The values of `counterpart_type` in these rows, most frequent first, as FIELDS.md prints them."""
+    c = collections.Counter(r.get('counterpart_type', '') or '' for r in rows)
+    named_empty = sum(1 for r in rows if not r.get('counterpart_type') and r.get('counterpart'))
+    vals = [f'`{k}`' for k, n in sorted(c.items(), key=lambda x: (-x[1], x[0])) if k]
+    return ', '.join(vals) + ((', or empty (no category given' + ('' if named_empty else '; then the row names no counterpart either') + ')') if c.get('') else '')
+
+
+def split_pages(doc_id, s):
+    """[(doc_id, page, source, text)] of one text/<id>.txt: each page's words from after its marker line to the next marker."""
+    out, ms = [], list(MARKER.finditer(s))
+    for i, m in enumerate(ms):
+        start = m.end() + 1 if s[m.end():m.end() + 1] == '\n' else m.end()
+        end = ms[i + 1].start() if i + 1 < len(ms) else len(s)
+        out.append((doc_id, int(m.group(1)), m.group(2), s[start:end]))
+    return out
+
+
+def doc_texts(pages):
+    """{doc_id: norm_name of the words of all its pages} (marker lines left out), for names_not_in_text."""
+    t = collections.defaultdict(list)
+    for doc_id, _page, _src, text in pages:
+        t[doc_id].append(text)
+    return {d: norm_name('\n'.join(v)) for d, v in t.items()}
+
+
+def table_notes(rn, rows, texts):
+    """The notes of one SQLite table of rows (`rows` or `rows_excluded`): those of FIELDS.md's rows table, with the values of
+    `counterpart_type` and the counts of names not in the document's text counted for this table and this column."""
+    out = dict(rn)
+    if CT_SPLIT not in rn['counterpart_type']:
+        raise SystemExit('query layer: the counterpart_type note of FIELDS.md has no "' + CT_SPLIT + '"')
+    out['counterpart_type'] = rn['counterpart_type'].split(CT_SPLIT, 1)[0] + '; the values found in this table: ' + ct_values(rows)
+    for f in NAME_FIELDS:
+        if NAMES_SPLIT not in rn[f]:
+            raise SystemExit(f'query layer: the note of {f} in FIELDS.md has no "{NAMES_SPLIT}"')
+        have, miss = names_not_in_text(rows, texts, f)
+        out[f] = (rn[f].split(NAMES_SPLIT, 1)[0] + f'; in this table {miss} of the {have} rows with a `{f}` hold a name (a part between `;`) '
+                  'that the text of the row\'s document in `text/` does not contain, compared without regard to case or line breaks')
+    return out
+
+
 def activity_meanings(contract):
     """Code -> meaning, from the section "Activity codes" of the reading contract."""
     s = ' '.join(section(contract, '### Activity codes (choose the closest; `other` needs a note)'))
@@ -156,12 +242,7 @@ def read_inputs(src):
         p = f'{src}/text/{d["id"]}.txt'
         if not os.path.exists(p):
             continue
-        s = open(p, encoding='utf-8', newline='').read()
-        ms = list(MARKER.finditer(s))
-        for i, m in enumerate(ms):
-            start = m.end() + 1 if s[m.end():m.end() + 1] == '\n' else m.end()
-            end = ms[i + 1].start() if i + 1 < len(ms) else len(s)
-            I['pages'].append((d['id'], int(m.group(1)), m.group(2), s[start:end]))
+        I['pages'].extend(split_pages(d['id'], open(p, encoding='utf-8', newline='').read()))
         I.setdefault('text_bytes', {})[d['id']] = os.path.getsize(p)
     I['awards'] = []
     if os.path.isdir(src + '/awards'):
@@ -210,13 +291,15 @@ def schema(I, with_pages=True):
         [c for _, h, _ in I['awards'] for c in h if c not in AWARD_NOTES]
     if miss:
         raise SystemExit('query layer: no note for columns ' + ', '.join(miss))
-    row_cols = [(c, col_type(c) + (' PRIMARY KEY' if c == 'uid' else ''), rn[c]) for c in I['row_head']]
+    texts = doc_texts(I['pages'])
+    rn_rows, rn_exc = table_notes(rn, I['rows'], texts), table_notes(rn, I['excluded'], texts)
+    row_cols = [(c, col_type(c) + (' PRIMARY KEY' if c == 'uid' else ''), rn_rows[c]) for c in I['row_head']]
     out = [
         create_table('documents', [(c, col_type(c) + (' PRIMARY KEY' if c == 'id' else ''), DOC_NOTES[c]) for c in I['doc_head']]),
         create_table('rows', row_cols),
         create_table('row_countries', [('uid', 'TEXT NOT NULL', 'the row (`rows.uid`)'),
                                        ('country', 'TEXT NOT NULL COLLATE NOCASE', 'one place of the row\'s `country`, split on `;` and trimmed, as printed (compared without regard to case); rows with an empty `country` have no line')]),
-        create_table('rows_excluded', [(c, col_type(c), rn[c]) for c in I['row_head']]),
+        create_table('rows_excluded', [(c, col_type(c), rn_exc[c]) for c in I['row_head']]),
     ]
     if with_pages:
         out.append(create_table('pages', [('doc_id', 'TEXT NOT NULL', 'the document (`documents.id`)'),
@@ -728,7 +811,8 @@ def word_index(I, stamp, n):
     def emit(prefix, ws, cs):
         rel = word_file(prefix)
         head = (top(rel, f'Words beginning with "{prefix}"', stamp) +
-                f'A word beginning with "{prefix}" that is not listed here (or in the files this page points to) does not appear in the text of any page. '
+                f'A word of at least {n} letters or digits beginning with "{prefix}" that is neither listed nor named as too common to list here '
+                f'(or in the files this page points to) does not appear in the text of any page. '
                 f'How the words are made: [words.md]({link(rel, "index/words.md")}).\n\n')
         body = ''.join(entry(w) for w in ws)
         if len((head + common_line(cs) + body).encode()) <= PAGE_TARGET or all(len(w) <= len(prefix) for w in ws):
@@ -765,8 +849,9 @@ def word_index(I, stamp, n):
         by_letter[p[0]].append(f'[{p}]({link("index/words.md", word_file(p))})')
     out['index/words.md'] = (top('index/words.md', 'Where each word of the page text appears', stamp) +
                              f'To find where a word or a name appears in the text of any page, open `index/words/<first two letters>.md` '
-                             f'(for "Internews": index/words/in.md) and look the word up. If it is not listed there (or in the files that '
-                             f'page points to), it does not appear in the text of any page. Back to [INDEX.md](../INDEX.md).\n\n'
+                             f'(for "Internews": index/words/in.md) and look the word up. If a word of at least {n} letters or digits is neither '
+                             f'listed nor named as too common to list there (or in the files that page points to), it does not appear in the text '
+                             f'of any page. Back to [INDEX.md](../INDEX.md).\n\n'
                              f'{rule}\n\n{plural(len(occ), "word")} in all: {len(listed)} listed in {plural(len(pre), "file")} by their first two '
                              f'characters, {len(common)} too common to list.\n\n## Files\n' +
                              ''.join(f'- {L}: ' + ' '.join(v) + '\n' for L, v in sorted(by_letter.items())) +
@@ -780,7 +865,10 @@ def llms_txt(I, stamp_line, wi):
     n = len(I['docs'])
     w, f = wi['example'], wi['where'][wi['example']]
     pg = wi['occ'][w]
-    hop = '' if f == word_file(w[:2]) else f' (it points on to {RAW}{f})'
+    chain = [word_file(w[:k]) for k in range(2, len(posixpath.basename(f)[:-3].rstrip('_')) + 1)]      # in.md -> int.md -> inte.md
+    if chain[-1] != f:
+        raise SystemExit(f'query layer: the word file of "{w}" is {f}, not the end of the chain {chain}')
+    hop = '' if len(chain) == 1 else ' (it points on to ' + ', and that to '.join(f'{RAW}{c}' for c in chain[1:]) + ')'
     lim = limits_short(I).split('\n')
     return f'''# USAID Files: structured data
 
@@ -799,7 +887,7 @@ Do not fetch rows.tsv, rows.jsonl, rows.csv or usaid_files.sqlite by web fetch: 
 - [INDEX.md]({RAW}INDEX.md): all {n} documents: id, title, type, pages, rows, and links to each document's card, text and original. Start here to find a document.
 - [By country]({RAW}index/by_country.md): every place named in a row, each with a page listing its rows (document, page, grade, what, and the exact quotation).
 - [By kind of activity]({RAW}index/by_kind.md): the activity codes with their meaning, each with a page listing its rows (with the exact quotations).
-- [Words]({RAW}index/words.md): To find where a word or a name appears: open index/words/<first two letters>.md and look the word up. If it is not listed there, it does not appear in the text of any page. {TOPIC_SENTENCES} Words are listed in lower case without accents; hyphens and apostrophes split words (fact-checking: look up fact and checking); words shorter than {wi['min']} letters or digits are not listed; a word on more than {COMMON} pages is named at the top of its file with its count. Example: for "Internews" open {RAW}{word_file(w[:2])}{hop} and find the line `- {w}:`: {plural(len(pg), 'page')} in {plural(len({d for d, _ in pg}), 'document')}, every page given, grouped by document with a link to the document's card.
+- [Words]({RAW}index/words.md): {WORDS_SENTENCE} {TOPIC_SENTENCES} Words are listed in lower case without accents; hyphens and apostrophes split words (fact-checking: look up fact and checking); words shorter than {wi['min']} letters or digits are not listed; a word on more than {COMMON} pages is named at the top of its file with its count. Example: for "Internews" open {RAW}{word_file(w[:2])}{hop} and find the line `- {w}:`: {plural(len(pg), 'page')} in {plural(len({d for d, _ in pg}), 'document')}, every page given, grouped by document with a link to the document's card.
 - [A document's card]({RAW}index/doc/batch-2-001.md): put the document's id in place of batch-2-001: title, address on usaid.gov, and every row with its exact quotation, page and grade.
 - [The text of a document's pages]({RAW}text/batch-2-001.txt): put the document's id in place of batch-2-001; every page follows a marker line `===== page N [source] =====`. Long documents give large files: read the card first, then the page you need.
 - [QUERY.md]({RAW}QUERY.md): worked questions with their SQL and real results.
@@ -889,8 +977,9 @@ def readme_section(I, sizes):
     mb = lambda b: f'{b / 1e6:.0f} MB'
     which = (f"Claude takes files up to 30 MB: upload `usaid_files_rows_only.sqlite` ({mb(sizes['usaid_files_rows_only.sqlite'])}; everything but the page text) "
              f"there, and `usaid_files.sqlite` ({mb(big)}) to ChatGPT or Gemini.") if 'usaid_files_rows_only.sqlite' in sizes else \
-        f'It is {mb(big)}, under the upload limits of ChatGPT, Claude and Gemini.'
+        f'It is {mb(big)}; a chatbot that will not take a file of that size can use way B or C.'      # no record of the chatbots' upload limits (README check of 2026-12-08)
     asks = '\n'.join(f'{i}. {q}' for i, q in enumerate(THINGS_TO_ASK, 1))
+    no_place = sum(1 for r in I['rows'] if not places(r['country']))
     return f'''## Ask a chatbot about these files
 Three ways, each one copy-paste. In every way the chatbot is told to answer only from these files and to cite document, page and
 exact quotation (the rules are at the end of this section).
@@ -909,8 +998,9 @@ exact quotation (the rules are at the end of this section).
 ```text
 {PROMPT_B}
 ```
-2. The chatbot reads `llms.txt`, then the small pages it points to: `INDEX.md` (every document), `index/by_country.md` and
-   `index/by_kind.md` (every row with its exact quotation, by place and by kind of activity), one card per document, and the word
+2. The chatbot reads `llms.txt`, then the small pages it points to: `INDEX.md` (every document), `index/by_kind.md` (every row with
+   its exact quotation, by kind of activity) and `index/by_country.md` (the {len(I['rows']) - no_place} rows that name a place, by place; the
+   {no_place} rows that name none are on no place list), one card per document, and the word
    index `index/words.md` (where any word or name appears in the text of any page, or that it appears nowhere). This route cannot
    count over all rows (how many rows, documents or amounts there are in all): for counts, use way A.
    {TOPIC_SENTENCES}
@@ -1021,6 +1111,11 @@ def build(src, out, want=lambda rel: True):
         wpages, where, occ = word_index(I, stamp, n)
     for rel in sorted(wpages):
         write(rel, wpages[rel], 'data')
+    deep = max(len(posixpath.basename(r)[:-3].rstrip('_')) for r in wpages if r.startswith('index/words/'))
+    if deep != MAX_PREFIX:      # WORDS_SENTENCE (fixed) says a two-letter file points on by three letters and, for some words, four
+        raise SystemExit(f'query layer: the word index splits down to {deep} first letters; WORDS_SENTENCE says {MAX_PREFIX}')
+    if n != WORDS_MIN:          # WORDS_SENTENCE (fixed) says words of 3 or more letters or digits are listed
+        raise SystemExit(f'query layer: the word index lists words of {n} or more characters; WORDS_SENTENCE says {WORDS_MIN}')
     wsizes = {r: len(t.encode()) for r, t in wpages.items()}
     wi = {'min': n, 'where': where, 'occ': occ, 'example': 'internews' if 'internews' in where else sorted(where)[0],
           'files': len(wpages), 'bytes': sum(wsizes.values()), 'largest': max(wsizes, key=lambda r: (wsizes[r], r))}

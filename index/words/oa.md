@@ -1,7 +1,7 @@
 # Words beginning with "oa"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/oa.md (links below are relative to it).
-A word beginning with "oa" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "oa" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - oaa: 20 pages in 13 documents: [batch-2-019](../doc/batch-2-019.md) p. 2; [batch-2-045](../doc/batch-2-045.md) p. 1; [batch-2-094](../doc/batch-2-094.md) p. 5; [batch-2-099](../doc/batch-2-099.md) p. 1; [batch-2-185](../doc/batch-2-185.md) p. 1; [batch-2-211](../doc/batch-2-211.md) p. 3; [publication-002](../doc/publication-002.md) p. 12; [publication-004](../doc/publication-004.md) p. 2; [publication-010](../doc/publication-010.md) p. 2; [publication-011](../doc/publication-011.md) p. 7, 9; [publication-018](../doc/publication-018.md) p. 139; [publication-022](../doc/publication-022.md) p. 5, 15, 40, 50, 58, 71, 107; [publication-041](../doc/publication-041.md) p. 70
 - oac: 2 pages in 1 document: [publication-094](../doc/publication-094.md) p. 6, 7

@@ -1,7 +1,7 @@
 # Words beginning with "cu"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/cu.md (links below are relative to it).
-A word beginning with "cu" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "cu" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cuales: 2 pages in 2 documents: [publication-199](../doc/publication-199.md) p. 2; [publication-217](../doc/publication-217.md) p. 1
 - cuba: 9 pages in 5 documents: [publication-020](../doc/publication-020.md) p. 3, 7; [publication-054](../doc/publication-054.md) p. 18, 35, 96; [publication-082](../doc/publication-082.md) p. 2; [publication-113](../doc/publication-113.md) p. 1; [publication-237](../doc/publication-237.md) p. 1, 2

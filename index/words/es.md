@@ -1,7 +1,7 @@
 # Words beginning with "es"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/es.md (links below are relative to it).
-A word beginning with "es" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "es" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - es3b: 2 pages in 1 document: [publication-052](../doc/publication-052.md) p. 17, 55
 - escalate: 13 pages in 13 documents: [batch-2-080](../doc/batch-2-080.md) p. 3; [batch-2-165](../doc/batch-2-165.md) p. 13; [batch-2-168](../doc/batch-2-168.md) p. 1; [publication-018](../doc/publication-018.md) p. 101; [publication-041](../doc/publication-041.md) p. 27; [publication-054](../doc/publication-054.md) p. 51; [publication-103](../doc/publication-103.md) p. 2; [publication-107](../doc/publication-107.md) p. 15; [publication-108](../doc/publication-108.md) p. 1; [publication-110](../doc/publication-110.md) p. 1; [publication-241](../doc/publication-241.md) p. 6; [publication-242](../doc/publication-242.md) p. 1; [publication-246](../doc/publication-246.md) p. 1

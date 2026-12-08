@@ -1,7 +1,7 @@
 # Words beginning with "ins"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ins.md (links below are relative to it).
-A word beginning with "ins" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ins" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ins: 10 pages in 8 documents: [batch-2-054](../doc/batch-2-054.md) p. 1; [batch-2-154](../doc/batch-2-154.md) p. 2; [batch-2-163](../doc/batch-2-163.md) p. 1; [batch-2-200](../doc/batch-2-200.md) p. 2; [publication-002](../doc/publication-002.md) p. 8; [publication-003](../doc/publication-003.md) p. 117; [publication-004](../doc/publication-004.md) p. 2, 3, 4; [publication-049](../doc/publication-049.md) p. 49
 - insaf: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 87

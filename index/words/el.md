@@ -1,7 +1,7 @@
 # Words beginning with "el"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/el.md (links below are relative to it).
-A word beginning with "el" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "el" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - elaborate: 15 pages in 5 documents: [batch-2-035](../doc/batch-2-035.md) p. 2; [batch-2-129](../doc/batch-2-129.md) p. 1; [publication-052](../doc/publication-052.md) p. 43; [publication-058](../doc/publication-058.md) p. 1, 2, 3, 4, 6, 8, 9, 11, 13, 15, 17; [publication-253](../doc/publication-253.md) p. 6
 - elaborated: 2 pages in 2 documents: [publication-041](../doc/publication-041.md) p. 13; [publication-193](../doc/publication-193.md) p. 3

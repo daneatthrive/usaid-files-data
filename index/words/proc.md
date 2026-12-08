@@ -1,7 +1,7 @@
 # Words beginning with "proc"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/proc.md (links below are relative to it).
-A word beginning with "proc" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "proc" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - proc: 3 pages in 3 documents: [publication-003](../doc/publication-003.md) p. 158; [publication-049](../doc/publication-049.md) p. 86; [publication-052](../doc/publication-052.md) p. 16
 - procedural: 5 pages in 4 documents: [batch-2-187](../doc/batch-2-187.md) p. 5; [publication-052](../doc/publication-052.md) p. 30; [publication-059](../doc/publication-059.md) p. 28, 29; [publication-105](../doc/publication-105.md) p. 1

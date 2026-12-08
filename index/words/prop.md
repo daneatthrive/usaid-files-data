@@ -1,7 +1,7 @@
 # Words beginning with "prop"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/prop.md (links below are relative to it).
-A word beginning with "prop" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "prop" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - prop: 3 pages in 3 documents: [batch-2-017](../doc/batch-2-017.md) p. 1; [batch-2-030](../doc/batch-2-030.md) p. 14; [batch-2-195](../doc/batch-2-195.md) p. 2
 - propa: 4 pages in 4 documents: [batch-2-069](../doc/batch-2-069.md) p. 6; [batch-2-092](../doc/batch-2-092.md) p. 7; [batch-2-101](../doc/batch-2-101.md) p. 1; [batch-2-115](../doc/batch-2-115.md) p. 1

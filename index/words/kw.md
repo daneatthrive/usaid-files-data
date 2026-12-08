@@ -1,7 +1,7 @@
 # Words beginning with "kw"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/kw.md (links below are relative to it).
-A word beginning with "kw" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "kw" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - kwelch: 1 page in 1 document: [batch-2-080](../doc/batch-2-080.md) p. 3
 - kwf: 3 pages in 3 documents: [publication-016](../doc/publication-016.md) p. 4; [publication-039](../doc/publication-039.md) p. 2; [publication-235](../doc/publication-235.md) p. 2

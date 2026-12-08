@@ -1,7 +1,7 @@
 # Words beginning with "rej"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/rej.md (links below are relative to it).
-A word beginning with "rej" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "rej" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - reject: 10 pages in 6 documents: [batch-2-007](../doc/batch-2-007.md) p. 2; [batch-2-206](../doc/batch-2-206.md) p. 11; [publication-018](../doc/publication-018.md) p. 28, 29, 54, 72; [publication-026](../doc/publication-026.md) p. 25; [publication-041](../doc/publication-041.md) p. 23; [publication-054](../doc/publication-054.md) p. 70, 82
 - rejected: 8 pages in 6 documents: [batch-2-033](../doc/batch-2-033.md) p. 12, 15; [publication-018](../doc/publication-018.md) p. 70; [publication-052](../doc/publication-052.md) p. 21, 36; [publication-087](../doc/publication-087.md) p. 2; [publication-105](../doc/publication-105.md) p. 8; [publication-232](../doc/publication-232.md) p. 1

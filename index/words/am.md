@@ -1,7 +1,7 @@
 # Words beginning with "am"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/am.md (links below are relative to it).
-A word beginning with "am" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "am" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - amaan: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 68
 - amador: 12 pages in 7 documents: [publication-086](../doc/publication-086.md) p. 1; [publication-135](../doc/publication-135.md) p. 1; [publication-162](../doc/publication-162.md) p. 1, 2, 3, 4; [publication-163](../doc/publication-163.md) p. 1; [publication-176](../doc/publication-176.md) p. 2, 3; [publication-191](../doc/publication-191.md) p. 1; [publication-248](../doc/publication-248.md) p. 1, 2

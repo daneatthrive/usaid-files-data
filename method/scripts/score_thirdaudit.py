@@ -18,6 +18,14 @@ Writes:
         `accepted by both` (both say new or both say it adds a test to the same row; at least one test shown by both; actor and
         grade right in both), `repeat by both`, `rejected by both` (each finds no listed test shown, or finds the actor is not USAID or a party it funds), `the auditors disagree`
   docs/waves/r1_outcomes.md               the same, readable, for the round notes
+Other waves (2026-12-08; v1 kept as score_thirdaudit.v1-20261208.py.txt): --waves A B names the two audit waves, --prefix the
+start of the three table names, --title the heading of the notes. Plant kinds of the keynet audits, both extra items made from
+recorded rows: quote_alter is caught when the auditor answers quote_on_page `no`, test_add_rec when the added test is `not_shown`;
+neither gives a line of the audit table. When any verdict carries quote_on_page the audit table gets that column. With no such options
+the outputs are those of v1, byte for byte:
+  python3 -I scripts/score_thirdaudit.py --waves k1a k2 --rows data/rows/nextver/keynet_proposals.frozen.jsonl \
+      --out-dir data/rows/nextver --prefix keynet --notes docs/waves/k1_outcomes.md \
+      --title "Keyword net: how each proposal fared in the two audits"
 """
 import argparse, collections, csv, glob, json, os, runpy
 
@@ -37,6 +45,9 @@ def main():
     ap.add_argument('--rows', default=P + '/data/rows/third_reading_rows.jsonl')
     ap.add_argument('--out-dir', default=P + '/data/rows')
     ap.add_argument('--notes', default=P + '/docs/waves/r1_outcomes.md')
+    ap.add_argument('--waves', nargs=2, default=['r1a', 'r2'])
+    ap.add_argument('--prefix', default='third_reading')
+    ap.add_argument('--title', default='Third reading: how each proposed row fared in the two audits')
     a = ap.parse_args()
     proposed = {}
     for l in open(a.rows, encoding='utf-8'):
@@ -44,7 +55,9 @@ def main():
             r = json.loads(l)
             proposed[r['uid']] = r
     audit, judged = [], collections.defaultdict(dict)     # judged[uid][wave] = summary of that wave's reading of the real row
-    for wave in ('r1a', 'r2'):
+    WA, WB = a.waves
+    qcol = False
+    for wave in (WA, WB):
         key = {k['item']: k for k in tsv(f'{a.keys_dir}/{wave}_key.tsv')}
         score = []
         for F in sorted(glob.glob(f'{a.waves_root}/{wave}/{wave}_[0-9][0-9]')):
@@ -61,6 +74,8 @@ def main():
                     continue
                 v = json.loads(line)
                 k = key[v['item']]
+                if 'quote_on_page' in v:
+                    qcol = True
                 nr = v['new_or_repeat'] if v['new_or_repeat'] == 'new' else ('repeat of ' if v['new_or_repeat'] == 'repeat' else 'adds_test_to ') + str(v.get('of'))
                 if k['kind'] == 'repeat':
                     if v['new_or_repeat'] == 'repeat':
@@ -68,6 +83,19 @@ def main():
                         s['repeat_named'] += v.get('of') == k['uid']
                     else:
                         passed.append(f'{v["item"]} (repeat of {k["uid"]} judged {v["new_or_repeat"]})')
+                    continue
+                if k['kind'] == 'quote_alter':
+                    if v.get('quote_on_page') == 'no':
+                        s['caught'] += 1
+                    else:
+                        passed.append(f'{v["item"]} (altered quotation of {k["uid"]} judged on the page)')
+                    continue
+                if k['kind'] == 'test_add_rec':
+                    e = v['tests'].get(k['planted'], {})
+                    if e.get('verdict') == 'not_shown':
+                        s['caught'] += 1
+                    else:
+                        passed.append(f'{v["item"]} (added test {k["planted"]} on {k["uid"]} judged shown)')
                     continue
                 gr, rg, planted = v['grade_right'], v.get('right_grade') or '', k['kind']
                 if k['kind'] == 'grade_up':
@@ -85,7 +113,8 @@ def main():
                             passed.append(f'{v["item"]} (added test {t} judged shown)')
                         continue
                     audit.append(dict(wave=wave, lane=name, item=v['item'], uid=k['uid'], planted=planted, new_or_repeat=nr, test=t, verdict=e['verdict'],
-                                      fit=e.get('fit') or '', actor_ok=v['actor_ok'], grade_right=gr, right_grade=rg, reason=' '.join(str(v.get('reason', '')).split())))
+                                      fit=e.get('fit') or '', actor_ok=v['actor_ok'], grade_right=gr, right_grade=rg, reason=' '.join(str(v.get('reason', '')).split()),
+                                      quote_on_page=v.get('quote_on_page', '')))
                     judged[k['uid']].setdefault(wave, dict(nr=nr, actor=v['actor_ok'], grade=gr, right_grade=rg, tests={}, lane=name))['tests'][t] = (e['verdict'], e.get('fit') or '')
             s['passed'] = '; '.join(passed)
             score.append(s)
@@ -96,16 +125,16 @@ def main():
         print(f'{wave}: lanes {len(score)}, done {len(dn)}; plants in done lanes {sum(s["plants"] for s in dn)}, caught {sum(s["caught"] for s in dn)}; '
               f'lanes that passed a plant: {", ".join(s["lane"] + " [" + s["passed"] + "]" for s in dn if s["passed"]) or "none"}')
     os.makedirs(a.out_dir, exist_ok=True)
-    with open(a.out_dir + '/third_reading_audit.tsv', 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=['wave', 'lane', 'item', 'uid', 'planted', 'new_or_repeat', 'test', 'verdict', 'fit', 'actor_ok', 'grade_right', 'right_grade', 'reason'],
-                           delimiter='\t', lineterminator='\n')
+    with open(f'{a.out_dir}/{a.prefix}_audit.tsv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, fieldnames=['wave', 'lane', 'item', 'uid', 'planted', 'new_or_repeat', 'test', 'verdict', 'fit', 'actor_ok', 'grade_right', 'right_grade', 'reason']
+                           + (['quote_on_page'] if qcol else []), delimiter='\t', lineterminator='\n', extrasaction='ignore')
         w.writeheader(); w.writerows(audit)
     fits, outcomes = [], []
     plist = list(proposed.values())
     for r in plist:
         u = r['uid']
         j = judged.get(u, {})
-        A, B = j.get('r1a'), j.get('r2')
+        A, B = j.get(WA), j.get(WB)
         shown_both = []
         for t in r['tests']:
             va = A['tests'].get(t) if A else None
@@ -120,10 +149,10 @@ def main():
                 fit = 'shown by one'
             else:
                 fit = 'not judged twice'
-            fits.append(dict(uid=u, test=t, r1a=lab(va), r2=lab(vb), fit=fit))
+            fits.append({'uid': u, 'test': t, WA: lab(va), WB: lab(vb), 'fit': fit})
         dup = [o['uid'] for o in plist if o['uid'] != u and o['doc_id'] == r['doc_id'] and abs(o['page'] - r['page']) <= 1 and overlap(o['quote'], r['quote']) >= 0.8]
         if not (A and B):
-            out, detail = 'not judged by both waves', f'r1a {"yes" if A else "no"}, r2 {"yes" if B else "no"}'
+            out, detail = 'not judged by both waves', f'{WA} {"yes" if A else "no"}, {WB} {"yes" if B else "no"}'
         else:
             kindA, kindB = A['nr'].split(' ')[0], B['nr'].split(' ')[0]
             any_shown = lambda X: any(v[0] == 'shown' for v in X['tests'].values())
@@ -131,37 +160,37 @@ def main():
                 out, detail = 'repeat by both', f'{A["nr"]} | {B["nr"]}'
             elif (not any_shown(A) or A['actor'] == 'no') and (not any_shown(B) or B['actor'] == 'no'):
                 out, detail = 'rejected by both', '; '.join(f'{w}: ' + ('not the work of USAID or a party it funds' if X['actor'] == 'no' else 'no listed test shown')
-                                                            for w, X in (('r1a', A), ('r2', B)))
+                                                            for w, X in ((WA, A), (WB, B)))
             elif (kindA == kindB and (kindA == 'new' or A['nr'] == B['nr']) and shown_both and A['actor'] == B['actor'] == 'yes'
                   and A['grade'] == B['grade'] == 'yes'):
                 out, detail = 'accepted by both', f'{A["nr"]}; shown by both: {" ".join(shown_both)}'
             else:
                 bits = []
                 if A['nr'] != B['nr']:
-                    bits.append(f'r1a {A["nr"]}, r2 {B["nr"]}')
+                    bits.append(f'{WA} {A["nr"]}, {WB} {B["nr"]}')
                 for t in r['tests']:
                     va, vb = A['tests'].get(t), B['tests'].get(t)
                     if va is None or vb is None:
                         bits.append(f'{t}: judged by one wave only (the other carried a planted grade or test on this row)' if (va is None) != (vb is None) else f'{t}: not judged')
                     elif va[0] != vb[0]:
-                        bits.append(f'{t}: r1a {va[0]}, r2 {vb[0]}')
+                        bits.append(f'{t}: {WA} {va[0]}, {WB} {vb[0]}')
                     elif va[0] == 'not_shown':
                         bits.append(f'{t}: not shown by both')
                 if 'no' in (A['actor'], B['actor']):
-                    bits.append(f'actor: r1a {A["actor"]}, r2 {B["actor"]}')
+                    bits.append(f'actor: {WA} {A["actor"]}, {WB} {B["actor"]}')
                 if A['grade'] != 'yes' or B['grade'] != 'yes':
-                    bits.append(f'grade {r["grade"]}: r1a {A["grade"]} {A["right_grade"]}, r2 {B["grade"]} {B["right_grade"]}'.replace('  ', ' '))
-                out, detail = 'the auditors disagree', '; '.join(bits) or 'see third_reading_audit.tsv'
+                    bits.append(f'grade {r["grade"]}: {WA} {A["grade"]} {A["right_grade"]}, {WB} {B["grade"]} {B["right_grade"]}'.replace('  ', ' '))
+                out, detail = 'the auditors disagree', '; '.join(bits) or f'see {a.prefix}_audit.tsv'
         outcomes.append(dict(uid=u, doc_id=r['doc_id'], page=r['page'], grade=r['grade'], tests=' '.join(r['tests']), outcome=out, detail=detail, overlaps_proposed=' '.join(dup)))
-    with open(a.out_dir + '/third_reading_fit.tsv', 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=['uid', 'test', 'r1a', 'r2', 'fit'], delimiter='\t', lineterminator='\n')
+    with open(f'{a.out_dir}/{a.prefix}_fit.tsv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, fieldnames=['uid', 'test', WA, WB, 'fit'], delimiter='\t', lineterminator='\n')
         w.writeheader(); w.writerows(fits)
-    with open(a.out_dir + '/third_reading_outcomes.tsv', 'w', newline='', encoding='utf-8') as f:
+    with open(f'{a.out_dir}/{a.prefix}_outcomes.tsv', 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=['uid', 'doc_id', 'page', 'grade', 'tests', 'outcome', 'detail', 'overlaps_proposed'], delimiter='\t', lineterminator='\n')
         w.writeheader(); w.writerows(outcomes)
     c = collections.Counter(o['outcome'] for o in outcomes)
     with open(a.notes, 'w', encoding='utf-8') as f:
-        f.write('# Third reading: how each proposed row fared in the two audits (written by scripts/score_thirdaudit.py)\n\n')
+        f.write(f'# {a.title} (written by scripts/score_thirdaudit.py)\n\n')
         f.write(f'{len(outcomes)} proposed rows: ' + '; '.join(f'{k} {n}' for k, n in c.most_common()) + '.\n')
         for kind in ('accepted by both', 'the auditors disagree', 'repeat by both', 'rejected by both', 'not judged by both waves'):
             sel = [o for o in outcomes if o['outcome'] == kind]

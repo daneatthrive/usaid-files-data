@@ -1,7 +1,7 @@
 # Words beginning with "ps"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ps.md (links below are relative to it).
-A word beginning with "ps" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ps" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - psa: 3 pages in 2 documents: [publication-014](../doc/publication-014.md) p. 19; [publication-026](../doc/publication-026.md) p. 27, 28
 - psas: 12 pages in 6 documents: [batch-2-025](../doc/batch-2-025.md) p. 2, 3; [batch-2-095](../doc/batch-2-095.md) p. 5, 7; [batch-2-103](../doc/batch-2-103.md) p. 5, 7; [batch-2-117](../doc/batch-2-117.md) p. 7, 9; [batch-2-126](../doc/batch-2-126.md) p. 9; [publication-026](../doc/publication-026.md) p. 27, 28, 29

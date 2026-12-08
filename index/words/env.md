@@ -1,7 +1,7 @@
 # Words beginning with "env"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/env.md (links below are relative to it).
-A word beginning with "env" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "env" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - env: 2 pages in 2 documents: [batch-2-043](../doc/batch-2-043.md) p. 4; [publication-015](../doc/publication-015.md) p. 1
 - enviado: 1 page in 1 document: [publication-208](../doc/publication-208.md) p. 1

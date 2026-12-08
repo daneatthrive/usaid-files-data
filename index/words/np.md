@@ -1,7 +1,7 @@
 # Words beginning with "np"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/np.md (links below are relative to it).
-A word beginning with "np" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "np" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - npark: 2 pages in 1 document: [publication-225](../doc/publication-225.md) p. 1, 2
 - npatierno: 5 pages in 1 document: [publication-030](../doc/publication-030.md) p. 2, 4, 6, 9, 11

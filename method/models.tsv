@@ -23,6 +23,12 @@ lane wave f1ictl	claude-opus-5-5	1	first assistant message of each lane session 
 lane wave f1ip	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave f1j	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave f1jp	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave f1k	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave f1kp	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave f1l	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave f1lp	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave f1m	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave f1mp	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave f2	claude-opus-5-5	3	first assistant message of each lane session transcript
 lane wave f3	claude-opus-5-5	7	first assistant message of each lane session transcript
 lane wave f3b	claude-opus-5-5	1	first assistant message of each lane session transcript
@@ -33,20 +39,32 @@ lane wave i1	claude-opus-5-5	1	first assistant message of each lane session tran
 lane wave l1	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave l1b	claude-opus-5-5	7	first assistant message of each lane session transcript
 lane wave l3	claude-opus-5-5	4	first assistant message of each lane session transcript
+lane wave l4	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave r1	claude-opus-5-5	47	first assistant message of each lane session transcript
 lane wave r1a	claude-opus-5-5	2	first assistant message of each lane session transcript
 lane wave r2	claude-opus-5-5	2	first assistant message of each lane session transcript
+lane wave rc2	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave rc3	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave u1	claude-opus-5-5	21	first assistant message of each lane session transcript
 lane wave u1b	claude-opus-5-5	21	first assistant message of each lane session transcript
 lane wave u2	claude-opus-5-5	3	first assistant message of each lane session transcript
 lane wave u3	claude-opus-5-5	2	first assistant message of each lane session transcript
 lane wave u3b	claude-opus-5-5	3	first assistant message of each lane session transcript
+lane wave u4	claude-opus-5-5	1	first assistant message of each lane session transcript
+lane wave u4b	claude-opus-5-5	1	first assistant message of each lane session transcript
 lane wave v1	claude-opus-5-5	2	first assistant message of each lane session transcript
 lane wave v2	claude-opus-5-5	2	first assistant message of each lane session transcript
 lane wave x1	claude-opus-5-5	41	first assistant message of each lane session transcript
 lane wave x2	claude-opus-5-5	41	first assistant message of each lane session transcript
 lane wave x2b	claude-opus-5-5	3	first assistant message of each lane session transcript
 lane wave x3	claude-opus-5-5	30	first assistant message of each lane session transcript
+amount-scope reader (scope_for_the_catalogue_activity of cuts/amounts.v2.tsv)	claude-opus-5-5	2	first assistant message of each checking agent's transcript (agents of the project session)
+confirm-only check of the next-version wave machinery (2026-12-08)	claude-opus-5-5	1	first assistant message of each checking agent's transcript (agents of the project session)
+independent check of every statement of the published READMEs (2026-12-08)	claude-opus-5-5	1	first assistant message of each checking agent's transcript (agents of the project session)
+independent reader of a topic figure's claim table	claude-opus-5-5	4	first assistant message of each checking agent's transcript (agents of the project session)
+independent recount of the cut tables (planted changes)	claude-opus-5-5	2	first assistant message of each checking agent's transcript (agents of the project session)
+lane wave v3 (page-image check of second quotations), read by a checking agent of the project session	claude-opus-5-5	1	first assistant message of each checking agent's transcript (agents of the project session)
+the project session: the compiler, named the supervisor in the tables	claude-fable-5-2	3170	model of each assistant message of the session transcript
 OCR of scanned and image pages	gemini-3.8-flash	1049	served_model returned with each page
 OCR of scanned and image pages	none (page declined by the service)	11	served_model returned with each page
 machine transcript of the videos (10-minute segments)	gemini-3.8-flash	17	served_model returned with each segment

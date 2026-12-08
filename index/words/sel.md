@@ -1,7 +1,7 @@
 # Words beginning with "sel"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sel.md (links below are relative to it).
-A word beginning with "sel" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sel" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - selat: 1 page in 1 document: [publication-026](../doc/publication-026.md) p. 15
 - seldom: 3 pages in 2 documents: [publication-018](../doc/publication-018.md) p. 13, 21; [publication-052](../doc/publication-052.md) p. 36

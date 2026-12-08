@@ -1,7 +1,7 @@
 # Words beginning with "af"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/af.md (links below are relative to it).
-A word beginning with "af" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "af" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - afagerblom: 4 pages in 3 documents: [batch-2-082](../doc/batch-2-082.md) p. 1; [publication-113](../doc/publication-113.md) p. 1, 2; [publication-247](../doc/publication-247.md) p. 9
 - afar: 4 pages in 1 document: [publication-003](../doc/publication-003.md) p. 9, 10, 12, 16

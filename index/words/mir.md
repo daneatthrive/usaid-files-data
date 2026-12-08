@@ -1,7 +1,7 @@
 # Words beginning with "mir"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mir.md (links below are relative to it).
-A word beginning with "mir" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mir" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - mir: 1 page in 1 document: [publication-022](../doc/publication-022.md) p. 13
 - mira: 1 page in 1 document: [publication-218](../doc/publication-218.md) p. 1

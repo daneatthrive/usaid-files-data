@@ -1,7 +1,7 @@
 # Words beginning with "pron"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pron.md (links below are relative to it).
-A word beginning with "pron" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pron" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pronalazi: 2 pages in 2 documents: [batch-2-182](../doc/batch-2-182.md) p. 4; [batch-2-190](../doc/batch-2-190.md) p. 2
 - prone: 6 pages in 6 documents: [batch-2-180](../doc/batch-2-180.md) p. 2; [publication-003](../doc/publication-003.md) p. 81; [publication-041](../doc/publication-041.md) p. 44; [publication-049](../doc/publication-049.md) p. 13; [publication-096](../doc/publication-096.md) p. 11; [publication-107](../doc/publication-107.md) p. 9

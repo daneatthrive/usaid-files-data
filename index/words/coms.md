@@ -1,6 +1,6 @@
 # Words beginning with "coms"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/coms.md (links below are relative to it).
-A word beginning with "coms" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "coms" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - coms: 20 pages in 19 documents: [batch-2-045](../doc/batch-2-045.md) p. 1; [batch-2-048](../doc/batch-2-048.md) p. 1; [batch-2-058](../doc/batch-2-058.md) p. 1; [batch-2-060](../doc/batch-2-060.md) p. 1; [batch-2-091](../doc/batch-2-091.md) p. 1; [batch-2-099](../doc/batch-2-099.md) p. 2; [batch-2-100](../doc/batch-2-100.md) p. 1; [batch-2-121](../doc/batch-2-121.md) p. 1; [batch-2-125](../doc/batch-2-125.md) p. 2; [batch-2-142](../doc/batch-2-142.md) p. 1; [batch-2-157](../doc/batch-2-157.md) p. 2, 3; [batch-2-165](../doc/batch-2-165.md) p. 3; [batch-2-168](../doc/batch-2-168.md) p. 2; [batch-2-170](../doc/batch-2-170.md) p. 1; [batch-2-183](../doc/batch-2-183.md) p. 1; [batch-2-192](../doc/batch-2-192.md) p. 1; [publication-009](../doc/publication-009.md) p. 12; [publication-228](../doc/publication-228.md) p. 1; [publication-230](../doc/publication-230.md) p. 2

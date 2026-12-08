@@ -1,7 +1,7 @@
 # Words beginning with "sl"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sl.md (links below are relative to it).
-A word beginning with "sl" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sl" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - slack: 6 pages in 4 documents: [publication-095](../doc/publication-095.md) p. 6; [publication-108](../doc/publication-108.md) p. 1, 5; [publication-121](../doc/publication-121.md) p. 15; [publication-242](../doc/publication-242.md) p. 1, 5
 - slajaunie: 39 pages in 4 documents: [batch-2-080](../doc/batch-2-080.md) p. 1; [publication-003](../doc/publication-003.md) p. 51; [publication-006](../doc/publication-006.md) p. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36; [publication-035](../doc/publication-035.md) p. 1

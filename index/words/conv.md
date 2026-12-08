@@ -1,7 +1,7 @@
 # Words beginning with "conv"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/conv.md (links below are relative to it).
-A word beginning with "conv" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "conv" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - convene: 20 pages in 16 documents: [batch-2-001](../doc/batch-2-001.md) p. 1; [batch-2-009](../doc/batch-2-009.md) p. 2; [batch-2-017](../doc/batch-2-017.md) p. 6; [batch-2-020](../doc/batch-2-020.md) p. 2; [batch-2-027](../doc/batch-2-027.md) p. 1; [batch-2-030](../doc/batch-2-030.md) p. 16; [batch-2-110](../doc/batch-2-110.md) p. 2; [batch-2-145](../doc/batch-2-145.md) p. 2; [batch-2-167](../doc/batch-2-167.md) p. 1; [publication-002](../doc/publication-002.md) p. 1; [publication-003](../doc/publication-003.md) p. 49; [publication-037](../doc/publication-037.md) p. 1; [publication-040](../doc/publication-040.md) p. 1, 2, 5, 6, 9; [publication-105](../doc/publication-105.md) p. 6; [publication-123](../doc/publication-123.md) p. 15; [publication-226](../doc/publication-226.md) p. 2
 - convened: 2 pages in 2 documents: [batch-2-020](../doc/batch-2-020.md) p. 4; [publication-003](../doc/publication-003.md) p. 53

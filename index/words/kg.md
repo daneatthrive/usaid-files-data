@@ -1,7 +1,7 @@
 # Words beginning with "kg"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/kg.md (links below are relative to it).
-A word beginning with "kg" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "kg" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - kgarrison: 4 pages in 4 documents: [batch-2-010](../doc/batch-2-010.md) p. 1; [batch-2-036](../doc/batch-2-036.md) p. 1; [batch-2-178](../doc/batch-2-178.md) p. 1; [publication-149](../doc/publication-149.md) p. 1
 - kgash: 1 page in 1 document: [publication-022](../doc/publication-022.md) p. 1

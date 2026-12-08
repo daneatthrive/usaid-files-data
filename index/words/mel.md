@@ -1,7 +1,7 @@
 # Words beginning with "mel"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mel.md (links below are relative to it).
-A word beginning with "mel" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mel" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - mel: 46 pages in 21 documents: [batch-2-006](../doc/batch-2-006.md) p. 1; [batch-2-027](../doc/batch-2-027.md) p. 1; [batch-2-066](../doc/batch-2-066.md) p. 24; [batch-2-069](../doc/batch-2-069.md) p. 20; [batch-2-081](../doc/batch-2-081.md) p. 2; [batch-2-089](../doc/batch-2-089.md) p. 11; [batch-2-092](../doc/batch-2-092.md) p. 21; [batch-2-101](../doc/batch-2-101.md) p. 15; [batch-2-115](../doc/batch-2-115.md) p. 15; [batch-2-116](../doc/batch-2-116.md) p. 13, 18; [batch-2-128](../doc/batch-2-128.md) p. 17, 25, 31; [batch-2-140](../doc/batch-2-140.md) p. 5; [batch-2-145](../doc/batch-2-145.md) p. 2; [batch-2-152](../doc/batch-2-152.md) p. 6; [batch-2-176](../doc/batch-2-176.md) p. 1; [batch-2-189](../doc/batch-2-189.md) p. 16; [batch-2-206](../doc/batch-2-206.md) p. 9, 15; [publication-011](../doc/publication-011.md) p. 6; [publication-018](../doc/publication-018.md) p. 5, 40, 41, 46, 65, 85, 96, 131, 136, 137, 138, 144, 145; [publication-022](../doc/publication-022.md) p. 3, 8; [publication-041](../doc/publication-041.md) p. 31, 32, 33, 34, 47, 59, 67, 68, 69
 - melanesians: 1 page in 1 document: [batch-2-140](../doc/batch-2-140.md) p. 8

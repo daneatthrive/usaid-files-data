@@ -1,7 +1,7 @@
 # Words beginning with "iv"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/iv.md (links below are relative to it).
-A word beginning with "iv" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "iv" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ive: 1 page in 1 document: [publication-003](../doc/publication-003.md) p. 26
 - iver: 1 page in 1 document: [batch-2-206](../doc/batch-2-206.md) p. 4

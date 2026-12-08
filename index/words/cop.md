@@ -1,7 +1,7 @@
 # Words beginning with "cop"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/cop.md (links below are relative to it).
-A word beginning with "cop" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "cop" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cop: 13 pages in 11 documents: [batch-2-010](../doc/batch-2-010.md) p. 1; [batch-2-027](../doc/batch-2-027.md) p. 1; [batch-2-080](../doc/batch-2-080.md) p. 3; [batch-2-089](../doc/batch-2-089.md) p. 16; [batch-2-116](../doc/batch-2-116.md) p. 19; [batch-2-145](../doc/batch-2-145.md) p. 2; [batch-2-181](../doc/batch-2-181.md) p. 1; [batch-2-189](../doc/batch-2-189.md) p. 13, 14, 16; [publication-002](../doc/publication-002.md) p. 7; [publication-088](../doc/publication-088.md) p. 2; [publication-137](../doc/publication-137.md) p. 1
 - copargo: 1 page in 1 document: [batch-2-037](../doc/batch-2-037.md) p. 2

@@ -1,7 +1,7 @@
 # Words beginning with "sd"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sd.md (links below are relative to it).
-A word beginning with "sd" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sd" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - sda: 4 pages in 3 documents: [batch-2-035](../doc/batch-2-035.md) p. 3; [batch-2-044](../doc/batch-2-044.md) p. 1; [batch-2-166](../doc/batch-2-166.md) p. 15, 18
 - sdaa: 7 pages in 3 documents: [batch-2-033](../doc/batch-2-033.md) p. 11; [publication-009](../doc/publication-009.md) p. 4, 5, 7, 13, 15; [publication-083](../doc/publication-083.md) p. 2

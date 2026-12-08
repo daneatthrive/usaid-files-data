@@ -1,7 +1,7 @@
 # Words beginning with "mol"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mol.md (links below are relative to it).
-A word beginning with "mol" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mol" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - mol: 3 pages in 3 documents: [publication-119](../doc/publication-119.md) p. 2; [publication-142](../doc/publication-142.md) p. 1; [publication-185](../doc/publication-185.md) p. 4
 - mold: 1 page in 1 document: [publication-018](../doc/publication-018.md) p. 59

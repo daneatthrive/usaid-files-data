@@ -1,7 +1,7 @@
 # Words beginning with "tra"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/tra.md (links below are relative to it).
-A word beginning with "tra" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "tra" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - trabajo: 3 pages in 3 documents: [publication-018](../doc/publication-018.md) p. 139; [publication-041](../doc/publication-041.md) p. 70; [publication-217](../doc/publication-217.md) p. 1
 - trace: 12 pages in 7 documents: [publication-003](../doc/publication-003.md) p. 5, 97, 104; [publication-049](../doc/publication-049.md) p. 29, 36; [publication-052](../doc/publication-052.md) p. 44, 48; [publication-054](../doc/publication-054.md) p. 65; [publication-059](../doc/publication-059.md) p. 22, 28; [publication-085](../doc/publication-085.md) p. 3; [publication-107](../doc/publication-107.md) p. 6

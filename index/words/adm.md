@@ -1,7 +1,7 @@
 # Words beginning with "adm"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/adm.md (links below are relative to it).
-A word beginning with "adm" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "adm" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - admin: 12 pages in 11 documents: [batch-2-094](../doc/batch-2-094.md) p. 4; [batch-2-157](../doc/batch-2-157.md) p. 2; [batch-2-189](../doc/batch-2-189.md) p. 12; [batch-2-206](../doc/batch-2-206.md) p. 20; [publication-028](../doc/publication-028.md) p. 3, 4; [publication-057](../doc/publication-057.md) p. 5; [publication-142](../doc/publication-142.md) p. 1; [publication-156](../doc/publication-156.md) p. 2; [publication-159](../doc/publication-159.md) p. 1; [publication-162](../doc/publication-162.md) p. 5; [publication-247](../doc/publication-247.md) p. 9
 - administator: 2 pages in 2 documents: [publication-167](../doc/publication-167.md) p. 1; [publication-183](../doc/publication-183.md) p. 1

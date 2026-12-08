@@ -1,7 +1,7 @@
 # Words beginning with "dee"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/dee.md (links below are relative to it).
-A word beginning with "dee" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "dee" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - deem: 1 page in 1 document: [publication-066](../doc/publication-066.md) p. 3
 - deemed: 25 pages in 15 documents: [batch-2-012](../doc/batch-2-012.md) p. 5; [batch-2-014](../doc/batch-2-014.md) p. 6; [batch-2-020](../doc/batch-2-020.md) p. 2; [batch-2-081](../doc/batch-2-081.md) p. 1; [batch-2-089](../doc/batch-2-089.md) p. 3, 4; [batch-2-116](../doc/batch-2-116.md) p. 4, 6; [batch-2-166](../doc/batch-2-166.md) p. 13; [publication-001](../doc/publication-001.md) p. 4; [publication-002](../doc/publication-002.md) p. 20; [publication-003](../doc/publication-003.md) p. 96, 110, 145; [publication-020](../doc/publication-020.md) p. 13; [publication-049](../doc/publication-049.md) p. 28, 42, 43, 76; [publication-052](../doc/publication-052.md) p. 21, 29; [publication-054](../doc/publication-054.md) p. 11, 68; [publication-096](../doc/publication-096.md) p. 13, 15

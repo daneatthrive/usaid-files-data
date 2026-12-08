@@ -1,7 +1,7 @@
 # Words beginning with "pros"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pros.md (links below are relative to it).
-A word beginning with "pros" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pros" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pros: 7 pages in 7 documents: [batch-2-046](../doc/batch-2-046.md) p. 5; [batch-2-109](../doc/batch-2-109.md) p. 1; [batch-2-157](../doc/batch-2-157.md) p. 3; [batch-2-185](../doc/batch-2-185.md) p. 2; [batch-2-191](../doc/batch-2-191.md) p. 4; [publication-196](../doc/publication-196.md) p. 5; [publication-197](../doc/publication-197.md) p. 4
 - prosafe: 10 pages in 6 documents: [batch-2-128](../doc/batch-2-128.md) p. 4; [batch-2-153](../doc/batch-2-153.md) p. 1; [publication-018](../doc/publication-018.md) p. 1, 8, 139, 140; [publication-022](../doc/publication-022.md) p. 66; [publication-041](../doc/publication-041.md) p. 63, 70; [publication-230](../doc/publication-230.md) p. 2

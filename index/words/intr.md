@@ -1,7 +1,7 @@
 # Words beginning with "intr"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/intr.md (links below are relative to it).
-A word beginning with "intr" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "intr" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - intra: 16 pages in 15 documents: [batch-2-012](../doc/batch-2-012.md) p. 2; [batch-2-066](../doc/batch-2-066.md) p. 16; [batch-2-094](../doc/batch-2-094.md) p. 4; [batch-2-171](../doc/batch-2-171.md) p. 4, 6; [batch-2-200](../doc/batch-2-200.md) p. 2; [batch-2-201](../doc/batch-2-201.md) p. 1; [batch-2-211](../doc/batch-2-211.md) p. 1; [publication-002](../doc/publication-002.md) p. 11; [publication-003](../doc/publication-003.md) p. 2; [publication-004](../doc/publication-004.md) p. 1; [publication-010](../doc/publication-010.md) p. 1; [publication-016](../doc/publication-016.md) p. 3; [publication-022](../doc/publication-022.md) p. 41; [publication-024](../doc/publication-024.md) p. 2; [publication-054](../doc/publication-054.md) p. 44
 - intractable: 1 page in 1 document: [batch-2-166](../doc/batch-2-166.md) p. 14

@@ -1,7 +1,7 @@
 # Words beginning with "ki"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ki.md (links below are relative to it).
-A word beginning with "ki" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ki" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - kibrown: 23 pages in 4 documents: [publication-046](../doc/publication-046.md) p. 1, 2, 3, 5, 6, 8, 11, 13, 16, 20, 24, 27, 31, 35, 39, 43, 46, 51, 55; [publication-114](../doc/publication-114.md) p. 1; [publication-116](../doc/publication-116.md) p. 1; [publication-202](../doc/publication-202.md) p. 1, 5
 - kick: 23 pages in 17 documents: [batch-2-020](../doc/batch-2-020.md) p. 4; [batch-2-035](../doc/batch-2-035.md) p. 3; [batch-2-054](../doc/batch-2-054.md) p. 1; [batch-2-079](../doc/batch-2-079.md) p. 1; [batch-2-118](../doc/batch-2-118.md) p. 1; [batch-2-164](../doc/batch-2-164.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 1; [batch-2-206](../doc/batch-2-206.md) p. 14; [batch-2-211](../doc/batch-2-211.md) p. 4; [publication-002](../doc/publication-002.md) p. 1, 4, 5; [publication-031](../doc/publication-031.md) p. 1, 2, 4, 6; [publication-040](../doc/publication-040.md) p. 4; [publication-122](../doc/publication-122.md) p. 2; [publication-133](../doc/publication-133.md) p. 1; [publication-160](../doc/publication-160.md) p. 1; [publication-167](../doc/publication-167.md) p. 2; [publication-249](../doc/publication-249.md) p. 1, 2

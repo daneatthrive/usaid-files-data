@@ -1,7 +1,7 @@
 # Words beginning with "sk"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sk.md (links below are relative to it).
-A word beginning with "sk" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sk" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - skahill: 3 pages in 2 documents: [publication-131](../doc/publication-131.md) p. 1; [publication-198](../doc/publication-198.md) p. 1, 2
 - skearin: 21 pages in 2 documents: [publication-046](../doc/publication-046.md) p. 1, 2, 3, 4, 6, 8, 11, 14, 16, 22, 23, 29, 31, 37, 39, 44, 46, 52, 54; [publication-202](../doc/publication-202.md) p. 2, 4

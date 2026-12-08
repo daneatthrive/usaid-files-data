@@ -1,7 +1,7 @@
 # Words beginning with "gu"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/gu.md (links below are relative to it).
-A word beginning with "gu" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "gu" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - guarantee: 15 pages in 10 documents: [batch-2-017](../doc/batch-2-017.md) p. 2; [batch-2-030](../doc/batch-2-030.md) p. 12; [batch-2-098](../doc/batch-2-098.md) p. 15; [batch-2-138](../doc/batch-2-138.md) p. 8; [publication-012](../doc/publication-012.md) p. 5; [publication-052](../doc/publication-052.md) p. 7; [publication-059](../doc/publication-059.md) p. 15; [publication-060](../doc/publication-060.md) p. 6, 8, 10; [publication-065](../doc/publication-065.md) p. 1, 2, 3, 4; [publication-085](../doc/publication-085.md) p. 5
 - guaranteed: 4 pages in 3 documents: [batch-2-017](../doc/batch-2-017.md) p. 2; [batch-2-030](../doc/batch-2-030.md) p. 13; [publication-054](../doc/publication-054.md) p. 55, 85

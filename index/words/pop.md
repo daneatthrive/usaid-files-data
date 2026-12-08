@@ -1,7 +1,7 @@
 # Words beginning with "pop"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pop.md (links below are relative to it).
-A word beginning with "pop" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pop" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pop: 16 pages in 9 documents: [batch-2-080](../doc/batch-2-080.md) p. 3; [batch-2-095](../doc/batch-2-095.md) p. 4; [batch-2-148](../doc/batch-2-148.md) p. 1; [publication-003](../doc/publication-003.md) p. 99, 166; [publication-013](../doc/publication-013.md) p. 2; [publication-049](../doc/publication-049.md) p. 32, 91; [publication-054](../doc/publication-054.md) p. 100, 101, 106, 112, 113, 122; [publication-066](../doc/publication-066.md) p. 5; [publication-087](../doc/publication-087.md) p. 2
 - pope: 1 page in 1 document: [batch-2-121](../doc/batch-2-121.md) p. 1

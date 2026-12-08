@@ -1,7 +1,7 @@
 # Words beginning with "rec"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/rec.md (links below are relative to it).
-A word beginning with "rec" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "rec" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - rec: 6 pages in 4 documents: [batch-2-050](../doc/batch-2-050.md) p. 10; [batch-2-131](../doc/batch-2-131.md) p. 10; [publication-052](../doc/publication-052.md) p. 11, 34, 52; [publication-059](../doc/publication-059.md) p. 33
 - recalibrate: 2 pages in 2 documents: [batch-2-193](../doc/batch-2-193.md) p. 1; [publication-096](../doc/publication-096.md) p. 5

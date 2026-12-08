@@ -1,25 +1,27 @@
 # Fields
 
 ## rows.jsonl / rows.tsv / rows_excluded.jsonl
-The reading contract (`method/contracts/COMMON_extract_v1.md` and its addendum) defines every field; in short:
+The reading contract (`method/contracts/COMMON_extract_v1.md` and its addendum) defines the fields the readers wrote (`doc_id`, `page`, `quote`, `quote2_page`, `quote2`, `what`, `actor`, `usaid_unit`, `counterpart`, `counterpart_type`, `country`, `activity`, `grade`, `amount_printed`, `award_printed`, `period_printed`, `doc_status`); the project added `uid`, `origin`, `status`, `settled_by` when it collected and settled the rows. In short:
 | field | content |
 |---|---|
-| `uid` | the row's id: `x1_..` first reader, `x2_..` added by the audit, `r1_..` third reading |
+| `uid` | the row's id, by the reader that wrote it: `x1_..` first reader; `x2_..` second reader; `x2b_..` second reader (a re-run of the audit); `r1_..` third reader |
 | `doc_id`, `page` | the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt` |
 | `quote` | words copied exactly from that page |
 | `quote2_page`, `quote2` | an optional second span on the same or another page |
 | `what` | one plain sentence: who did or would do what, with whom, where |
 | `actor` | `usaid`, `usaid_funded` (a party the document says USAID funds acts), `usaid_with_usg` |
-| `usaid_unit`, `counterpart`, `counterpart_type`, `country` | as the document prints them |
+| `usaid_unit`, `counterpart`, `country` | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in `rows.jsonl`, 495 of the 2882 rows with a `usaid_unit`, 67 of the 2085 with a `counterpart` and 59 of the 2146 with a `country` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks; in `rows_excluded.jsonl`, 2 of the 41 rows with a `usaid_unit`, 0 of the 20 with a `counterpart` and 0 of the 27 with a `country` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
+| `counterpart_type` | the kind of counterpart: a category the reader chose from the contract's fixed list, not words of the document; the values found in `rows.jsonl`: `implementer_or_grantee`, `platform_company`, `us_agency`, `other`, `research_or_university`, `multilateral_or_donor`, `foreign_government`, `media_outlet`, or empty (no category given); in `rows_excluded.jsonl`: `implementer_or_grantee`, `platform_company`, `us_agency`, `other`, `foreign_government`, `media_outlet`, or empty (no category given; then the row names no counterpart either) |
 | `activity` | one activity code (list in the contract) |
 | `grade` | `A_funded` (paid for), `B_done` (done), `C_proposed` (proposed), `D_discussed` (discussed): what the document shows |
 | `amount_printed`, `award_printed`, `period_printed` | exactly as printed |
 | `doc_status` | `final`, `draft`, `unknown` |
-| `origin` | which reader wrote the row |
-| `status`, `settled_by` | how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...) |
+| `origin` | which reader wrote the row: `first reader`, `second reader`, `third reader` |
+| `status` | how the row was settled: `confirmed by the second reader`, `accepted by the third reader`, `corrected at the final check`, `corrected by the third reader`, `rejected by the third reader`, `accepted at the third reading`, `upheld by the third reader`, `accepted by the supervisor`, `withdrawn at the final check` |
+| `settled_by` | who settled the row: `x2_..`, a lane of the second reader; `x2b_..`, a re-run of such a lane; `x3_..`, a lane of the referee; `r1a, r2`, the two auditors of the third reading; `supervisor`, the compiler |
 
 ## documents.tsv
-`proof_of_copy` says how the file was shown to be usaid.gov's; `pages_read_by_ocr` counts pages with no usable text layer; `rows` counts the rows of the document.
+`proof_of_copy` says how the file was shown to be usaid.gov's. `pages` counts the pages of the file; it is empty for the 3 videos, whose ten-minute transcript segments stand in `text/` as pages. `pages_with_text_layer` counts the pages whose text layer has at least 40 characters other than spaces, and `pages_read_by_ocr` the other pages (`pages` minus `pages_with_text_layer`): 574 of the 606 pages it counts have an OCR text in `text/`; the other 32 carry only their spreadsheet sheet text (4) or their short text layer (28). A page with a longer text layer can have an OCR text as well (an embedded image read by OCR: 447 pages). `rows` counts the rows of the document.
 
 ## text/<id>.txt
 On pages read by OCR, words the page shows struck through are marked `~~...~~` (the OCR's own marks). Pages with a text layer carry no such
@@ -46,9 +48,9 @@ The files above in one SQLite file (`schema.sql` gives every CREATE statement wi
 | `bytes` | INTEGER | size of the file |
 | `sha256` | TEXT | SHA-256 of the file |
 | `proof_of_copy` | TEXT | how the file was shown to be usaid.gov's (proof/verification.tsv) |
-| `pages` | INTEGER | pages of the document (for a video: ten-minute segments of its transcript) |
-| `pages_with_text_layer` | INTEGER | pages with a usable text layer |
-| `pages_read_by_ocr` | INTEGER | pages with no usable text layer, read by OCR of the page image |
+| `pages` | INTEGER | pages of the document; empty for a video (its ten-minute transcript segments are lines of `pages`) |
+| `pages_with_text_layer` | INTEGER | pages whose text layer is long enough to use (the rule: FIELDS.md, documents.tsv) |
+| `pages_read_by_ocr` | INTEGER | the other pages (`pages` minus `pages_with_text_layer`), whose text layer is too short to use; not every one has an OCR line in `pages` (FIELDS.md, documents.tsv, gives the counts) |
 | `what_the_document_is` | TEXT | a few words on what the document is, written by the first reader |
 | `rows` | INTEGER | how many rows of `rows` the document has |
 | `file_in_this_repository` | TEXT | path of the file in this repository; empty for the videos (over the size limit) or where originals were not included |
@@ -57,7 +59,7 @@ The files above in one SQLite file (`schema.sql` gives every CREATE statement wi
 ### rows
 | column | type | content |
 |---|---|---|
-| `uid` | TEXT | the row's id: `x1_..` first reader, `x2_..` added by the audit, `r1_..` third reading |
+| `uid` | TEXT | the row's id, by the reader that wrote it: `x1_..` first reader; `x2_..` second reader; `x2b_..` second reader (a re-run of the audit); `r1_..` third reader |
 | `doc_id` | TEXT | the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt` |
 | `page` | INTEGER | the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt` |
 | `quote` | TEXT | words copied exactly from that page |
@@ -65,19 +67,19 @@ The files above in one SQLite file (`schema.sql` gives every CREATE statement wi
 | `quote2` | TEXT | an optional second span on the same or another page |
 | `what` | TEXT | one plain sentence: who did or would do what, with whom, where |
 | `actor` | TEXT | `usaid`, `usaid_funded` (a party the document says USAID funds acts), `usaid_with_usg` |
-| `usaid_unit` | TEXT | as the document prints them |
-| `counterpart` | TEXT | as the document prints them |
-| `counterpart_type` | TEXT | as the document prints them |
-| `country` | TEXT | as the document prints them |
+| `usaid_unit` | TEXT | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 495 of the 2882 rows with a `usaid_unit` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
+| `counterpart` | TEXT | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 67 of the 2085 rows with a `counterpart` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
+| `counterpart_type` | TEXT | the kind of counterpart: a category the reader chose from the contract's fixed list, not words of the document; the values found in this table: `implementer_or_grantee`, `platform_company`, `us_agency`, `other`, `research_or_university`, `multilateral_or_donor`, `foreign_government`, `media_outlet`, or empty (no category given) |
+| `country` | TEXT | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 59 of the 2146 rows with a `country` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
 | `activity` | TEXT | one activity code (list in the contract) |
 | `grade` | TEXT | `A_funded` (paid for), `B_done` (done), `C_proposed` (proposed), `D_discussed` (discussed): what the document shows |
 | `amount_printed` | TEXT | exactly as printed |
 | `award_printed` | TEXT | exactly as printed |
 | `period_printed` | TEXT | exactly as printed |
 | `doc_status` | TEXT | `final`, `draft`, `unknown` |
-| `origin` | TEXT | which reader wrote the row |
-| `status` | TEXT | how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...) |
-| `settled_by` | TEXT | how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...) |
+| `origin` | TEXT | which reader wrote the row: `first reader`, `second reader`, `third reader` |
+| `status` | TEXT | how the row was settled: `confirmed by the second reader`, `accepted by the third reader`, `corrected at the final check`, `corrected by the third reader`, `rejected by the third reader`, `accepted at the third reading`, `upheld by the third reader`, `accepted by the supervisor`, `withdrawn at the final check` |
+| `settled_by` | TEXT | who settled the row: `x2_..`, a lane of the second reader; `x2b_..`, a re-run of such a lane; `x3_..`, a lane of the referee; `r1a, r2`, the two auditors of the third reading; `supervisor`, the compiler |
 
 ### row_countries
 | column | type | content |
@@ -88,7 +90,7 @@ The files above in one SQLite file (`schema.sql` gives every CREATE statement wi
 ### rows_excluded
 | column | type | content |
 |---|---|---|
-| `uid` | TEXT | the row's id: `x1_..` first reader, `x2_..` added by the audit, `r1_..` third reading |
+| `uid` | TEXT | the row's id, by the reader that wrote it: `x1_..` first reader; `x2_..` second reader; `x2b_..` second reader (a re-run of the audit); `r1_..` third reader |
 | `doc_id` | TEXT | the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt` |
 | `page` | INTEGER | the document (`documents.tsv`) and the page whose marker precedes the quotation in `text/<doc_id>.txt` |
 | `quote` | TEXT | words copied exactly from that page |
@@ -96,19 +98,19 @@ The files above in one SQLite file (`schema.sql` gives every CREATE statement wi
 | `quote2` | TEXT | an optional second span on the same or another page |
 | `what` | TEXT | one plain sentence: who did or would do what, with whom, where |
 | `actor` | TEXT | `usaid`, `usaid_funded` (a party the document says USAID funds acts), `usaid_with_usg` |
-| `usaid_unit` | TEXT | as the document prints them |
-| `counterpart` | TEXT | as the document prints them |
-| `counterpart_type` | TEXT | as the document prints them |
-| `country` | TEXT | as the document prints them |
+| `usaid_unit` | TEXT | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 2 of the 41 rows with a `usaid_unit` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
+| `counterpart` | TEXT | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 0 of the 20 rows with a `counterpart` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
+| `counterpart_type` | TEXT | the kind of counterpart: a category the reader chose from the contract's fixed list, not words of the document; the values found in this table: `implementer_or_grantee`, `platform_company`, `us_agency`, `other`, `foreign_government`, `media_outlet`, or empty (no category given; then the row names no counterpart either) |
+| `country` | TEXT | as the reader named them, mostly in the document's words (a unit may be given by its abbreviation or the name of its office; `country` can be `global`, or `United States` where the document says the activity concerns it, as the contract allows); in this table 0 of the 27 rows with a `country` hold a name (a part between `;`) that the text of the row's document in `text/` does not contain, compared without regard to case or line breaks |
 | `activity` | TEXT | one activity code (list in the contract) |
 | `grade` | TEXT | `A_funded` (paid for), `B_done` (done), `C_proposed` (proposed), `D_discussed` (discussed): what the document shows |
 | `amount_printed` | TEXT | exactly as printed |
 | `award_printed` | TEXT | exactly as printed |
 | `period_printed` | TEXT | exactly as printed |
 | `doc_status` | TEXT | `final`, `draft`, `unknown` |
-| `origin` | TEXT | which reader wrote the row |
-| `status` | TEXT | how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...) |
-| `settled_by` | TEXT | how the row was settled (confirmed by the second reader, corrected by the third, corrected at a later check ...) |
+| `origin` | TEXT | which reader wrote the row: `first reader`, `second reader`, `third reader` |
+| `status` | TEXT | how the row was settled: `confirmed by the second reader`, `accepted by the third reader`, `corrected at the final check`, `corrected by the third reader`, `rejected by the third reader`, `accepted at the third reading`, `upheld by the third reader`, `accepted by the supervisor`, `withdrawn at the final check` |
+| `settled_by` | TEXT | who settled the row: `x2_..`, a lane of the second reader; `x2b_..`, a re-run of such a lane; `x3_..`, a lane of the referee; `r1a, r2`, the two auditors of the third reading; `supervisor`, the compiler |
 
 ### pages
 | column | type | content |
@@ -122,7 +124,7 @@ The files above in one SQLite file (`schema.sql` gives every CREATE statement wi
 | column | type | content |
 |---|---|---|
 | `award_id` | TEXT | an award or contract number as the documents print it |
-| `rows_citing_it` | INTEGER | how many rows print it |
+| `rows_citing_it` | INTEGER | how many rows print it in `award_printed` as a whole word, hyphens ignored; a number printed with a suffix (such as -03) is not counted, and the cell is empty when no row prints it so |
 | `recipient` | TEXT | recipient on USAspending.gov |
 | `type` | TEXT | kind of award on USAspending.gov |
 | `start` | TEXT | start of the award on USAspending.gov |

@@ -1,7 +1,7 @@
 # Words beginning with "bea"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/bea.md (links below are relative to it).
-A word beginning with "bea" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "bea" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - bea: 25 pages in 16 documents: [batch-2-005](../doc/batch-2-005.md) p. 1; [batch-2-033](../doc/batch-2-033.md) p. 11; [batch-2-057](../doc/batch-2-057.md) p. 2, 3, 4, 6; [batch-2-069](../doc/batch-2-069.md) p. 7; [batch-2-089](../doc/batch-2-089.md) p. 1; [batch-2-092](../doc/batch-2-092.md) p. 8; [batch-2-094](../doc/batch-2-094.md) p. 4, 5, 6; [batch-2-097](../doc/batch-2-097.md) p. 1, 2; [batch-2-101](../doc/batch-2-101.md) p. 2; [batch-2-108](../doc/batch-2-108.md) p. 1, 2, 3, 4; [batch-2-115](../doc/batch-2-115.md) p. 2; [batch-2-116](../doc/batch-2-116.md) p. 1; [batch-2-128](../doc/batch-2-128.md) p. 1; [batch-2-210](../doc/batch-2-210.md) p. 4; [publication-051](../doc/publication-051.md) p. 7; [publication-056](../doc/publication-056.md) p. 1
 - beacon: 5 pages in 4 documents: [batch-2-166](../doc/batch-2-166.md) p. 7; [publication-054](../doc/publication-054.md) p. 76, 86; [publication-176](../doc/publication-176.md) p. 2; [publication-252](../doc/publication-252.md) p. 3

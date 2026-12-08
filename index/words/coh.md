@@ -1,7 +1,7 @@
 # Words beginning with "coh"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/coh.md (links below are relative to it).
-A word beginning with "coh" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "coh" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cohen: 2 pages in 2 documents: [publication-004](../doc/publication-004.md) p. 8; [publication-052](../doc/publication-052.md) p. 54
 - coherence: 7 pages in 7 documents: [batch-2-011](../doc/batch-2-011.md) p. 5; [batch-2-066](../doc/batch-2-066.md) p. 7; [batch-2-199](../doc/batch-2-199.md) p. 1; [publication-002](../doc/publication-002.md) p. 1; [publication-003](../doc/publication-003.md) p. 125; [publication-049](../doc/publication-049.md) p. 58; [publication-054](../doc/publication-054.md) p. 71

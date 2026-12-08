@@ -1,7 +1,7 @@
 # Words beginning with "ia"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ia.md (links below are relative to it).
-A word beginning with "ia" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ia" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - iaa: 3 pages in 3 documents: [batch-2-092](../doc/batch-2-092.md) p. 33; [batch-2-104](../doc/batch-2-104.md) p. 4; [batch-2-204](../doc/batch-2-204.md) p. 4
 - iab: 1 page in 1 document: [publication-003](../doc/publication-003.md) p. 34

@@ -1,7 +1,7 @@
 # Words beginning with "sto"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sto.md (links below are relative to it).
-A word beginning with "sto" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sto" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - stochastic: 1 page in 1 document: [publication-066](../doc/publication-066.md) p. 1
 - stock: 30 pages in 17 documents: [batch-2-001](../doc/batch-2-001.md) p. 3; [batch-2-012](../doc/batch-2-012.md) p. 6; [batch-2-056](../doc/batch-2-056.md) p. 1; [batch-2-089](../doc/batch-2-089.md) p. 3; [batch-2-116](../doc/batch-2-116.md) p. 4; [batch-2-153](../doc/batch-2-153.md) p. 2; [batch-2-184](../doc/batch-2-184.md) p. 2; [batch-2-189](../doc/batch-2-189.md) p. 6; [batch-2-206](../doc/batch-2-206.md) p. 2, 3, 4, 14; [publication-003](../doc/publication-003.md) p. 2, 105, 130, 134; [publication-018](../doc/publication-018.md) p. 8, 10, 17, 26; [publication-021](../doc/publication-021.md) p. 3; [publication-024](../doc/publication-024.md) p. 2; [publication-041](../doc/publication-041.md) p. 10, 13, 20; [publication-049](../doc/publication-049.md) p. 37, 63, 67; [publication-066](../doc/publication-066.md) p. 4; [publication-221](../doc/publication-221.md) p. 1

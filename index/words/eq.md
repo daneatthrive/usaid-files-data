@@ -1,7 +1,7 @@
 # Words beginning with "eq"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/eq.md (links below are relative to it).
-A word beginning with "eq" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "eq" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - equal: 14 pages in 12 documents: [batch-2-057](../doc/batch-2-057.md) p. 2; [batch-2-076](../doc/batch-2-076.md) p. 1; [batch-2-184](../doc/batch-2-184.md) p. 5; [publication-018](../doc/publication-018.md) p. 48, 64; [publication-041](../doc/publication-041.md) p. 46; [publication-047](../doc/publication-047.md) p. 4; [publication-054](../doc/publication-054.md) p. 66; [publication-059](../doc/publication-059.md) p. 15, 33; [publication-123](../doc/publication-123.md) p. 18; [publication-167](../doc/publication-167.md) p. 1; [publication-251](../doc/publication-251.md) p. 2; [publication-252](../doc/publication-252.md) p. 3
 - equalaccess: 1 page in 1 document: [publication-239](../doc/publication-239.md) p. 1

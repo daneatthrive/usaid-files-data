@@ -1,7 +1,7 @@
 # Words beginning with "disc"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/disc.md (links below are relative to it).
-A word beginning with "disc" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "disc" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - disc: 2 pages in 2 documents: [batch-2-187](../doc/batch-2-187.md) p. 8; [publication-004](../doc/publication-004.md) p. 3
 - discard: 1 page in 1 document: [batch-2-006](../doc/batch-2-006.md) p. 1

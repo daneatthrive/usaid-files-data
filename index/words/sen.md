@@ -1,7 +1,7 @@
 # Words beginning with "sen"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sen.md (links below are relative to it).
-A word beginning with "sen" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sen" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - sen: 6 pages in 6 documents: [batch-2-066](../doc/batch-2-066.md) p. 17; [batch-2-128](../doc/batch-2-128.md) p. 9; [publication-003](../doc/publication-003.md) p. 35; [publication-004](../doc/publication-004.md) p. 3; [publication-022](../doc/publication-022.md) p. 104; [publication-045](../doc/publication-045.md) p. 2
 - senalar: 1 page in 1 document: [publication-199](../doc/publication-199.md) p. 2

@@ -1,7 +1,7 @@
 # Words beginning with "ms"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ms.md (links below are relative to it).
-A word beginning with "ms" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ms" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - msagar: 1 page in 1 document: [publication-164](../doc/publication-164.md) p. 1
 - msamras: 2 pages in 2 documents: [publication-083](../doc/publication-083.md) p. 9; [publication-113](../doc/publication-113.md) p. 2

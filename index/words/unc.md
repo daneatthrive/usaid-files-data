@@ -1,7 +1,7 @@
 # Words beginning with "unc"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/unc.md (links below are relative to it).
-A word beginning with "unc" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "unc" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - uncertain: 12 pages in 6 documents: [batch-2-033](../doc/batch-2-033.md) p. 4; [batch-2-063](../doc/batch-2-063.md) p. 4; [publication-018](../doc/publication-018.md) p. 41, 65; [publication-041](../doc/publication-041.md) p. 32, 47; [publication-054](../doc/publication-054.md) p. 10, 37, 90, 95, 105; [publication-095](../doc/publication-095.md) p. 1
 - uncertainty: 14 pages in 8 documents: [batch-2-030](../doc/batch-2-030.md) p. 5; [batch-2-177](../doc/batch-2-177.md) p. 1; [batch-2-184](../doc/batch-2-184.md) p. 3; [publication-002](../doc/publication-002.md) p. 17; [publication-014](../doc/publication-014.md) p. 19; [publication-018](../doc/publication-018.md) p. 11, 16, 21, 65; [publication-041](../doc/publication-041.md) p. 13, 47, 48; [publication-054](../doc/publication-054.md) p. 91, 95

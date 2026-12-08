@@ -1,7 +1,7 @@
 # Words beginning with "cor"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/cor.md (links below are relative to it).
-A word beginning with "cor" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "cor" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cor: 12 pages in 6 documents: [batch-2-097](../doc/batch-2-097.md) p. 2; [batch-2-108](../doc/batch-2-108.md) p. 4; [publication-018](../doc/publication-018.md) p. 2; [publication-022](../doc/publication-022.md) p. 5, 17, 50, 54, 58, 95, 98; [publication-041](../doc/publication-041.md) p. 2; [publication-054](../doc/publication-054.md) p. 3
 - corazon: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 7

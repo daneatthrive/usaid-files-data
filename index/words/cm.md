@@ -1,7 +1,7 @@
 # Words beginning with "cm"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/cm.md (links below are relative to it).
-A word beginning with "cm" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "cm" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cmc: 13 pages in 5 documents: [batch-2-044](../doc/batch-2-044.md) p. 1; [batch-2-073](../doc/batch-2-073.md) p. 1, 2; [batch-2-166](../doc/batch-2-166.md) p. 16; [batch-2-211](../doc/batch-2-211.md) p. 3; [publication-030](../doc/publication-030.md) p. 1, 3, 4, 5, 6, 8, 10, 11
 - cmii: 2 pages in 2 documents: [publication-018](../doc/publication-018.md) p. 139; [publication-041](../doc/publication-041.md) p. 69

@@ -1,7 +1,7 @@
 # Words beginning with "il"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/il.md (links below are relative to it).
-A word beginning with "il" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "il" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ilab: 1 page in 1 document: [batch-2-206](../doc/batch-2-206.md) p. 16
 - iled: 1 page in 1 document: [publication-003](../doc/publication-003.md) p. 26

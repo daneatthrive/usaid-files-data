@@ -1,7 +1,7 @@
 # Words beginning with "dir"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/dir.md (links below are relative to it).
-A word beginning with "dir" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "dir" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - dir: 8 pages in 6 documents: [publication-002](../doc/publication-002.md) p. 10, 15; [publication-003](../doc/publication-003.md) p. 20; [publication-004](../doc/publication-004.md) p. 5; [publication-005](../doc/publication-005.md) p. 6; [publication-010](../doc/publication-010.md) p. 5; [publication-060](../doc/publication-060.md) p. 12, 13
 - dire: 8 pages in 6 documents: [batch-2-166](../doc/batch-2-166.md) p. 18; [publication-014](../doc/publication-014.md) p. 6; [publication-015](../doc/publication-015.md) p. 5; [publication-052](../doc/publication-052.md) p. 12; [publication-054](../doc/publication-054.md) p. 56, 85; [publication-066](../doc/publication-066.md) p. 1, 7

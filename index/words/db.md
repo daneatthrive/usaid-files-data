@@ -1,7 +1,7 @@
 # Words beginning with "db"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/db.md (links below are relative to it).
-A word beginning with "db" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "db" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - dbendana: 1 page in 1 document: [publication-160](../doc/publication-160.md) p. 3
 - dblack: 20 pages in 11 documents: [batch-2-022](../doc/batch-2-022.md) p. 1, 2; [batch-2-041](../doc/batch-2-041.md) p. 1; [batch-2-099](../doc/batch-2-099.md) p. 1; [batch-2-121](../doc/batch-2-121.md) p. 1; [publication-002](../doc/publication-002.md) p. 15; [publication-004](../doc/publication-004.md) p. 5; [publication-005](../doc/publication-005.md) p. 6; [publication-010](../doc/publication-010.md) p. 5; [publication-015](../doc/publication-015.md) p. 2, 10, 14; [publication-060](../doc/publication-060.md) p. 1, 2, 3, 5, 6, 8, 10; [publication-187](../doc/publication-187.md) p. 1

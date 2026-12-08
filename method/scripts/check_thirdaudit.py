@@ -6,6 +6,9 @@ Run in the lane folder:  python3 -I given/check_thirdaudit.py     (or: python3 -
 One verdict per item of given/items.jsonl; allowed codes; `of` names a row of the document's recorded file for `repeat` and
 `adds_test`; one entry in `tests` per test the item lists, `fit` given exactly when the test is `shown`; `right_grade` given
 exactly when `grade_right` is `no`. Prints each failure and a last line `CHECK PASS` or `CHECK FAIL <n>`; exit 0 or 1.
+Release thirdaudit-v1-keynet (given/RELEASE; addendum lanes/ADDENDUM_thirdaudit_keynet_v1.md, 2026-12-08) also needs
+`quote_on_page` `yes` or `no` on every verdict, and every test `not_shown` when it is `no`. Lanes of release thirdaudit-v1 are
+checked exactly as before (v1 kept as check_thirdaudit.v1-20261208.py.txt).
 """
 import csv, json, os, sys
 
@@ -21,6 +24,8 @@ def main():
             items[x['item']] = x
     rec = {}
     fails, seen = [], set()
+    rp = os.path.join(lane, 'given/RELEASE')
+    keynet = os.path.exists(rp) and open(rp, encoding='utf-8').read().strip().startswith('thirdaudit-v1-keynet')
     p = os.path.join(lane, 'verdicts.jsonl')
     if not os.path.exists(p):
         fails.append('verdicts.jsonl is missing')
@@ -69,6 +74,12 @@ def main():
                 fails.append(f'line {ln}: grade_right no needs right_grade, a grade other than the item\'s')
             elif v['grade_right'] == 'yes' and str(v.get('right_grade') or '').strip():
                 fails.append(f'line {ln}: right_grade must be empty when grade_right is yes')
+            if keynet:
+                qp = v.get('quote_on_page')
+                if qp not in ('yes', 'no'):
+                    fails.append(f'line {ln}: quote_on_page must be yes or no (addendum rule 1)')
+                elif qp == 'no' and isinstance(t, dict) and any(isinstance(e, dict) and e.get('verdict') == 'shown' for e in t.values()):
+                    fails.append(f'line {ln}: quote_on_page is no: every test must be not_shown (addendum rule 1)')
             if len(str(v.get('reason') or '').strip()) < 8:
                 fails.append(f'line {ln}: reason is missing')
         for i in items:

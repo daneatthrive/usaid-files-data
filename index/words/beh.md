@@ -1,7 +1,7 @@
 # Words beginning with "beh"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/beh.md (links below are relative to it).
-A word beginning with "beh" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "beh" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - behalf: 27 pages in 18 documents: [batch-2-012](../doc/batch-2-012.md) p. 2; [batch-2-066](../doc/batch-2-066.md) p. 8; [batch-2-074](../doc/batch-2-074.md) p. 3; [batch-2-211](../doc/batch-2-211.md) p. 1; [publication-003](../doc/publication-003.md) p. 9, 37, 38, 64, 66, 149; [publication-005](../doc/publication-005.md) p. 3; [publication-022](../doc/publication-022.md) p. 42; [publication-049](../doc/publication-049.md) p. 79; [publication-065](../doc/publication-065.md) p. 1; [publication-088](../doc/publication-088.md) p. 1, 2, 3; [publication-095](../doc/publication-095.md) p. 2; [publication-105](../doc/publication-105.md) p. 5, 6; [publication-107](../doc/publication-107.md) p. 9; [publication-121](../doc/publication-121.md) p. 13, 14; [publication-130](../doc/publication-130.md) p. 2; [publication-141](../doc/publication-141.md) p. 2; [publication-234](../doc/publication-234.md) p. 2; [publication-238](../doc/publication-238.md) p. 1
 - behav: 1 page in 1 document: [publication-020](../doc/publication-020.md) p. 13

@@ -1,7 +1,7 @@
 # Words beginning with "ji"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ji.md (links below are relative to it).
-A word beginning with "ji" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ji" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - jigsaw: 9 pages in 9 documents: [batch-2-008](../doc/batch-2-008.md) p. 5; [batch-2-092](../doc/batch-2-092.md) p. 28; [batch-2-153](../doc/batch-2-153.md) p. 8; [batch-2-166](../doc/batch-2-166.md) p. 7; [publication-085](../doc/publication-085.md) p. 5; [publication-088](../doc/publication-088.md) p. 5; [publication-151](../doc/publication-151.md) p. 1; [publication-234](../doc/publication-234.md) p. 1; [publication-241](../doc/publication-241.md) p. 7
 - jihadi: 3 pages in 1 document: [publication-054](../doc/publication-054.md) p. 71, 72, 78

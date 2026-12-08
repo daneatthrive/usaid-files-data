@@ -1,7 +1,7 @@
 # Where each word of the page text appears
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words.md (links below are relative to it).
-To find where a word or a name appears in the text of any page, open `index/words/<first two letters>.md` (for "Internews": index/words/in.md) and look the word up. If it is not listed there (or in the files that page points to), it does not appear in the text of any page. Back to [INDEX.md](../INDEX.md).
+To find where a word or a name appears in the text of any page, open `index/words/<first two letters>.md` (for "Internews": index/words/in.md) and look the word up. If a word of at least 3 letters or digits is neither listed nor named as too common to list there (or in the files that page points to), it does not appear in the text of any page. Back to [INDEX.md](../INDEX.md).
 
 Words are the runs of letters and digits of the page text, in lower case and without accents (é is e); hyphens, apostrophes and every other sign separate words (fact-checking is listed as fact and checking, USAID's as usaid); words of at least 3 letters or digits are listed. A word on more than 400 pages is named with its count, not listed. Each listed word gives the number of pages and documents it is on, then every page it is on, grouped by document in document order: `doc_id p. 28, 30, 31`, the doc_id linked to the document's card (which has the rows) and the page numbers as plain text. A page read both from its text layer and by OCR counts once.
 

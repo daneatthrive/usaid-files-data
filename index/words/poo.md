@@ -1,7 +1,7 @@
 # Words beginning with "poo"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/poo.md (links below are relative to it).
-A word beginning with "poo" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "poo" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pool: 11 pages in 11 documents: [batch-2-037](../doc/batch-2-037.md) p. 2; [batch-2-089](../doc/batch-2-089.md) p. 7; [batch-2-116](../doc/batch-2-116.md) p. 8; [batch-2-165](../doc/batch-2-165.md) p. 3; [batch-2-200](../doc/batch-2-200.md) p. 2; [batch-2-202](../doc/batch-2-202.md) p. 4; [publication-003](../doc/publication-003.md) p. 34; [publication-018](../doc/publication-018.md) p. 101; [publication-022](../doc/publication-022.md) p. 23; [publication-041](../doc/publication-041.md) p. 20; [publication-054](../doc/publication-054.md) p. 106
 - pooling: 2 pages in 2 documents: [batch-2-008](../doc/batch-2-008.md) p. 4; [publication-045](../doc/publication-045.md) p. 5

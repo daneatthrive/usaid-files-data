@@ -1,7 +1,7 @@
 # Words beginning with "unf"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/unf.md (links below are relative to it).
-A word beginning with "unf" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "unf" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - unfair: 4 pages in 3 documents: [batch-2-046](../doc/batch-2-046.md) p. 2; [publication-012](../doc/publication-012.md) p. 2, 4; [publication-018](../doc/publication-018.md) p. 58
 - unfairly: 2 pages in 2 documents: [publication-093](../doc/publication-093.md) p. 1; [publication-194](../doc/publication-194.md) p. 1

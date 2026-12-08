@@ -1,7 +1,7 @@
 # Words beginning with "pas"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pas.md (links below are relative to it).
-A word beginning with "pas" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pas" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pas: 21 pages in 13 documents: [batch-2-024](../doc/batch-2-024.md) p. 3, 4, 5, 6, 11; [batch-2-050](../doc/batch-2-050.md) p. 3; [batch-2-067](../doc/batch-2-067.md) p. 6; [batch-2-080](../doc/batch-2-080.md) p. 1, 3; [batch-2-105](../doc/batch-2-105.md) p. 4, 20; [batch-2-107](../doc/batch-2-107.md) p. 6; [batch-2-122](../doc/batch-2-122.md) p. 6; [batch-2-131](../doc/batch-2-131.md) p. 3; [batch-2-177](../doc/batch-2-177.md) p. 3; [batch-2-207](../doc/batch-2-207.md) p. 2, 3; [publication-031](../doc/publication-031.md) p. 3, 6; [publication-066](../doc/publication-066.md) p. 5; [publication-117](../doc/publication-117.md) p. 1
 - pashinian: 2 pages in 1 document: [publication-054](../doc/publication-054.md) p. 28, 30

@@ -1,7 +1,7 @@
 # Words beginning with "comp"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/comp.md (links below are relative to it).
-A word beginning with "comp" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "comp" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - comp: 4 pages in 4 documents: [batch-2-157](../doc/batch-2-157.md) p. 1; [batch-2-206](../doc/batch-2-206.md) p. 3; [publication-017](../doc/publication-017.md) p. 6; [publication-057](../doc/publication-057.md) p. 2
 - compact: 17 pages in 5 documents: [batch-2-095](../doc/batch-2-095.md) p. 5; [batch-2-103](../doc/batch-2-103.md) p. 5; [batch-2-126](../doc/batch-2-126.md) p. 9; [batch-2-207](../doc/batch-2-207.md) p. 2; [publication-003](../doc/publication-003.md) p. 47, 48, 49, 50, 52, 53, 61, 62, 63, 64, 65, 66, 67

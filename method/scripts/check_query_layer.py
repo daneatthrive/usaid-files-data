@@ -61,8 +61,14 @@ WAY_A_LINE = "If the chatbot's first query fails, tell it: 'read the How to quer
 TOPIC = ("For a topic rather than a single word (for example polling about USAID's reputation), open the list of the kind of activity "
          "that fits (index/by_kind.md): its pages give every row with its exact quotation. Or look up two or three words of the topic in the "
          "word index and open the cards of the documents that have them all.")
-WORDS_SENTENCE = ('To find where a word or a name appears: open index/words/<first two letters>.md and look the word up. If it is not listed '
-                  'there, it does not appear in the text of any page.')
+WORDS_SENTENCE = ("To find where a word or a name appears: open index/words/<first two letters>.md and look the word up. That file either "
+                  "lists the word or points on to a file named by the word's first three letters (and that one, for some words, to a file of its "
+                  "first four), which lists it. If a word of 3 or more letters or digits is neither listed in them nor named in one of them as too "
+                  "common to list, it does not appear in the text of any page.")
+# (changed 2026-12-08 with scripts/query_layer.py: the second README check found the sentence false where a two-letter file points on; the
+# supervisor ruled that a false sentence does not stay fixed (docs/waves/README_FIX2_BRIEF.md, ruling 5); old copy check_query_layer.v3-20261208.py.txt.
+# Its last sentence changed the same way after the third README check, llms.txt #16 (docs/waves/README_FIX3_BRIEF.md, ruling 8): words under
+# 3 characters and too-common words are not listed; old copy check_query_layer.v4-20261208.py.txt)
 BLOCK_HEAD = 'How to query this database:'
 WORD = re.compile(r'[^\W_]+')
 PROMPTS = {

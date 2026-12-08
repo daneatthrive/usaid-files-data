@@ -1,7 +1,7 @@
 # Words beginning with "pay"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pay.md (links below are relative to it).
-A word beginning with "pay" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pay" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pay: 27 pages in 20 documents: [batch-2-098](../doc/batch-2-098.md) p. 17; [batch-2-138](../doc/batch-2-138.md) p. 9; [batch-2-205](../doc/batch-2-205.md) p. 1; [batch-2-209](../doc/batch-2-209.md) p. 11; [publication-001](../doc/publication-001.md) p. 1, 4; [publication-003](../doc/publication-003.md) p. 28, 109, 116; [publication-018](../doc/publication-018.md) p. 70, 72, 112; [publication-039](../doc/publication-039.md) p. 1; [publication-041](../doc/publication-041.md) p. 53; [publication-047](../doc/publication-047.md) p. 4; [publication-049](../doc/publication-049.md) p. 41, 48; [publication-054](../doc/publication-054.md) p. 108; [publication-057](../doc/publication-057.md) p. 2; [publication-064](../doc/publication-064.md) p. 16; [publication-066](../doc/publication-066.md) p. 4; [publication-075](../doc/publication-075.md) p. 1; [publication-088](../doc/publication-088.md) p. 5; [publication-119](../doc/publication-119.md) p. 2, 3; [publication-180](../doc/publication-180.md) p. 1; [publication-251](../doc/publication-251.md) p. 1
 - payers: 1 page in 1 document: [publication-253](../doc/publication-253.md) p. 1

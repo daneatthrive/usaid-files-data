@@ -1,7 +1,7 @@
 # Words beginning with "ind"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ind.md (links below are relative to it).
-A word beginning with "ind" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ind" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - indebted: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 73
 - indeed: 18 pages in 13 documents: [batch-2-055](../doc/batch-2-055.md) p. 1; [batch-2-094](../doc/batch-2-094.md) p. 6; [batch-2-112](../doc/batch-2-112.md) p. 2; [batch-2-152](../doc/batch-2-152.md) p. 3; [publication-001](../doc/publication-001.md) p. 1; [publication-003](../doc/publication-003.md) p. 75; [publication-049](../doc/publication-049.md) p. 9; [publication-054](../doc/publication-054.md) p. 8, 50, 71, 77, 82, 102; [publication-121](../doc/publication-121.md) p. 13; [publication-123](../doc/publication-123.md) p. 10; [publication-169](../doc/publication-169.md) p. 1; [publication-218](../doc/publication-218.md) p. 1; [publication-228](../doc/publication-228.md) p. 1

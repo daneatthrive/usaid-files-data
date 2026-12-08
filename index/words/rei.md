@@ -1,7 +1,7 @@
 # Words beginning with "rei"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/rei.md (links below are relative to it).
-A word beginning with "rei" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "rei" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - reichel: 1 page in 1 document: [batch-2-149](../doc/batch-2-149.md) p. 1
 - reid: 10 pages in 3 documents: [publication-115](../doc/publication-115.md) p. 1; [publication-196](../doc/publication-196.md) p. 1, 2, 3, 4, 5; [publication-197](../doc/publication-197.md) p. 1, 2, 3, 4

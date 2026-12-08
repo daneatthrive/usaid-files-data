@@ -1,7 +1,7 @@
 # Words beginning with "km"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/km.md (links below are relative to it).
-A word beginning with "km" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "km" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - kmaclean: 1 page in 1 document: [publication-113](../doc/publication-113.md) p. 2
 - kmauch: 2 pages in 1 document: [batch-2-158](../doc/batch-2-158.md) p. 1, 2

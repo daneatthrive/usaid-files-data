@@ -1,7 +1,7 @@
 # Words beginning with "ct"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ct.md (links below are relative to it).
-A word beginning with "ct" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ct" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ct2018: 6 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 157, 158, 159, 165; [publication-049](../doc/publication-049.md) p. 86, 91
 - cthanassi: 30 pages in 13 documents: [batch-2-082](../doc/batch-2-082.md) p. 1; [publication-046](../doc/publication-046.md) p. 1, 2, 3, 4, 8, 11, 16, 24, 31, 39, 46, 54; [publication-113](../doc/publication-113.md) p. 1, 2, 3; [publication-156](../doc/publication-156.md) p. 1; [publication-168](../doc/publication-168.md) p. 1; [publication-169](../doc/publication-169.md) p. 1, 2; [publication-171](../doc/publication-171.md) p. 1; [publication-172](../doc/publication-172.md) p. 1, 2; [publication-182](../doc/publication-182.md) p. 1, 2, 3; [publication-199](../doc/publication-199.md) p. 1; [publication-201](../doc/publication-201.md) p. 2; [publication-202](../doc/publication-202.md) p. 5; [publication-205](../doc/publication-205.md) p. 1

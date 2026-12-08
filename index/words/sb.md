@@ -1,7 +1,7 @@
 # Words beginning with "sb"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sb.md (links below are relative to it).
-A word beginning with "sb" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sb" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - sbasite: 1 page in 1 document: [publication-217](../doc/publication-217.md) p. 1
 - sbc: 7 pages in 5 documents: [batch-2-003](../doc/batch-2-003.md) p. 2; [batch-2-005](../doc/batch-2-005.md) p. 1; [batch-2-027](../doc/batch-2-027.md) p. 1; [batch-2-210](../doc/batch-2-210.md) p. 1, 3, 4; [publication-149](../doc/publication-149.md) p. 1

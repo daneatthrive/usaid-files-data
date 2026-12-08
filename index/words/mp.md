@@ -1,7 +1,7 @@
 # Words beginning with "mp"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mp.md (links below are relative to it).
-A word beginning with "mp" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mp" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - mp3: 1 page in 1 document: [publication-212](../doc/publication-212.md) p. 1
 - mparker: 3 pages in 1 document: [publication-036](../doc/publication-036.md) p. 15, 16, 17

@@ -1,7 +1,7 @@
 # Words beginning with "hy"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/hy.md (links below are relative to it).
-A word beginning with "hy" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "hy" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - hybrid: 21 pages in 18 documents: [batch-2-037](../doc/batch-2-037.md) p. 2; [batch-2-057](../doc/batch-2-057.md) p. 5; [batch-2-070](../doc/batch-2-070.md) p. 1; [batch-2-106](../doc/batch-2-106.md) p. 1; [batch-2-114](../doc/batch-2-114.md) p. 2; [batch-2-199](../doc/batch-2-199.md) p. 5; [publication-003](../doc/publication-003.md) p. 21, 110; [publication-014](../doc/publication-014.md) p. 64; [publication-018](../doc/publication-018.md) p. 86; [publication-020](../doc/publication-020.md) p. 16; [publication-022](../doc/publication-022.md) p. 49; [publication-049](../doc/publication-049.md) p. 42; [publication-052](../doc/publication-052.md) p. 9; [publication-054](../doc/publication-054.md) p. 6, 86, 112; [publication-059](../doc/publication-059.md) p. 36; [publication-128](../doc/publication-128.md) p. 1; [publication-189](../doc/publication-189.md) p. 1; [publication-220](../doc/publication-220.md) p. 8
 - hydraulics: 1 page in 1 document: [batch-2-121](../doc/batch-2-121.md) p. 1

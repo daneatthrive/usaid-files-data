@@ -1,7 +1,7 @@
 # Words beginning with "dim"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/dim.md (links below are relative to it).
-A word beginning with "dim" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "dim" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - dim: 1 page in 1 document: [batch-2-066](../doc/batch-2-066.md) p. 18
 - dimension: 19 pages in 11 documents: [batch-2-066](../doc/batch-2-066.md) p. 7; [batch-2-089](../doc/batch-2-089.md) p. 6; [batch-2-116](../doc/batch-2-116.md) p. 7; [batch-2-187](../doc/batch-2-187.md) p. 7, 8; [publication-003](../doc/publication-003.md) p. 101, 160; [publication-014](../doc/publication-014.md) p. 64; [publication-018](../doc/publication-018.md) p. 57; [publication-041](../doc/publication-041.md) p. 39; [publication-049](../doc/publication-049.md) p. 33, 88; [publication-054](../doc/publication-054.md) p. 22, 72, 90, 91, 94, 95; [publication-059](../doc/publication-059.md) p. 32

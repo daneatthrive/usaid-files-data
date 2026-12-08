@@ -1,7 +1,7 @@
 # Words beginning with "the"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/the.md (links below are relative to it).
-A word beginning with "the" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "the" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 Too common to list (on more than 400 pages): the (2846 pages), their (1062 pages), them (528 pages), there (893 pages), these (977 pages), they (1006 pages).
 

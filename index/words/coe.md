@@ -1,7 +1,7 @@
 # Words beginning with "coe"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/coe.md (links below are relative to it).
-A word beginning with "coe" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "coe" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - coe: 17 pages in 5 documents: [publication-003](../doc/publication-003.md) p. 156, 162, 165; [publication-049](../doc/publication-049.md) p. 85, 89, 91; [publication-052](../doc/publication-052.md) p. 6, 12, 32, 33, 49; [publication-059](../doc/publication-059.md) p. 17, 18, 34, 35, 36; [publication-121](../doc/publication-121.md) p. 24
 - coefficient: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 114

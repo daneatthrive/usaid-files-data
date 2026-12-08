@@ -1,7 +1,7 @@
 # Words beginning with "if"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/if.md (links below are relative to it).
-A word beginning with "if" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "if" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ifcn: 12 pages in 8 documents: [publication-003](../doc/publication-003.md) p. 162, 164, 166; [publication-049](../doc/publication-049.md) p. 89, 90, 91; [publication-083](../doc/publication-083.md) p. 7; [publication-102](../doc/publication-102.md) p. 1; [publication-121](../doc/publication-121.md) p. 14; [publication-128](../doc/publication-128.md) p. 3; [publication-237](../doc/publication-237.md) p. 2; [publication-247](../doc/publication-247.md) p. 3
 - ifdespite: 1 page in 1 document: [publication-052](../doc/publication-052.md) p. 44

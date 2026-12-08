@@ -1,7 +1,7 @@
 # Words beginning with "ah"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ah.md (links below are relative to it).
-A word beginning with "ah" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ah" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ahahn: 19 pages in 3 documents: [publication-027](../doc/publication-027.md) p. 1, 2, 3, 5, 6, 9; [publication-046](../doc/publication-046.md) p. 1, 2, 3, 4, 8, 11, 16, 24, 31, 39, 46, 55; [publication-202](../doc/publication-202.md) p. 5
 - ahamza: 1 page in 1 document: [batch-2-129](../doc/batch-2-129.md) p. 1

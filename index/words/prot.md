@@ -1,7 +1,7 @@
 # Words beginning with "prot"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/prot.md (links below are relative to it).
-A word beginning with "prot" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "prot" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - protagonists: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 115
 - proteccion: 1 page in 1 document: [publication-022](../doc/publication-022.md) p. 55

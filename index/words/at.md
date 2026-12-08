@@ -1,7 +1,7 @@
 # Words beginning with "at"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/at.md (links below are relative to it).
-A word beginning with "at" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "at" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ata: 12 pages in 11 documents: [batch-2-030](../doc/batch-2-030.md) p. 1; [batch-2-033](../doc/batch-2-033.md) p. 9, 11; [batch-2-133](../doc/batch-2-133.md) p. 1; [batch-2-148](../doc/batch-2-148.md) p. 4; [batch-2-165](../doc/batch-2-165.md) p. 1; [batch-2-201](../doc/batch-2-201.md) p. 3; [publication-002](../doc/publication-002.md) p. 15; [publication-003](../doc/publication-003.md) p. 20; [publication-010](../doc/publication-010.md) p. 5; [publication-039](../doc/publication-039.md) p. 1; [publication-088](../doc/publication-088.md) p. 8
 - atacora: 1 page in 1 document: [batch-2-037](../doc/batch-2-037.md) p. 2

@@ -1,7 +1,7 @@
 # Words beginning with "ben"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ben.md (links below are relative to it).
-A word beginning with "ben" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ben" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ben: 20 pages in 11 documents: [publication-003](../doc/publication-003.md) p. 71, 97, 158; [publication-014](../doc/publication-014.md) p. 44, 46; [publication-022](../doc/publication-022.md) p. 1, 94; [publication-049](../doc/publication-049.md) p. 4, 29, 30, 86; [publication-052](../doc/publication-052.md) p. 55; [publication-054](../doc/publication-054.md) p. 75; [publication-120](../doc/publication-120.md) p. 2, 3; [publication-216](../doc/publication-216.md) p. 3, 4; [publication-219](../doc/publication-219.md) p. 1; [publication-222](../doc/publication-222.md) p. 2; [publication-241](../doc/publication-241.md) p. 6
 - benchbook: 1 page in 1 document: [batch-2-200](../doc/batch-2-200.md) p. 1

@@ -1,7 +1,7 @@
 # Words beginning with "ey"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ey.md (links below are relative to it).
-A word beginning with "ey" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ey" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - eyadema: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 69
 - eye: 13 pages in 13 documents: [batch-2-008](../doc/batch-2-008.md) p. 4; [batch-2-196](../doc/batch-2-196.md) p. 1; [batch-2-206](../doc/batch-2-206.md) p. 19; [publication-002](../doc/publication-002.md) p. 13; [publication-010](../doc/publication-010.md) p. 3; [publication-024](../doc/publication-024.md) p. 3; [publication-047](../doc/publication-047.md) p. 3; [publication-107](../doc/publication-107.md) p. 2; [publication-121](../doc/publication-121.md) p. 10; [publication-212](../doc/publication-212.md) p. 2; [publication-220](../doc/publication-220.md) p. 4; [publication-241](../doc/publication-241.md) p. 5; [publication-257](../doc/publication-257.md) p. 1

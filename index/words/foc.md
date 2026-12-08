@@ -1,7 +1,7 @@
 # Words beginning with "foc"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/foc.md (links below are relative to it).
-A word beginning with "foc" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "foc" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - foc: 18 pages in 8 documents: [batch-2-011](../doc/batch-2-011.md) p. 9, 10, 11; [batch-2-028](../doc/batch-2-028.md) p. 4, 8, 9; [batch-2-069](../doc/batch-2-069.md) p. 24, 25, 26; [batch-2-092](../doc/batch-2-092.md) p. 1, 2, 3; [batch-2-111](../doc/batch-2-111.md) p. 1, 2, 3; [batch-2-174](../doc/batch-2-174.md) p. 6; [publication-066](../doc/publication-066.md) p. 3; [publication-142](../doc/publication-142.md) p. 3
 - focal: 5 pages in 5 documents: [batch-2-120](../doc/batch-2-120.md) p. 2; [publication-003](../doc/publication-003.md) p. 124; [publication-049](../doc/publication-049.md) p. 57; [publication-059](../doc/publication-059.md) p. 28; [publication-113](../doc/publication-113.md) p. 2

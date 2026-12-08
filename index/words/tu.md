@@ -1,7 +1,7 @@
 # Words beginning with "tu"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/tu.md (links below are relative to it).
-A word beginning with "tu" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "tu" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - tuareg: 4 pages in 2 documents: [batch-2-166](../doc/batch-2-166.md) p. 8, 16, 17; [publication-054](../doc/publication-054.md) p. 78
 - tube: 9 pages in 7 documents: [batch-2-062](../doc/batch-2-062.md) p. 1; [publication-024](../doc/publication-024.md) p. 3; [publication-167](../doc/publication-167.md) p. 2; [publication-226](../doc/publication-226.md) p. 1, 2; [publication-229](../doc/publication-229.md) p. 1; [publication-230](../doc/publication-230.md) p. 1, 2; [publication-234](../doc/publication-234.md) p. 2

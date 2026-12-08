@@ -1,7 +1,7 @@
 # Words beginning with "die"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/die.md (links below are relative to it).
-A word beginning with "die" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "die" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - die: 9 pages in 7 documents: [batch-2-019](../doc/batch-2-019.md) p. 5; [batch-2-026](../doc/batch-2-026.md) p. 6; [batch-2-089](../doc/batch-2-089.md) p. 6, 10; [batch-2-116](../doc/batch-2-116.md) p. 7; [batch-2-187](../doc/batch-2-187.md) p. 3; [publication-014](../doc/publication-014.md) p. 8, 9; [publication-106](../doc/publication-106.md) p. 1
 - diebold: 4 pages in 1 document: [publication-052](../doc/publication-052.md) p. 16, 17, 42, 55

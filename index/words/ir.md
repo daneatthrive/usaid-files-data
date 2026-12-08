@@ -1,7 +1,7 @@
 # Words beginning with "ir"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ir.md (links below are relative to it).
-A word beginning with "ir" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ir" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ira: 4 pages in 3 documents: [publication-014](../doc/publication-014.md) p. 36; [publication-059](../doc/publication-059.md) p. 10, 12; [publication-085](../doc/publication-085.md) p. 3
 - iran: 25 pages in 13 documents: [batch-2-018](../doc/batch-2-018.md) p. 2; [batch-2-024](../doc/batch-2-024.md) p. 2; [batch-2-089](../doc/batch-2-089.md) p. 18; [publication-002](../doc/publication-002.md) p. 23; [publication-003](../doc/publication-003.md) p. 109, 112, 140, 157; [publication-014](../doc/publication-014.md) p. 2, 62, 64; [publication-015](../doc/publication-015.md) p. 13; [publication-020](../doc/publication-020.md) p. 3, 7; [publication-049](../doc/publication-049.md) p. 41, 43, 71, 85; [publication-052](../doc/publication-052.md) p. 24; [publication-054](../doc/publication-054.md) p. 16, 29, 110; [publication-107](../doc/publication-107.md) p. 5, 16; [publication-237](../doc/publication-237.md) p. 1

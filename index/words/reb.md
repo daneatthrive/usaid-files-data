@@ -1,7 +1,7 @@
 # Words beginning with "reb"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/reb.md (links below are relative to it).
-A word beginning with "reb" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "reb" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - rebbert: 1 page in 1 document: [batch-2-036](../doc/batch-2-036.md) p. 1
 - rebecca: 21 pages in 18 documents: [batch-2-032](../doc/batch-2-032.md) p. 1; [batch-2-033](../doc/batch-2-033.md) p. 9, 10; [batch-2-088](../doc/batch-2-088.md) p. 1; [batch-2-091](../doc/batch-2-091.md) p. 1; [batch-2-099](../doc/batch-2-099.md) p. 2; [batch-2-149](../doc/batch-2-149.md) p. 1; [batch-2-207](../doc/batch-2-207.md) p. 1; [publication-002](../doc/publication-002.md) p. 15; [publication-004](../doc/publication-004.md) p. 5; [publication-008](../doc/publication-008.md) p. 1, 2; [publication-009](../doc/publication-009.md) p. 12; [publication-010](../doc/publication-010.md) p. 5; [publication-039](../doc/publication-039.md) p. 1, 2; [publication-085](../doc/publication-085.md) p. 1; [publication-120](../doc/publication-120.md) p. 1; [publication-133](../doc/publication-133.md) p. 1; [publication-144](../doc/publication-144.md) p. 1; [publication-235](../doc/publication-235.md) p. 1

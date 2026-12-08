@@ -1,7 +1,7 @@
 # Words beginning with "ine"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ine.md (links below are relative to it).
-A word beginning with "ine" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ine" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ine: 4 pages in 4 documents: [publication-003](../doc/publication-003.md) p. 34; [publication-004](../doc/publication-004.md) p. 7; [publication-059](../doc/publication-059.md) p. 25; [publication-128](../doc/publication-128.md) p. 3
 - inechyporenko: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 32; [publication-022](../doc/publication-022.md) p. 95

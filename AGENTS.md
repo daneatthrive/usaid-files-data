@@ -14,7 +14,7 @@ for table, n in con.execute("SELECT 'documents', count(*) FROM documents UNION A
     print(table, n)
 ```
 ```text
-data-v1.1
+data-v1.2
 documents 459
 rows 4491
 pages 3831

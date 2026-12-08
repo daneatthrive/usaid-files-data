@@ -1,7 +1,7 @@
 # Words beginning with "tro"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/tro.md (links below are relative to it).
-A word beginning with "tro" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "tro" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - trofim: 2 pages in 1 document: [batch-2-132](../doc/batch-2-132.md) p. 1, 2
 - troika: 30 pages in 16 documents: [batch-2-002](../doc/batch-2-002.md) p. 1; [batch-2-009](../doc/batch-2-009.md) p. 1, 2; [batch-2-022](../doc/batch-2-022.md) p. 1, 2, 3, 4, 6, 7; [batch-2-055](../doc/batch-2-055.md) p. 1; [batch-2-078](../doc/batch-2-078.md) p. 6; [batch-2-093](../doc/batch-2-093.md) p. 1; [batch-2-112](../doc/batch-2-112.md) p. 1; [batch-2-164](../doc/batch-2-164.md) p. 1; [publication-006](../doc/publication-006.md) p. 9; [publication-009](../doc/publication-009.md) p. 20; [publication-037](../doc/publication-037.md) p. 1; [publication-038](../doc/publication-038.md) p. 1; [publication-060](../doc/publication-060.md) p. 1, 2, 3, 5, 6, 8, 10; [publication-172](../doc/publication-172.md) p. 5; [publication-230](../doc/publication-230.md) p. 1, 2; [publication-255](../doc/publication-255.md) p. 4, 5

@@ -1,7 +1,7 @@
 # Words beginning with "og"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/og.md (links below are relative to it).
-A word beginning with "og" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "og" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ogardner: 7 pages in 5 documents: [batch-2-113](../doc/batch-2-113.md) p. 1; [publication-099](../doc/publication-099.md) p. 1, 2; [publication-119](../doc/publication-119.md) p. 4; [publication-172](../doc/publication-172.md) p. 5; [publication-247](../doc/publication-247.md) p. 2, 3
 - oghale: 1 page in 1 document: [publication-107](../doc/publication-107.md) p. 16

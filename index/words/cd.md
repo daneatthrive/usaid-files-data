@@ -1,7 +1,7 @@
 # Words beginning with "cd"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/cd.md (links below are relative to it).
-A word beginning with "cd" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "cd" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cdanton: 2 pages in 2 documents: [batch-2-100](../doc/batch-2-100.md) p. 1; [batch-2-125](../doc/batch-2-125.md) p. 1
 - cdc: 11 pages in 9 documents: [batch-2-169](../doc/batch-2-169.md) p. 1, 2; [publication-003](../doc/publication-003.md) p. 1; [publication-064](../doc/publication-064.md) p. 15; [publication-107](../doc/publication-107.md) p. 3; [publication-123](../doc/publication-123.md) p. 16, 18; [publication-148](../doc/publication-148.md) p. 1; [publication-149](../doc/publication-149.md) p. 1; [publication-219](../doc/publication-219.md) p. 1; [publication-253](../doc/publication-253.md) p. 8

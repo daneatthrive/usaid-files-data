@@ -1,7 +1,7 @@
 # Words beginning with "pau"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pau.md (links below are relative to it).
-A word beginning with "pau" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pau" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - paul: 6 pages in 4 documents: [publication-004](../doc/publication-004.md) p. 10; [publication-014](../doc/publication-014.md) p. 64; [publication-054](../doc/publication-054.md) p. 103, 107, 121; [publication-121](../doc/publication-121.md) p. 24
 - paula: 1 page in 1 document: [publication-159](../doc/publication-159.md) p. 1

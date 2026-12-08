@@ -1,7 +1,7 @@
 # Words beginning with "vu"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/vu.md (links below are relative to it).
-A word beginning with "vu" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "vu" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - vucic: 3 pages in 2 documents: [batch-2-190](../doc/batch-2-190.md) p. 3; [publication-014](../doc/publication-014.md) p. 40, 56
 - vullo: 3 pages in 2 documents: [batch-2-033](../doc/batch-2-033.md) p. 15; [publication-123](../doc/publication-123.md) p. 3, 10

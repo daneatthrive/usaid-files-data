@@ -1,7 +1,7 @@
 # Words beginning with "fe"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/fe.md (links below are relative to it).
-A word beginning with "fe" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "fe" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - fe3e3157bf97: 2 pages in 2 documents: [publication-003](../doc/publication-003.md) p. 160; [publication-049](../doc/publication-049.md) p. 87
 - fear: 34 pages in 19 documents: [batch-2-066](../doc/batch-2-066.md) p. 20; [batch-2-089](../doc/batch-2-089.md) p. 4; [batch-2-116](../doc/batch-2-116.md) p. 6; [batch-2-127](../doc/batch-2-127.md) p. 4; [batch-2-165](../doc/batch-2-165.md) p. 13; [batch-2-166](../doc/batch-2-166.md) p. 6, 18; [batch-2-195](../doc/batch-2-195.md) p. 2; [publication-001](../doc/publication-001.md) p. 2; [publication-003](../doc/publication-003.md) p. 9, 10, 24, 74, 145, 149; [publication-012](../doc/publication-012.md) p. 4; [publication-014](../doc/publication-014.md) p. 7, 10, 11, 45, 64; [publication-018](../doc/publication-018.md) p. 77; [publication-022](../doc/publication-022.md) p. 55, 70; [publication-049](../doc/publication-049.md) p. 8, 76, 79; [publication-054](../doc/publication-054.md) p. 39, 41, 109; [publication-094](../doc/publication-094.md) p. 7; [publication-107](../doc/publication-107.md) p. 9; [publication-121](../doc/publication-121.md) p. 11; [publication-237](../doc/publication-237.md) p. 3

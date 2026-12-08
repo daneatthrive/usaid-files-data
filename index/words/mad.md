@@ -1,7 +1,7 @@
 # Words beginning with "mad"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/mad.md (links below are relative to it).
-A word beginning with "mad" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "mad" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - madaba: 1 page in 1 document: [batch-2-166](../doc/batch-2-166.md) p. 15
 - madagascar: 5 pages in 3 documents: [publication-002](../doc/publication-002.md) p. 18; [publication-020](../doc/publication-020.md) p. 3; [publication-054](../doc/publication-054.md) p. 17, 84, 91

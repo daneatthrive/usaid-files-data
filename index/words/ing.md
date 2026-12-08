@@ -1,7 +1,7 @@
 # Words beginning with "ing"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ing.md (links below are relative to it).
-A word beginning with "ing" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ing" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ing: 12 pages in 7 documents: [batch-2-015](../doc/batch-2-015.md) p. 1; [batch-2-095](../doc/batch-2-095.md) p. 2, 6; [batch-2-097](../doc/batch-2-097.md) p. 3; [batch-2-108](../doc/batch-2-108.md) p. 5; [publication-003](../doc/publication-003.md) p. 34; [publication-004](../doc/publication-004.md) p. 1, 2, 3, 4, 6; [publication-072](../doc/publication-072.md) p. 1
 - ingenious: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 93

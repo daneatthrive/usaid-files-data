@@ -1,7 +1,7 @@
 # Words beginning with "def"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/def.md (links below are relative to it).
-A word beginning with "def" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "def" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - def: 8 pages in 8 documents: [batch-2-019](../doc/batch-2-019.md) p. 2; [batch-2-128](../doc/batch-2-128.md) p. 9; [batch-2-151](../doc/batch-2-151.md) p. 1; [publication-003](../doc/publication-003.md) p. 166; [publication-035](../doc/publication-035.md) p. 1; [publication-049](../doc/publication-049.md) p. 91; [publication-052](../doc/publication-052.md) p. 42; [publication-254](../doc/publication-254.md) p. 3
 - defamation: 19 pages in 13 documents: [batch-2-017](../doc/batch-2-017.md) p. 2; [batch-2-030](../doc/batch-2-030.md) p. 12; [batch-2-068](../doc/batch-2-068.md) p. 1, 2; [batch-2-128](../doc/batch-2-128.md) p. 9; [batch-2-152](../doc/batch-2-152.md) p. 14; [batch-2-208](../doc/batch-2-208.md) p. 1; [publication-003](../doc/publication-003.md) p. 86, 127; [publication-018](../doc/publication-018.md) p. 22; [publication-022](../doc/publication-022.md) p. 20; [publication-049](../doc/publication-049.md) p. 19, 60; [publication-052](../doc/publication-052.md) p. 23; [publication-059](../doc/publication-059.md) p. 5, 18, 20, 21; [publication-064](../doc/publication-064.md) p. 10

@@ -1,7 +1,7 @@
 # Words beginning with "tri"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/tri.md (links below are relative to it).
-A word beginning with "tri" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "tri" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - triage: 3 pages in 3 documents: [batch-2-189](../doc/batch-2-189.md) p. 9; [batch-2-195](../doc/batch-2-195.md) p. 4; [publication-211](../doc/publication-211.md) p. 6
 - trial: 6 pages in 5 documents: [publication-014](../doc/publication-014.md) p. 43; [publication-018](../doc/publication-018.md) p. 6, 99; [publication-041](../doc/publication-041.md) p. 6; [publication-064](../doc/publication-064.md) p. 8; [publication-121](../doc/publication-121.md) p. 18

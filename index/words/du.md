@@ -1,7 +1,7 @@
 # Words beginning with "du"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/du.md (links below are relative to it).
-A word beginning with "du" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "du" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - dual: 8 pages in 8 documents: [batch-2-021](../doc/batch-2-021.md) p. 1; [batch-2-137](../doc/batch-2-137.md) p. 1; [batch-2-155](../doc/batch-2-155.md) p. 3; [batch-2-201](../doc/batch-2-201.md) p. 1; [batch-2-202](../doc/batch-2-202.md) p. 1; [publication-014](../doc/publication-014.md) p. 31; [publication-090](../doc/publication-090.md) p. 4; [publication-095](../doc/publication-095.md) p. 1
 - dubai: 3 pages in 3 documents: [batch-2-129](../doc/batch-2-129.md) p. 1; [publication-131](../doc/publication-131.md) p. 1; [publication-257](../doc/publication-257.md) p. 2

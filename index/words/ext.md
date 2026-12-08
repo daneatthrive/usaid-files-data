@@ -1,7 +1,7 @@
 # Words beginning with "ext"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ext.md (links below are relative to it).
-A word beginning with "ext" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ext" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ext: 2 pages in 2 documents: [publication-001](../doc/publication-001.md) p. 5; [publication-239](../doc/publication-239.md) p. 1
 - extant: 2 pages in 1 document: [publication-059](../doc/publication-059.md) p. 6, 31

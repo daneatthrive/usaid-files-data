@@ -1,7 +1,7 @@
 # Words beginning with "adj"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/adj.md (links below are relative to it).
-A word beginning with "adj" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "adj" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - adja: 1 page in 1 document: [publication-054](../doc/publication-054.md) p. 75
 - adjacent: 7 pages in 3 documents: [batch-2-128](../doc/batch-2-128.md) p. 16; [publication-018](../doc/publication-018.md) p. 17, 26, 89, 90; [publication-041](../doc/publication-041.md) p. 10, 20

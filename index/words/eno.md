@@ -1,7 +1,7 @@
 # Words beginning with "eno"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/eno.md (links below are relative to it).
-A word beginning with "eno" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "eno" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - enormity: 1 page in 1 document: [batch-2-041](../doc/batch-2-041.md) p. 2
 - enormous: 13 pages in 10 documents: [batch-2-184](../doc/batch-2-184.md) p. 3, 6; [batch-2-199](../doc/batch-2-199.md) p. 2; [publication-002](../doc/publication-002.md) p. 3; [publication-003](../doc/publication-003.md) p. 98, 165; [publication-014](../doc/publication-014.md) p. 28; [publication-018](../doc/publication-018.md) p. 71; [publication-049](../doc/publication-049.md) p. 30, 90; [publication-065](../doc/publication-065.md) p. 2; [publication-118](../doc/publication-118.md) p. 1; [publication-121](../doc/publication-121.md) p. 9

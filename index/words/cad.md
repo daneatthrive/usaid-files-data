@@ -1,7 +1,7 @@
 # Words beginning with "cad"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/cad.md (links below are relative to it).
-A word beginning with "cad" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "cad" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - cadams: 8 pages in 3 documents: [publication-115](../doc/publication-115.md) p. 1; [publication-196](../doc/publication-196.md) p. 1, 2, 3, 5; [publication-197](../doc/publication-197.md) p. 1, 2, 4
 - cadence: 6 pages in 6 documents: [batch-2-045](../doc/batch-2-045.md) p. 2; [batch-2-141](../doc/batch-2-141.md) p. 1; [batch-2-179](../doc/batch-2-179.md) p. 1; [publication-011](../doc/publication-011.md) p. 10; [publication-040](../doc/publication-040.md) p. 5; [publication-252](../doc/publication-252.md) p. 4

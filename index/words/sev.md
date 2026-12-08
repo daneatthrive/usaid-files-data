@@ -1,7 +1,7 @@
 # Words beginning with "sev"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/sev.md (links below are relative to it).
-A word beginning with "sev" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "sev" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - seven: 32 pages in 19 documents: [batch-2-066](../doc/batch-2-066.md) p. 17; [batch-2-153](../doc/batch-2-153.md) p. 5; [batch-2-163](../doc/batch-2-163.md) p. 2; [batch-2-187](../doc/batch-2-187.md) p. 1; [batch-2-206](../doc/batch-2-206.md) p. 2; [publication-001](../doc/publication-001.md) p. 1; [publication-003](../doc/publication-003.md) p. 70, 72, 85, 89, 112, 130; [publication-015](../doc/publication-015.md) p. 3; [publication-018](../doc/publication-018.md) p. 8, 52; [publication-041](../doc/publication-041.md) p. 7, 52; [publication-042](../doc/publication-042.md) p. 6; [publication-049](../doc/publication-049.md) p. 3, 6, 18, 22, 44, 63; [publication-052](../doc/publication-052.md) p. 22; [publication-054](../doc/publication-054.md) p. 11; [publication-059](../doc/publication-059.md) p. 12; [publication-088](../doc/publication-088.md) p. 5, 11; [publication-119](../doc/publication-119.md) p. 2; [publication-121](../doc/publication-121.md) p. 13; [publication-233](../doc/publication-233.md) p. 1
 - seventeen: 1 page in 1 document: [batch-2-024](../doc/batch-2-024.md) p. 1

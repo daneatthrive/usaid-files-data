@@ -1,7 +1,7 @@
 # Words beginning with "div"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/div.md (links below are relative to it).
-A word beginning with "div" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "div" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - dive: 29 pages in 20 documents: [batch-2-010](../doc/batch-2-010.md) p. 1; [batch-2-157](../doc/batch-2-157.md) p. 2; [batch-2-169](../doc/batch-2-169.md) p. 1; [batch-2-187](../doc/batch-2-187.md) p. 2; [batch-2-189](../doc/batch-2-189.md) p. 10; [batch-2-206](../doc/batch-2-206.md) p. 14; [publication-018](../doc/publication-018.md) p. 81; [publication-025](../doc/publication-025.md) p. 2, 14, 15; [publication-042](../doc/publication-042.md) p. 3; [publication-045](../doc/publication-045.md) p. 5; [publication-051](../doc/publication-051.md) p. 1, 2, 4, 5, 6, 8; [publication-066](../doc/publication-066.md) p. 4; [publication-122](../doc/publication-122.md) p. 2, 3; [publication-128](../doc/publication-128.md) p. 1; [publication-130](../doc/publication-130.md) p. 7; [publication-170](../doc/publication-170.md) p. 1; [publication-171](../doc/publication-171.md) p. 3; [publication-196](../doc/publication-196.md) p. 4; [publication-197](../doc/publication-197.md) p. 3; [publication-241](../doc/publication-241.md) p. 1, 2
 - diverge: 3 pages in 1 document: [batch-2-022](../doc/batch-2-022.md) p. 5, 6, 7

@@ -1,7 +1,7 @@
 # Words beginning with "pan"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/pan.md (links below are relative to it).
-A word beginning with "pan" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "pan" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - pan: 6 pages in 6 documents: [batch-2-095](../doc/batch-2-095.md) p. 3; [batch-2-166](../doc/batch-2-166.md) p. 17; [publication-002](../doc/publication-002.md) p. 11; [publication-004](../doc/publication-004.md) p. 1; [publication-010](../doc/publication-010.md) p. 1; [publication-022](../doc/publication-022.md) p. 70
 - panacea: 3 pages in 3 documents: [publication-003](../doc/publication-003.md) p. 117; [publication-049](../doc/publication-049.md) p. 50; [publication-059](../doc/publication-059.md) p. 7

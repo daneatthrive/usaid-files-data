@@ -1,7 +1,7 @@
 # Words beginning with "ent"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ent.md (links below are relative to it).
-A word beginning with "ent" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ent" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - entail: 5 pages in 5 documents: [publication-002](../doc/publication-002.md) p. 12; [publication-005](../doc/publication-005.md) p. 2; [publication-010](../doc/publication-010.md) p. 2; [publication-054](../doc/publication-054.md) p. 101; [publication-082](../doc/publication-082.md) p. 3
 - entailed: 2 pages in 2 documents: [publication-059](../doc/publication-059.md) p. 17; [publication-083](../doc/publication-083.md) p. 7

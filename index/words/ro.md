@@ -1,7 +1,7 @@
 # Words beginning with "ro"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/ro.md (links below are relative to it).
-A word beginning with "ro" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "ro" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - ro091817: 1 page in 1 document: [publication-059](../doc/publication-059.md) p. 38
 - road: 32 pages in 14 documents: [batch-2-117](../doc/batch-2-117.md) p. 7; [batch-2-142](../doc/batch-2-142.md) p. 1; [batch-2-205](../doc/batch-2-205.md) p. 1; [publication-003](../doc/publication-003.md) p. 48, 49, 55, 56, 58, 60, 62, 63, 66; [publication-014](../doc/publication-014.md) p. 22, 23, 26, 29, 34, 54, 55, 57, 58; [publication-045](../doc/publication-045.md) p. 6; [publication-054](../doc/publication-054.md) p. 60; [publication-063](../doc/publication-063.md) p. 29, 33; [publication-107](../doc/publication-107.md) p. 11, 12; [publication-121](../doc/publication-121.md) p. 5; [publication-123](../doc/publication-123.md) p. 6; [publication-130](../doc/publication-130.md) p. 2; [publication-204](../doc/publication-204.md) p. 2; [publication-225](../doc/publication-225.md) p. 2

@@ -1,7 +1,7 @@
 # Words beginning with "prox"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/prox.md (links below are relative to it).
-A word beginning with "prox" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "prox" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - proxies: 8 pages in 7 documents: [batch-2-030](../doc/batch-2-030.md) p. 4; [batch-2-177](../doc/batch-2-177.md) p. 1; [publication-003](../doc/publication-003.md) p. 97; [publication-014](../doc/publication-014.md) p. 43, 46; [publication-049](../doc/publication-049.md) p. 29; [publication-054](../doc/publication-054.md) p. 83; [publication-199](../doc/publication-199.md) p. 2
 - proximas: 1 page in 1 document: [publication-199](../doc/publication-199.md) p. 2

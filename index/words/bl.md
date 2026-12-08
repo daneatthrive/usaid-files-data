@@ -1,7 +1,7 @@
 # Words beginning with "bl"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/bl.md (links below are relative to it).
-A word beginning with "bl" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "bl" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - black: 42 pages in 19 documents: [batch-2-022](../doc/batch-2-022.md) p. 1, 2; [batch-2-028](../doc/batch-2-028.md) p. 5; [batch-2-041](../doc/batch-2-041.md) p. 1; [batch-2-099](../doc/batch-2-099.md) p. 1; [batch-2-102](../doc/batch-2-102.md) p. 1; [batch-2-121](../doc/batch-2-121.md) p. 1, 2; [batch-2-202](../doc/batch-2-202.md) p. 3; [publication-003](../doc/publication-003.md) p. 15, 19, 98, 134, 156; [publication-014](../doc/publication-014.md) p. 15, 64; [publication-015](../doc/publication-015.md) p. 2, 6, 10, 12, 14; [publication-017](../doc/publication-017.md) p. 2; [publication-018](../doc/publication-018.md) p. 57, 59; [publication-022](../doc/publication-022.md) p. 108; [publication-041](../doc/publication-041.md) p. 39, 43; [publication-049](../doc/publication-049.md) p. 30, 67, 85; [publication-054](../doc/publication-054.md) p. 35, 64, 82; [publication-060](../doc/publication-060.md) p. 1, 2, 3, 5, 6, 8, 10; [publication-187](../doc/publication-187.md) p. 1; [publication-212](../doc/publication-212.md) p. 3
 - blackburn: 1 page in 1 document: [publication-004](../doc/publication-004.md) p. 10

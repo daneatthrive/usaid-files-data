@@ -1,7 +1,7 @@
 # Words beginning with "enf"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/enf.md (links below are relative to it).
-A word beginning with "enf" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "enf" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - enfocado: 1 page in 1 document: [publication-199](../doc/publication-199.md) p. 2
 - enforce: 15 pages in 12 documents: [batch-2-033](../doc/batch-2-033.md) p. 14; [publication-003](../doc/publication-003.md) p. 116, 158; [publication-026](../doc/publication-026.md) p. 11; [publication-041](../doc/publication-041.md) p. 23; [publication-049](../doc/publication-049.md) p. 48, 86; [publication-054](../doc/publication-054.md) p. 40; [publication-087](../doc/publication-087.md) p. 1; [publication-096](../doc/publication-096.md) p. 16; [publication-103](../doc/publication-103.md) p. 3; [publication-208](../doc/publication-208.md) p. 3, 5; [publication-241](../doc/publication-241.md) p. 7; [publication-246](../doc/publication-246.md) p. 1

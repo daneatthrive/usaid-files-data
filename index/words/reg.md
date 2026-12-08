@@ -1,7 +1,7 @@
 # Words beginning with "reg"
 
 Raw address of this page: https://raw.githubusercontent.com/kevinnbass/usaid-files-data/main/index/words/reg.md (links below are relative to it).
-A word beginning with "reg" that is not listed here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
+A word of at least 3 letters or digits beginning with "reg" that is neither listed nor named as too common to list here (or in the files this page points to) does not appear in the text of any page. How the words are made: [words.md](../words.md).
 
 - regaining: 2 pages in 1 document: [publication-014](../doc/publication-014.md) p. 1, 39
 - regard: 29 pages in 17 documents: [batch-2-039](../doc/batch-2-039.md) p. 1; [batch-2-066](../doc/batch-2-066.md) p. 19; [batch-2-089](../doc/batch-2-089.md) p. 14; [batch-2-116](../doc/batch-2-116.md) p. 16; [batch-2-184](../doc/batch-2-184.md) p. 6; [batch-2-187](../doc/batch-2-187.md) p. 8, 9; [publication-002](../doc/publication-002.md) p. 21; [publication-003](../doc/publication-003.md) p. 57, 59, 92, 146; [publication-049](../doc/publication-049.md) p. 24, 76; [publication-052](../doc/publication-052.md) p. 6, 49, 50, 52; [publication-054](../doc/publication-054.md) p. 61, 111, 112, 113; [publication-059](../doc/publication-059.md) p. 7, 19; [publication-095](../doc/publication-095.md) p. 2; [publication-096](../doc/publication-096.md) p. 16; [publication-113](../doc/publication-113.md) p. 1; [publication-251](../doc/publication-251.md) p. 2; [publication-252](../doc/publication-252.md) p. 3
